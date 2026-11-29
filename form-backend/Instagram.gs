@@ -142,6 +142,7 @@ function esc_(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '
 
 // ---- Publishing posts (photo, carousel or reel) ----
 // POST action=ig_publish&key=...&caption=...&image_urls=<one URL per line> | video_url=...  [&dry=1 only checks the token]
+// Story: &story=1 with one image_url (JPEG 9:16); no caption. Highlights and link stickers can't be set through the API.
 // Media must sit at public URLs. Only the SHA-256 of the key is stored here; the key itself stays on Dima's Mac.
 var IG_PUBLISH_KEY_SHA256 = '6af7f9c6aceafb32ed9d88fcdc1dbd4a66270cb468361f85f54801b72799e796';
 var IG_API = 'https://graph.instagram.com/v21.0/';
@@ -184,6 +185,13 @@ function igPublish_(p) {
     var base = { caption: String(p.caption || '') };
     if (p.location_id) base.location_id = p.location_id;
     var container;
+    if (p.story === '1') {
+      if (images.length !== 1) return { ok: false, error: 'story_needs_one_image' };
+      container = igCall_('post', 'me/media', { media_type: 'STORIES', image_url: images[0] }, token).id;
+      igWaitReady_(container, token);
+      var storyId = igCall_('post', 'me/media_publish', { creation_id: container }, token).id;
+      return { ok: true, id: storyId, story: true };
+    }
     if (p.video_url) {
       container = igCall_('post', 'me/media', Object.assign({ media_type: 'REELS', video_url: p.video_url, share_to_feed: 'true' }, base), token).id;
     } else if (images.length === 1) {
