@@ -1,7 +1,7 @@
 {
   "note": "Real completed jobs, newest first. Public file: only vehicle, service, city and month. No names, addresses, phones, prices or lead numbers. Optional \"slug\": the job has its own page /jobs/<slug>/ (texts in tools/job_pages.json).",
   "jobs": [
-    {"date": "2026-11", "vehicle": "2018 Chevrolet Suburban", "service": "Lockout and spare smart key", "city": "Cumming"},
+    {"date": "2026-11", "vehicle": "2018 Chevrolet Suburban", "service": "Lockout and spare smart key", "city": "Cumming", "slug": "2018-chevrolet-suburban-lockout-spare-smart-key-cumming"},
     {"date": "2026-11", "vehicle": "2004 Honda CR-V", "service": "Lockout", "city": "Sugar Hill"},
     {"date": "2026-11", "vehicle": "2007 Kia Rondo", "service": "All keys lost", "city": "Cumming"},
     {"date": "2026-11", "vehicle": "2015 Chrysler 200", "service": "Lockout", "city": "Suwanee"},

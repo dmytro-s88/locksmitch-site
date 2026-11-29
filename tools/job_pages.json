@@ -2,6 +2,36 @@
   "note": "One page per real completed job: /jobs/<slug>/. Public file: no customer names, addresses, phones, prices or lead numbers. Only what really happened on the job. The slug must match the 'slug' of the same job in tools/jobs.json. Photo: assets/jobs/<slug>.webp (no faces, no plates, no house numbers). Optional: 'title_result' (short result added to the H1 after a colon), 'tip_title' (heading of the tip block), 'photos' (extra photos from the same job, each a different view: [{file in assets/jobs/, alt}]). Optional 'video': our own short video of the job {file and poster in assets/jobs/, seconds, published (YYYY-MM-DD), text (one sentence: what it shows), instagram (link)}; same rules as photos: no customer faces, plates or house numbers, and no sound track unless every part with speech is muted (then 'sound': true). Optional 'guide': {url, text}, a guide linked in the closing paragraph.",
   "pages": [
     {
+      "slug": "2018-chevrolet-suburban-lockout-spare-smart-key-cumming",
+      "make": "Chevrolet",
+      "make_page": "/chevrolet-gmc-key-replacement/",
+      "service_page": "/car-lockout/",
+      "city_page": "/cumming/",
+      "title": "2018 Chevrolet Suburban Lockout and Spare Smart Key in Cumming, GA",
+      "summary": "The only key got locked inside a running 2018 Chevrolet Suburban. The door was opened with a Lishi tool, and a second smart key was cut and programmed at the driveway in Cumming.",
+      "result_short": "Door opened, second smart key added",
+      "problem": "The owner started the 2018 Chevrolet Suburban, left the only smart key inside and the doors locked with the engine running. The key fob battery was also getting weak, so this was the right time for a second key.",
+      "did": [
+        "Came to the Suburban in Cumming.",
+        "Picked the driver door open with a Lishi tool, without damage, and decoded the lock at the same time.",
+        "Cut the emergency blade for a new 6-button smart key by the decoded code.",
+        "Programmed the new smart key to the Suburban at the car.",
+        "Put a fresh battery in the original key fob and tested both keys: buttons, remote start and push-button start."
+      ],
+      "result": "The Suburban was open and now has two working smart keys. The owner was not home, so the keys were left on the porch and paid for by app.",
+      "tip": "If the key fob shows a low battery warning, change the battery before it leaves you stuck. And if you have only one smart key, a spare made now costs much less than a new key after the last one is lost.",
+      "alt": "New Chevrolet 6-button smart key held in front of the 2018 Suburban steering wheel",
+      "title_result": "Door Opened, Second Key Made",
+      "tip_title": "A tip for GM SUV owners with one key",
+      "video": {
+        "file": "2018-chevrolet-suburban-lockout-spare-smart-key-cumming.mp4",
+        "poster": "2018-chevrolet-suburban-lockout-spare-smart-key-cumming-video.webp",
+        "seconds": 15,
+        "published": "2026-11-29",
+        "text": "The locked Suburban, the door picked and decoded with a Lishi tool, the new key blade cut and the smart key programmed at the car."
+      }
+    },
+    {
       "slug": "2012-bmw-128i-convertible-second-key-cumming",
       "make": "BMW",
       "make_page": "/bmw-key-replacement/",
