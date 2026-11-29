@@ -29,7 +29,7 @@ CITIES = {
             'We also cover downtown Alpharetta and the City Center, Wills Park, Ameris Bank Amphitheatre on show nights, Big Creek Greenway trailheads, and the subdivisions off Kimball Bridge, Webb Bridge and Rucker Road. Alpharetta has a lot of newer push-to-start cars: send the year and model and we confirm the key type and price before anyone drives out.',
         ],
         'faq': [
-            ('Can you get into the Avalon or North Point parking deck?', 'Yes. We drive in like any visitor. Text us the level, the row and the car, and we come straight to it. A lockout in Alpharetta is a flat $100 in the daytime.'),
+            ('Can you get into the Avalon or North Point parking deck?', 'Yes. We drive in like any visitor. Text us the level, the row and the car, and we come straight to it. A lockout in Alpharetta is a flat $100 in the daytime; nights, Sundays and holidays add $50.'),
             ('How long does it take you to reach Alpharetta?', 'About 20 minutes down GA-400 outside rush hour, a bit more at 5 pm. Mitch texts the arrival time when he confirms the job.'),
         ],
     },
@@ -65,7 +65,7 @@ CITIES = {
             'Roswell is at the edge of our regular zone, so the price is the same flat rate as Alpharetta: lockouts $100, keys at the listed price with no trip fee. Mitch texts the arrival time when he confirms.',
         ],
         'faq': [
-            ('Locked out on Canton Street at night. Do you still come?', 'Yes, 24/7. After 9 pm the $100 lockout adds $50 for the night call. Call rather than text so we can head out right away, and Mitch texts the ETA.'),
+            ('Locked out on Canton Street at night. Do you still come?', 'Yes, 24/7. At night (after 9 pm), on Sundays and holidays, the $100 lockout adds $50. Call rather than text so we can head out right away, and Mitch texts the ETA.'),
             ('Do you cover the Roswell parks along the Chattahoochee?', 'Yes: the Nature Center, Riverside Park, Vickery Creek and Big Creek trailhead lots. Send the name of the lot and a photo of the car if you can.'),
         ],
     },
@@ -78,7 +78,7 @@ CITIES = {
         ],
         'faq': [
             ('Do you come to Lake Lanier Islands and the Buford marinas?', 'Yes. Lanier Islands, Buford Dam Park, West Bank Park and the ramps off Buford Dam Road. If the key is in the lake, we make a new one right at the lot, about an hour for most cars.'),
-            ('Locked out at the Mall of Georgia. How fast can you get there?', 'About 25 minutes from Cumming in normal traffic. Mitch texts the exact arrival time when he confirms. A lockout in Buford is a flat $100 in the daytime.'),
+            ('Locked out at the Mall of Georgia. How fast can you get there?', 'About 25 minutes from Cumming in normal traffic. Mitch texts the exact arrival time when he confirms. A lockout in Buford is a flat $100 in the daytime; nights, Sundays and holidays add $50.'),
         ],
     },
     'suwanee': {
@@ -89,7 +89,7 @@ CITIES = {
             'Prefer Spanish? Text us in Spanish and you get the price and the confirmation in Spanish. Prices in Suwanee are the same flat rates as the rest of Gwinnett: lockouts $100, keys at the listed price with no trip fee.',
         ],
         'faq': [
-            ('Do you cover events at Suwanee Town Center?', 'Yes, including evenings and festival nights. Text us the car and where it is parked. A lockout is a flat $100, plus $50 after 9 pm.'),
+            ('Do you cover events at Suwanee Town Center?', 'Yes, including evenings and festival nights. Text us the car and where it is parked. A lockout is a flat $100, plus $50 at night (after 9 pm), on Sundays and holidays.'),
             ('Can I get a spare key made at my office in Suwanee?', 'Yes. The office parks on Peachtree Industrial, Satellite Boulevard and Lawrenceville-Suwanee Road are a regular stop. Most spare keys take about an hour, and you can keep working while we do it.'),
         ],
     },
@@ -113,7 +113,7 @@ CITIES = {
             'Because it is so close, Sugar Hill is the easiest place to get a spare key before you need one. Pick a weekday or Saturday, Mitch comes to the driveway with the blanks and the programmer, and the new key is made and tested next to the one you already have.',
         ],
         'faq': [
-            ('Why is a lockout in Sugar Hill only $75?', 'Sugar Hill is next door to our base, so the drive is short. A lockout is a flat $75 in the daytime and $125 after 9 pm with the $50 night charge. Key jobs are at the listed price.'),
+            ('Why is a lockout in Sugar Hill only $75?', 'Sugar Hill is next door to our base, so the drive is short. A lockout is a flat $75 in the daytime Monday to Saturday and $125 at night (after 9 pm), on Sundays and holidays. Key jobs are at the listed price.'),
             ('Can you make a spare key at my house in Sugar Hill?', 'Yes, Monday to Saturday. Text the year, make and model, get the price, and pick a time. Sunday is for lockouts and emergencies only.'),
         ],
     },
@@ -125,7 +125,7 @@ CITIES = {
             'We also cover Downtown Duluth and the Town Green on festival weekends, Shorty Howell Park, Rogers Bridge Park on the Chattahoochee, and the homes and offices along Peachtree Industrial and Abbotts Bridge Road. Key jobs in Duluth are at the listed price with no extra trip fee.',
         ],
         'faq': [
-            ('Locked out after a game or a concert at Gas South Arena?', 'Call us. A lockout in Duluth is a flat $100, plus $50 after 9 pm. Send the lot name and a photo of the car if you can, and Mitch texts the arrival time.'),
+            ('Locked out after a game or a concert at Gas South Arena?', 'Call us. A lockout in Duluth is a flat $100, plus $50 at night (after 9 pm), on Sundays and holidays. Send the lot name and a photo of the car if you can, and Mitch texts the arrival time.'),
             ('Do you come to gated apartment complexes in Duluth?', 'Yes. Text the gate code, or meet us at the gate, and we come to the car in its spot. Keys get made right there in the lot.'),
         ],
     },
@@ -138,7 +138,7 @@ CITIES = {
         ],
         'faq': [
             ('Can you program a fob I bought online while I am at work in Peachtree Corners?', 'Often, yes. Send a photo of the fob and the car’s year, make and model. We check that the fob fits your car, then program it in the office lot while you keep working.'),
-            ('Why do key jobs in Peachtree Corners cost $50 more?', 'It covers the longer drive from Cumming. The key itself is the listed price. A lockout is a flat $125, and nights after 9 pm add $50.'),
+            ('Why do key jobs in Peachtree Corners cost $50 more?', 'It covers the longer drive from Cumming. The key itself is the listed price. A lockout is a flat $125, and nights (after 9 pm), Sundays and holidays add $50.'),
         ],
     },
     'norcross': {
@@ -162,7 +162,7 @@ CITIES = {
         ],
         'faq': [
             ('Can you come to the Northside Hospital Gwinnett parking deck during my shift?', 'Yes. Send the deck, the level and the car, and leave the key work to us. Most keys take about an hour, and we text you when it is done.'),
-            ('Is there an extra charge because Lawrenceville is 40 minutes away?', 'No. Key jobs in Lawrenceville are at the listed price with no trip fee. A lockout is a flat $100, plus $50 after 9 pm.'),
+            ('Is there an extra charge because Lawrenceville is 40 minutes away?', 'No. Key jobs in Lawrenceville are at the listed price with no trip fee. A lockout is a flat $100, plus $50 at night (after 9 pm), on Sundays and holidays.'),
         ],
     },
     'sandysprings': {
@@ -222,7 +222,7 @@ CITIES = {
         ],
         'faq': [
             ('Is Woodstock in your service area?', 'Yes. It is about 50 minutes from Cumming, so Mitch confirms the price and timing by text before he leaves. A lockout is a flat $125; key jobs add $50 for the drive.'),
-            ('Locked out in downtown Woodstock on a Friday night?', 'Call us. Lockouts are 24/7, and after 9 pm the night charge is $50. Tell us the street or the lot and Mitch texts the arrival time.'),
+            ('Locked out in downtown Woodstock on a Friday night?', 'Call us. Lockouts are 24/7; nights (after 9 pm), Sundays and holidays add $50. Tell us the street or the lot and Mitch texts the arrival time.'),
         ],
     },
     'dunwoody': {
@@ -233,7 +233,7 @@ CITIES = {
             'Key jobs in Dunwoody are at the listed price with no extra trip fee, and a lockout is a flat $100. Mitch texts the price first, then the arrival time.',
         ],
         'faq': [
-            ('Locked out at Perimeter Mall. What should I tell you?', 'The deck or the lot, the level and the nearest store entrance. Send a photo of the car if you can. A lockout is a flat $100, plus $50 after 9 pm.'),
+            ('Locked out at Perimeter Mall. What should I tell you?', 'The deck or the lot, the level and the nearest store entrance. Send a photo of the car if you can. A lockout is a flat $100, plus $50 at night (after 9 pm), on Sundays and holidays.'),
             ('Is there a trip charge to come to Dunwoody?', 'No. Key jobs in Dunwoody are at the listed price with no trip fee, and you get the exact price by text before anyone drives out.'),
         ],
     },
@@ -258,7 +258,7 @@ CITIES = {
         ],
         'faq': [
             ('Lost a key on a race weekend at Road Atlanta?', 'Call us with the lot and the car. Race weekends mean traffic on GA-53, so Mitch texts a real arrival time. We make the new key at the car, no tow needed.'),
-            ('Do you come to guests at Chateau Elan?', 'Yes, to the hotel and resort parking. Text the car and where it is parked; a lockout is a flat $125, plus $50 after 9 pm.'),
+            ('Do you come to guests at Chateau Elan?', 'Yes, to the hotel and resort parking. Text the car and where it is parked; a lockout is a flat $125, plus $50 at night (after 9 pm), on Sundays and holidays.'),
         ],
     },
     'marietta': {
@@ -293,7 +293,7 @@ CITIES = {
             'Most home calls come from the neighborhoods off Spring Road, Concord Road, Atlanta Road and South Cobb Drive. A spare key on a weekday or Saturday is the easiest job to plan here: you pick the time, we come to the driveway.',
         ],
         'faq': [
-            ('Locked out after a Braves game near The Battery?', 'Call us with the garage or lot and the car. Game-night traffic around I-285 and Cobb Parkway is heavy, so Mitch texts a real arrival time. A lockout is a flat $125, plus $50 after 9 pm.'),
+            ('Locked out after a Braves game near The Battery?', 'Call us with the garage or lot and the car. Game-night traffic around I-285 and Cobb Parkway is heavy, so Mitch texts a real arrival time. A lockout is a flat $125, plus $50 at night (after 9 pm), on Sundays and holidays.'),
             ('Why do key jobs in Smyrna cost $50 more?', 'Smyrna is about 50 minutes from our base, and the $50 covers the drive. The key itself is the listed price, and you get the total by text before we leave.'),
         ],
     },

@@ -27,7 +27,7 @@ STYLE = ('<style>.guide-body .contact-list{list-style:none;padding:0;margin:0 0 
          '.price-rows b{white-space:nowrap}</style>')
 
 HOURS = ('Lockouts and all keys lost: 24/7, including nights, Sundays and holidays. Spare keys, programming and other jobs: '
-         'Monday to Saturday. From 9 pm to 7 am there is a $50 night charge.')
+         'Monday to Saturday. Nights (9 pm to 7 am), Sundays and holidays add $50.')
 CALL = '<a href="tel:7702703333">(770) 270-3333</a>'
 
 
@@ -226,8 +226,8 @@ PAGES.append(dict(
         '<p>In Cumming, Forsyth County and Sugar Hill the price is as listed. From 12 to 25 miles quick fixes are $100. See <a href="/pricing/">prices</a> for all distances.</p>\n'
         '<h2>Why keys break</h2>\n<p>A worn key, a sticky ignition, or turning the key with a heavy key ring hanging from it. '
         'If your key is bent or the cuts are worn, make a fresh spare before it breaks: see <a href="/spare-key/">spare key</a>.</p>\n'
-        '<h2>When to call</h2>\n<p>Monday to Saturday, nights included (from 9 pm to 7 am there is a $50 night charge). '
-        'On Sunday I take only lockouts and all keys lost.</p>\n'),
+        '<h2>When to call</h2>\n<p>Monday to Saturday, nights included. On Sundays and holidays I take only lockouts and all keys lost. '
+        'Nights (9 pm to 7 am), Sundays and holidays add $50.</p>\n'),
     faq=[('How much does it cost to get a broken key out?', 'From $75 in Cumming, Forsyth County and Sugar Hill, $100 from 12 to 25 miles. A new key, if you need one, is priced separately.'),
          ('Will getting the key out damage the lock?', 'No, not with proper extraction tools. Damage usually comes from trying to dig the piece out with whatever is at hand.'),
          ('Can you make a new key from the broken one?', 'Usually yes. The two pieces show the cuts. If the piece is lost, I can cut a key from the lock or from the vehicle code.'),

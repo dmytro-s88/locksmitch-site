@@ -33,7 +33,7 @@ COUNTIES = {
             'On the east side of the county the lake takes over: Bald Ridge, Mary Alice Park and the ramps off Buford Dam Road. If your key is at the bottom of the lake or you’re locked out at a ramp, see our <a href="/lake-lanier/">Lake Lanier page</a>. We make the new key in the lot, so the car doesn’t need a tow.',
         ],
         'faq': [
-            ('How much is a car lockout in Forsyth County?', 'A daytime lockout is a flat $75 and a plain key without a chip is $75. Key jobs are at the listed price with no trip fee. Nights from 9 pm to 7 am add $50. You get the price before we drive out.'),
+            ('How much is a car lockout in Forsyth County?', 'A daytime lockout is a flat $75 and a plain key without a chip is $75. Key jobs are at the listed price with no trip fee. Nights (9 pm to 7 am), Sundays and holidays add $50. You get the price before we drive out.'),
             ('My address says Suwanee or Alpharetta, but I’m in Forsyth County. What do I pay?', 'Send us the address by call or text. We go by where the car actually is, and you get the exact price before we drive out.'),
             ('How fast can you get to me in Forsyth County?', 'We’re based in the county, so this is our shortest drive. Mitch texts you the arrival time when he confirms the job.'),
             ('Can you make a new key if I lost mine at Lake Lanier?', 'Yes. We make the key at the marina or ramp lot, so the car doesn’t need a tow to a dealer. Tell us which park or ramp you’re at, or text a pin from your map app.'),
@@ -61,7 +61,7 @@ COUNTIES = {
             'Lawrenceville, the county seat, is about 40 minutes from Cumming, so we confirm the price and timing by text before heading down. For Lilburn, Snellville, Dacula or Grayson, call or text the address and we tell you whether we can reach you and what it costs before anyone drives out. Prefer Spanish? <a href="/es/">Text us in Spanish</a> and you get the price and the confirmation in Spanish.',
         ],
         'faq': [
-            ('How much is a vehicle lockout in Gwinnett County?', 'In the daytime it’s a flat $75 in Sugar Hill, $100 in Buford, Suwanee, Duluth and Lawrenceville, and $125 in Peachtree Corners and Norcross. Nights from 9 pm to 7 am add $50. You get the price before we drive out.'),
+            ('How much is a vehicle lockout in Gwinnett County?', 'In the daytime it’s a flat $75 in Sugar Hill, $100 in Buford, Suwanee, Duluth and Lawrenceville, and $125 in Peachtree Corners and Norcross. Nights (9 pm to 7 am), Sundays and holidays add $50. You get the price before we drive out.'),
             ('Do you cover all of Gwinnett County?', 'We cover the cities listed on this page. For Lilburn, Snellville, Dacula or Grayson, call or text the address and we tell you whether we can reach you and what it costs.'),
             ('Can you come to a parking lot at the mall or an office park?', 'Yes. Tell us the lot and the car and we come straight to it. Most key jobs take about an hour once we arrive.'),
             ('Can I text you in Spanish?', 'Yes. Text us in Spanish at (770) 270-3333 and you get the price and the confirmation in Spanish.'),
@@ -89,7 +89,7 @@ COUNTIES = {
             'Sandy Springs is near the edge of our area, about 35 minutes from Cumming: City Springs, Perimeter Center, Northside Hospital Atlanta and the homes off Roswell Road. A lockout there is $125 and key jobs add $50 for the drive. Elsewhere in North Fulton a daytime lockout is a flat $100.',
         ],
         'faq': [
-            ('How much is a car lockout in North Fulton?', 'In the daytime it’s a flat $100 in Alpharetta, Milton, Johns Creek and Roswell, and $125 in Sandy Springs. Nights from 9 pm to 7 am add $50. You get the price before we drive out.'),
+            ('How much is a car lockout in North Fulton?', 'In the daytime it’s a flat $100 in Alpharetta, Milton, Johns Creek and Roswell, and $125 in Sandy Springs. Nights (9 pm to 7 am), Sundays and holidays add $50. You get the price before we drive out.'),
             ('Is there a trip fee in North Fulton?', 'Not for key jobs in Alpharetta, Milton, Johns Creek or Roswell: they’re at the listed price. Sandy Springs key jobs add $50 for the drive. Every price includes coming to you.'),
             ('Can you get into a parking deck at Avalon or Perimeter Center?', 'Yes. We drive in like any visitor. Text us the level, the row and the car, and we come straight to it.'),
             ('Can you make spare keys for several family cars in one visit?', 'Yes. List the cars when you text us and we bring blanks for each one, so nobody has to drive to a dealer and wait.'),
@@ -134,7 +134,7 @@ def local_section(c):
     rows = ''.join(city_line(s) for s in c['cities'])
     if c['name'] == 'Forsyth County':
         rows += '<li><b>The rest of the county:</b> lockout $75, key jobs at the listed price.</li>'
-    rows += '<li><b>Nights</b>, 9 pm to 7 am: +$50.</li>'
+    rows += '<li><b>Nights</b> (9 pm to 7 am), <b>Sundays and holidays</b>: +$50.</li>'
     near = ''.join('<li><a href="/' + s + '/">' + CITY_NAMES[s] + '</a></li>' for s in c['nearby'])
     return ('<section class="local" id="local">\n    <div class="wrap local-grid">\n      <div>\n'
             '        <h2>' + c['h2'] + '</h2>\n'

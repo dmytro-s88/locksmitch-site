@@ -18,7 +18,7 @@ CALL = '<a href="tel:7702703333">(770) 270-3333</a>'
 TEXT = '<a href="sms:+17702703333">(770) 270-3333</a>'
 SPANISH = ('Mitch no habla español, pero puede escribirle en español por texto o WhatsApp: él usa un traductor y le contesta con gusto.')
 HOURS = ('Aperturas y pérdida de todas las llaves: 24/7, también de noche, domingos y días festivos. Llaves de repuesto, programación '
-         'y otros trabajos: de lunes a sábado. De 9 pm a 7 am hay un cargo de noche de $50.')
+         'y otros trabajos: de lunes a sábado. De noche (9 pm a 7 am), los domingos y los días festivos se cobran $50 más.')
 STYLE = ('<style>.guide-body .price-rows{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:8px}'
          '.guide-body .price-rows li{margin:0;display:flex;justify-content:space-between;gap:16px;padding:10px 14px;border:1px solid var(--line);border-radius:10px}'
          '.guide-body .price-rows b{white-space:nowrap}</style>')
@@ -85,17 +85,17 @@ PAGES = [
          article=(
              '<h2>Respuesta rápida</h2>\n<p><strong>Si hay un niño o una mascota adentro y hace calor, llame primero al 911.</strong> '
              'Abrir el carro cuesta <strong>$75</strong> en Cumming y el condado de Forsyth, <strong>$100</strong> hasta 25 millas y <strong>$125</strong> hasta 40 millas. '
-             'De noche, de 9 pm a 7 am, hay un cargo de $50. Si hay un niño o una mascota encerrados, lo abrimos gratis.</p>\n'
+             'De noche (9 pm a 7 am), los domingos y los días festivos se cobran $50 más. Si hay un niño o una mascota encerrados, lo abrimos gratis.</p>\n'
              '<h2>Precios</h2>\n' + prices([('Cumming, Forsyth y Sugar Hill', '$75'), ('Hasta 25 millas', '$100'), ('Hasta 40 millas', '$125'),
-                                           ('De noche, de 9 pm a 7 am', '+$50'), ('Niño o mascota encerrados', 'gratis')]) +
+                                           ('De noche, domingos y días festivos', '+$50'), ('Niño o mascota encerrados', 'gratis')]) +
              '<h2>Qué no hacer</h2>\n<ul><li>No meta ganchos de ropa ni alambres por la ventana: dañan el hule y los cables de la puerta.</li>'
              '<li>No rompa una ventana si no es una emergencia: cuesta mucho más que abrir el carro.</li></ul>\n'
              '<h2>Cómo lo abrimos</h2>\n<p>Con herramientas para carros, como las del dealer: abrimos la cerradura o la puerta sin forzarla y sin dañar la pintura.</p>\n'
              '<h2>¿Perdió la llave en vez de dejarla adentro?</h2>\n<p>Entonces necesita una llave nueva: vea <a href="/es/llaves-de-carro/">llaves de carro</a>.</p>\n'
              '<h2>¿Habla español?</h2>\n<p>' + SPANISH + '</p>\n'),
-         faq=[('¿Cuánto cuesta abrir un carro?', 'Precio fijo: $75 en Cumming y Forsyth, $100 hasta 25 millas y $125 hasta 40 millas. De noche, de 9 pm a 7 am, hay un cargo de $50.'),
+         faq=[('¿Cuánto cuesta abrir un carro?', 'Precio fijo: $75 en Cumming y Forsyth, $100 hasta 25 millas y $125 hasta 40 millas. De noche (9 pm a 7 am), los domingos y los días festivos se cobran $50 más.'),
               ('¿Abrir el carro lo daña?', 'No, con las herramientas correctas. Los daños vienen de ganchos, alambres y de forzar la puerta.'),
-              ('¿Vienen de noche y el domingo?', 'Sí. Las aperturas se atienden 24/7, también de noche, domingos y días festivos.'),
+              ('¿Vienen de noche y el domingo?', 'Sí. Las aperturas se atienden 24/7, también de noche, domingos y días festivos. De noche (9 pm a 7 am), los domingos y los días festivos se cobran $50 más.'),
               ('¿Puedo escribir en español?', SPANISH)]),
     dict(slug='cerrajero-gainesville', en='/gainesville/', crumb='Cerrajero en Gainesville',
          title='Cerrajero de Autos en Gainesville, GA | LocksMitch',
@@ -114,7 +114,7 @@ PAGES = [
              '<h2>Cuándo llamar</h2>\n<p>' + HOURS + '</p>\n'
              '<h2>¿Habla español?</h2>\n<p>' + SPANISH + '</p>\n'),
          faq=[('¿Cuánto cuesta una llave de carro en Gainesville?', 'Igual que en Cumming: llave extra con chip desde $140, llave inteligente desde $180, todas las llaves perdidas desde $190. La visita está incluida.'),
-              ('¿Cuánto cuesta abrir un carro en Gainesville?', '$100, precio fijo. De noche, de 9 pm a 7 am, hay un cargo de $50.'),
+              ('¿Cuánto cuesta abrir un carro en Gainesville?', '$100, precio fijo. De noche (9 pm a 7 am), los domingos y los días festivos se cobran $50 más.'),
               ('¿Puedo escribir en español?', SPANISH)]),
     dict(slug='cerrajero-lawrenceville', en='/lawrenceville/', crumb='Cerrajero en Lawrenceville',
          title='Cerrajero de Autos en Lawrenceville, GA | LocksMitch',
@@ -133,7 +133,7 @@ PAGES = [
              '<h2>Cuándo llamar</h2>\n<p>' + HOURS + '</p>\n'
              '<h2>¿Habla español?</h2>\n<p>' + SPANISH + '</p>\n'),
          faq=[('¿Cuánto cuesta una llave de carro en Lawrenceville?', 'Igual que en Cumming: llave extra con chip desde $140, llave inteligente desde $180, todas las llaves perdidas desde $190. La visita está incluida.'),
-              ('¿Cuánto cuesta abrir un carro en Lawrenceville?', '$100, precio fijo. De noche, de 9 pm a 7 am, hay un cargo de $50.'),
+              ('¿Cuánto cuesta abrir un carro en Lawrenceville?', '$100, precio fijo. De noche (9 pm a 7 am), los domingos y los días festivos se cobran $50 más.'),
               ('¿Puedo escribir en español?', SPANISH)]),
 ]
 
