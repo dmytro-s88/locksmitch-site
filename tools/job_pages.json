@@ -2,6 +2,33 @@
   "note": "One page per real completed job: /jobs/<slug>/. Public file: no customer names, addresses, phones, prices or lead numbers. Only what really happened on the job. The slug must match the 'slug' of the same job in tools/jobs.json. Photo: assets/jobs/<slug>.webp (no faces, no plates, no house numbers). Optional: 'title_result' (short result added to the H1 after a colon), 'tip_title' (heading of the tip block), 'photos' (extra photos from the same job, each a different view: [{file in assets/jobs/, alt}]). Optional 'video': our own short video of the job {file and poster in assets/jobs/, seconds, published (YYYY-MM-DD), text (one sentence: what it shows), instagram (link)}; same rules as photos: no customer faces, plates or house numbers, and no sound track unless every part with speech is muted (then 'sound': true). Optional 'guide': {url, text}, a guide linked in the closing paragraph.",
   "pages": [
     {
+      "slug": "2023-chrysler-pacifica-hybrid-spare-smart-key-alpharetta",
+      "make": "Chrysler, Jeep, Dodge and RAM",
+      "make_page": "/jeep-dodge-ram-key-replacement/",
+      "service_page": "/spare-key/",
+      "city_page": "/alpharetta/",
+      "title": "2023 Chrysler Pacifica Hybrid Spare Smart Key in Alpharetta, GA",
+      "summary": "A second smart key added to a 2023 Chrysler Pacifica Hybrid that had only one, programmed at the van in Alpharetta. No dealer trip.",
+      "result_short": "Spare smart key added",
+      "problem": "The owner of a 2023 Chrysler Pacifica Hybrid in Alpharetta had only one smart key for the van and wanted a spare.",
+      "did": [
+        "Came to the van in Alpharetta.",
+        "Programmed a new smart key with the same seven-button layout as the original: locks, both sliding doors, liftgate, remote start and panic.",
+        "Tested the buttons and push-button start with the new key."
+      ],
+      "result": "The Pacifica now has two working smart keys, made at the van without a trip to the dealer.",
+      "tip": "Since 2018 the Pacifica has a Secure Gateway module that blocks key programming through the OBD port. A locksmith needs a registered FCA account in the programmer or a bypass cable at the gateway, so ask about it when you call around: a tool that cannot get past the gateway cannot add a key.",
+      "alt": "Two Chrysler Pacifica smart keys and a LocksMitch tag in front of the steering wheel",
+      "title_result": "Programmed at the Van",
+      "tip_title": "A tip on 2018 and newer Pacifica",
+      "photos": [
+        {
+          "file": "2023-chrysler-pacifica-hybrid-spare-smart-key-alpharetta-2.webp",
+          "alt": "Two seven-button Pacifica smart keys in front of the Chrysler steering wheel"
+        }
+      ]
+    },
+    {
       "slug": "2018-chevrolet-suburban-lockout-spare-smart-key-cumming",
       "make": "Chevrolet",
       "make_page": "/chevrolet-gmc-key-replacement/",
