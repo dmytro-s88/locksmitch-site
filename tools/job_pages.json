@@ -2,6 +2,38 @@
   "note": "One page per real completed job: /jobs/<slug>/. Public file: no customer names, addresses, phones, prices or lead numbers. Only what really happened on the job. The slug must match the 'slug' of the same job in tools/jobs.json. Photo: assets/jobs/<slug>.webp (no faces, no plates, no house numbers). Optional: 'title_result' (short result added to the H1 after a colon), 'tip_title' (heading of the tip block), 'photos' (extra photos from the same job, each a different view: [{file in assets/jobs/, alt}]). Optional 'video': our own short video of the job {file and poster in assets/jobs/, seconds, published (YYYY-MM-DD), text (one sentence: what it shows), instagram (link)}; same rules as photos: no customer faces, plates or house numbers, and no sound track unless every part with speech is muted (then 'sound': true). Optional 'guide': {url, text}, a guide linked in the closing paragraph.",
   "pages": [
     {
+      "slug": "2018-ferrari-488-spider-spare-smart-key-atlanta",
+      "make": "Ferrari",
+      "make_page": "/ferrari-key-replacement/",
+      "service_page": "/spare-key/",
+      "city_page": "/",
+      "title": "2018 Ferrari 488 Spider Spare Smart Key in Atlanta, GA",
+      "summary": "A new smart key programmed to a 2018 Ferrari 488 Spider right at the car in Atlanta. No trailer to the dealer.",
+      "result_short": "New smart key programmed",
+      "problem": "The 2018 Ferrari 488 Spider had only the original smart key, and the owner wanted a spare without trailering the car to a Ferrari dealer.",
+      "did": [
+        "Came to the car at a shop in Atlanta.",
+        "Programmed a new four-button smart key to the car.",
+        "Cut the emergency blade that hides inside the key.",
+        "Tested the new key: buttons and push-button start."
+      ],
+      "result": "The 488 Spider now has a working spare smart key, made on the spot without a trip to the dealer.",
+      "tip_title": "Before you buy a Ferrari key online",
+      "tip": "Ferrari keys that look the same are not always the same inside, and a key that will not program can leave the car stuck. Send the locksmith a photo of your key and the VIN first, and buy the new key only after they confirm it.",
+      "alt": "Red and silver Ferrari smart keys and a LocksMitch tag in front of a red Ferrari 488 Spider",
+      "title_result": "Programmed On the Spot",
+      "photos": [
+        {
+          "file": "2018-ferrari-488-spider-spare-smart-key-atlanta-2.webp",
+          "alt": "Two Ferrari smart keys in front of the 488 steering wheel"
+        },
+        {
+          "file": "2018-ferrari-488-spider-spare-smart-key-atlanta-3.webp",
+          "alt": "Ferrari smart keys held behind the 488 Spider"
+        }
+      ]
+    },
+    {
       "slug": "2023-chrysler-pacifica-hybrid-spare-smart-key-alpharetta",
       "make": "Chrysler, Jeep, Dodge and RAM",
       "make_page": "/jeep-dodge-ram-key-replacement/",
