@@ -1,6 +1,7 @@
 {
   "note": "Real completed jobs, newest first. Public file: only vehicle, service, city and month. No names, addresses, phones, prices or lead numbers. Optional \"slug\": the job has its own page /jobs/<slug>/ (texts in tools/job_pages.json).",
   "jobs": [
+    {"date": "2026-12", "vehicle": "2020 Ford F-150", "service": "All keys lost", "city": "Marietta"},
     {"date": "2026-11", "vehicle": "2023 Chrysler Pacifica Hybrid", "service": "Spare smart key", "city": "Alpharetta", "slug": "2023-chrysler-pacifica-hybrid-spare-smart-key-alpharetta"},
     {"date": "2026-11", "vehicle": "2018 Chevrolet Suburban", "service": "Lockout and spare smart key", "city": "Cumming", "slug": "2018-chevrolet-suburban-lockout-spare-smart-key-cumming"},
     {"date": "2026-11", "vehicle": "2004 Honda CR-V", "service": "Lockout", "city": "Sugar Hill"},
