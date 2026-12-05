@@ -230,7 +230,7 @@ PAGES.append(dict(
         'Nights (9 pm to 7 am), Sundays and holidays add $50.</p>\n'),
     faq=[('How much does it cost to get a broken key out?', 'From $75 in Cumming, Forsyth County and Sugar Hill, $100 from 12 to 25 miles. A new key, if you need one, is priced separately.'),
          ('Will getting the key out damage the lock?', 'No, not with proper extraction tools. Damage usually comes from trying to dig the piece out with whatever is at hand.'),
-         ('Can you make a new key from the broken one?', 'Usually yes. The two pieces show the cuts. If the piece is lost, I can cut a key from the lock or from the vehicle code.'),
+         ('Can you make a new key from the broken one?', 'Usually yes. The two pieces show the cuts. If the piece is lost, I can cut a key from the lock.'),
          ('The key broke in the ignition. Will my car start after?', 'Once the piece is out and you have a working key, yes. If the car has a chip key, a new key also needs programming, which I do at the car.')]))
 
 PAGES.append(dict(
@@ -316,7 +316,7 @@ PAGES.append(dict(
     desc='Answers about LocksMitch: prices, hours, Sunday calls, payment, warranty, smart keys, all keys lost and how a mobile locksmith visit works.',
     article=None,
     faq=[('Is it cheaper than the dealership?', 'Usually, and you skip the tow. The dealer needs the car on their lot; I do the same programming in your driveway. Send the vehicle details and I quote it.'),
-         ('Can you make a key if I have lost every one?', 'Yes. That is the <a href="/all-keys-lost/">all keys lost</a> job, from $190. I cut the key from your vehicle’s code and program it on site.'),
+         ('Can you make a key if I have lost every one?', 'Yes. That is the <a href="/all-keys-lost/">all keys lost</a> job, from $190. I make the key from the car itself and program it on site.'),
          ('Do you work on push-to-start and smart keys?', 'Yes, for most makes. See <a href="/push-to-start-smart-key/">push-to-start smart key</a>. Tell me the year, make and model and I confirm before coming out.'),
          ('How much does a car lockout cost?', 'Flat rate: $75 in Cumming and Forsyth County, $100 up to 25 miles, $125 up to 40 miles. See <a href="/car-lockout/">car lockout</a>.'),
          ('What are your hours?', HOURS),

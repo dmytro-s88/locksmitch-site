@@ -66,14 +66,14 @@ PAGES = [
              '<li><strong>Llave inteligente</strong>: el carro arranca con un botón y la llave en el bolsillo.</li></ul>\n'
              '<h2>Precios</h2>\n' + KEY_PRICES +
              '<p>El precio exacto depende de la marca, el año y el tipo de llave. Vea todos los <a href="/es/precios/">precios</a>.</p>\n'
-             '<h2>Si perdió todas las llaves</h2>\n<p>No necesita la llave original. Hacemos la llave nueva con el código del carro, la cortamos y la programamos ahí mismo. '
+             '<h2>Si perdió todas las llaves</h2>\n<p>No necesita la llave original. Hacemos la llave nueva a partir del carro, la cortamos y la programamos ahí mismo. '
              'Para eso necesitamos ver que el carro es suyo: una identificación con foto y el registro, el título o la tarjeta del seguro.</p>\n'
              '<h2>Le robaron la llave</h2>\n<p>Al programar la llave nueva podemos borrar la llave robada de la memoria del carro, para que ya no lo arranque. '
              'Con una llave nueva nuestra es gratis; solo borrar, desde $89.</p>\n'
              '<h2>Cuándo llamar</h2>\n<p>' + HOURS + '</p>\n'
              '<h2>¿Habla español?</h2>\n<p>' + SPANISH + '</p>\n'),
          faq=[('¿Cuánto cuesta una llave de carro nueva?', 'Una llave extra con chip desde $140, una llave con control desde $150, una llave inteligente desde $180 y todas las llaves perdidas desde $190. La visita está incluida.'),
-              ('¿Pueden hacer una llave sin la original?', 'Sí. Es el trabajo de todas las llaves perdidas: hacemos la llave con el código del carro y la programamos en su carro.'),
+              ('¿Pueden hacer una llave sin la original?', 'Sí. Es el trabajo de todas las llaves perdidas: hacemos la llave a partir del carro y la programamos ahí mismo.'),
               ('¿Necesito llevar el carro al dealer?', 'No. Vamos hasta su carro con la máquina de corte y el programador.'),
               ('¿Trabajan el domingo?', 'El domingo solo atendemos aperturas y todas las llaves perdidas. Las llaves de repuesto se hacen de lunes a sábado.'),
               ('¿Puedo escribir en español?', SPANISH)]),
