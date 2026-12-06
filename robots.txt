@@ -3,6 +3,7 @@ Allow: /
 Disallow: /form-backend/
 Disallow: /sms/
 Disallow: /notrack/
+Disallow: /tesla/
 
 # AI search and answer bots, allowed by name
 User-agent: GPTBot
@@ -21,5 +22,6 @@ Allow: /
 Disallow: /form-backend/
 Disallow: /sms/
 Disallow: /notrack/
+Disallow: /tesla/
 
 Sitemap: https://locksmitch.com/sitemap.xml

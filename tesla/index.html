@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tesla sign-in | LocksMitch</title>
+<style>body{font:17px -apple-system,Arial,sans-serif;margin:24px;background:#0E1311;color:#eee}</style>
+</head>
+<body>
+<p id="m">Finishing the Tesla sign-in...</p>
+<script>
+// Tesla returns here after sign-in (redirect URI of the LocksMitch Bot app); the code goes straight to the bot, which checks the one-time state
+(function () {
+  var q = new URLSearchParams(location.search), m = document.getElementById('m');
+  if (q.get('code') && q.get('state')) {
+    location.replace('https://script.google.com/macros/s/AKfycbynxb1ruxrGOtdWw-uGXRYzHs_Pz7L-ad5lc9KdyqKUzbRcSfJ1-L97VLvmfUbY_cZh/exec?tesla_code=' +
+      encodeURIComponent(q.get('code')) + '&state=' + encodeURIComponent(q.get('state')));
+  } else {
+    m.textContent = q.get('error') ? 'Tesla sign-in was not finished: ' + q.get('error') + '. Send /tesla to the bot to try again.' : 'Nothing to do here.';
+  }
+})();
+</script>
+</body>
+</html>

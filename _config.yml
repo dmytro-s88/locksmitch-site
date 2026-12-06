@@ -1,0 +1,2 @@
+# GitHub Pages (Jekyll) skips dot folders; Tesla Fleet API needs its public key under /.well-known/
+include: [".well-known"]
