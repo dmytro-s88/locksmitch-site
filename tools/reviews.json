@@ -1,8 +1,39 @@
 {
   "source": "Google",
   "profile_url": "https://g.page/r/CZ9reQq45jlvEBM",
-  "checked": "2026-11-29",
+  "checked": "2026-12-07",
   "reviews": [
+    {
+      "name": "Faith Sloat",
+      "rating": 5,
+      "date": "2026-12-06",
+      "service": "New car key at work",
+      "text": "Absolutely wonderful experience! They came right to my workplace to make a key, and they were both so sweet, friendly, and professional. They had the key made and programmed in under an hour! Fast, convenient, and great service. I would definitely recommend supporting this small business!",
+      "source": "Google"
+    },
+    {
+      "name": "Anna Dollar",
+      "rating": 5,
+      "date": "2026-12-05",
+      "service": "Two new keys, 1990 Mazda Miata",
+      "text": "Other locksmiths couldn't figure out how to decode the ignition cylinder on our 1990 Mazda Miata, but Mitch kept working the problem. He even took the cylinder home with him, and in the end he decoded it and cut us two new keys. I really appreciate his work ethic and that he wouldn't give up on this little car. I'd highly recommend LocksMitch for any automotive locksmith job.",
+      "source": "Google"
+    },
+    {
+      "name": "Optima Performance Training JB",
+      "rating": 5,
+      "date": "2026-12-04",
+      "text": "This was the best locksmith experience I've ever had. Reliable, punctual, with the best prices. Killing the market!! He came in clutch for me big time.",
+      "source": "Google"
+    },
+    {
+      "name": "Joseph Lawer",
+      "rating": 5,
+      "date": "2026-12-03",
+      "service": "Lost keys, same day",
+      "text": "Great company, they were able to help me the same day I lost my keys and for a great price, I highly recommend them",
+      "source": "Google"
+    },
     {
       "name": "Blair Enfield",
       "rating": 5,
