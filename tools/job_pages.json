@@ -2,6 +2,28 @@
   "note": "One page per real completed job: /jobs/<slug>/. Public file: no customer names, addresses, phones, prices or lead numbers. Only what really happened on the job. The slug must match the 'slug' of the same job in tools/jobs.json. Photo: assets/jobs/<slug>.webp (no faces, no plates, no house numbers). Optional: 'title_result' (short result added to the H1 after a colon), 'tip_title' (heading of the tip block), 'photos' (extra photos from the same job, each a different view: [{file in assets/jobs/, alt}]). Optional 'video': our own short video of the job {file and poster in assets/jobs/, seconds, published (YYYY-MM-DD), text (one sentence: what it shows), instagram (link)}; same rules as photos: no customer faces, plates or house numbers, and no sound track unless every part with speech is muted (then 'sound': true). Optional 'guide': {url, text}, a guide linked in the closing paragraph.",
   "pages": [
     {
+      "slug": "2014-ford-escape-titanium-new-smart-key-marietta",
+      "make": "Ford",
+      "make_page": "/ford-key-replacement/",
+      "service_page": "/key-programming/",
+      "city_page": "/marietta/",
+      "title": "2014 Ford Escape Titanium New Smart Key in Marietta, GA",
+      "title_result": "Programmed On Site",
+      "summary": "The only smart key for a 2014 Ford Escape Titanium stopped starting the car. A new 5-button smart key was programmed to the car on site in Marietta.",
+      "result_short": "New smart key programmed",
+      "problem": "The owner of a 2014 Ford Escape Titanium in Marietta had one smart key, and it stopped starting the car, even after new batteries in the car and in the fob.",
+      "did": [
+        "Came to the car in Marietta.",
+        "Read the chip of the owner's key to match the right smart key for this Escape.",
+        "Programmed a new 5-button smart key to the car.",
+        "Checked that the car starts with the new key."
+      ],
+      "result": "The Escape starts with its new smart key again, with no tow and no dealer visit.",
+      "tip_title": "A tip on 2013 to 2016 Escape smart keys",
+      "tip": "Two Ford smart keys look the same and carry the same FCC ID, M3N5WY8609, but the chip inside is different. A 2013 to 2016 Escape needs part number 164-R7995; the look-alike 164-R8092 is for Edge, Explorer and later Escape and will not program. If you buy a key yourself, check the part number, not just the FCC ID.",
+      "alt": "New Ford smart key and a LocksMitch tag in front of the Escape steering wheel"
+    },
+    {
       "slug": "2018-ram-1500-spare-key-cumming",
       "make": "Jeep, Dodge and RAM",
       "make_page": "/jeep-dodge-ram-key-replacement/",
