@@ -2,6 +2,126 @@
   "note": "One page per real completed job: /jobs/<slug>/. Public file: no customer names, addresses, phones, prices or lead numbers. Only what really happened on the job. The slug must match the 'slug' of the same job in tools/jobs.json. Photo: assets/jobs/<slug>.webp (no faces, no plates, no house numbers). Optional: 'title_result' (short result added to the H1 after a colon), 'tip_title' (heading of the tip block), 'photos' (extra photos from the same job, each a different view: [{file in assets/jobs/, alt}]). Optional 'video': our own short video of the job {file and poster in assets/jobs/, seconds, published (YYYY-MM-DD), text (one sentence: what it shows), instagram (link)}; same rules as photos: no customer faces, plates or house numbers, and no sound track unless every part with speech is muted (then 'sound': true). Optional 'guide': {url, text}, a guide linked in the closing paragraph.",
   "pages": [
     {
+      "slug": "2018-ram-1500-spare-key-cumming",
+      "make": "Jeep, Dodge and RAM",
+      "make_page": "/jeep-dodge-ram-key-replacement/",
+      "service_page": "/spare-key/",
+      "city_page": "/cumming/",
+      "title": "2018 Ram 1500 Spare Key in Cumming, GA",
+      "title_result": "Second Key Made at the Truck",
+      "summary": "A 2018 Ram 1500 was down to one key. A spare fobik was programmed to the truck right in a parking lot in Cumming.",
+      "result_short": "Spare fobik programmed",
+      "problem": "The owner of a 2018 Ram 1500 in Cumming had only one key for the truck and wanted a spare.",
+      "did": [
+        "Came to the truck in a parking lot in Cumming.",
+        "Programmed a new fobik to the truck.",
+        "Checked that the new key starts the truck."
+      ],
+      "result": "The Ram now has two working keys. If one gets lost, the next key is a quick copy, not an all keys lost job.",
+      "tip_title": "A tip on Ram fobiks",
+      "tip": "Ram fobiks look alike, but the buttons differ: some have only lock, unlock and panic, others add remote start or air suspension. Send a photo of your key before the visit so the spare comes with the same buttons.",
+      "alt": "Two Ram fobiks and a LocksMitch tag in front of a gray 2018 Ram 1500"
+    },
+    {
+      "slug": "2001-mercedes-benz-clk55-amg-new-key-atlanta",
+      "make": "Mercedes-Benz",
+      "make_page": "/mercedes-key-replacement/",
+      "service_page": "/key-programming/",
+      "city_page": "/",
+      "title": "2001 Mercedes-Benz CLK55 AMG New Key in Atlanta, GA",
+      "title_result": "Programmed on the Bench",
+      "summary": "A new key for a 2001 Mercedes-Benz CLK55 AMG in Atlanta. The ignition switch would not give its password at the car, so the key was programmed to it on the bench.",
+      "result_short": "New key programmed, the car starts",
+      "problem": "The owner of a 2001 Mercedes-Benz CLK55 AMG needed a new key. On this early Mercedes the ignition switch (EIS) would not give up its password to the programmer at the car.",
+      "did": [
+        "Came to the car at a shop in Atlanta and tried to add the key through the car: the ignition switch did not give the password.",
+        "Took the ignition switch out of the car and programmed the new key to it on the bench.",
+        "Put the ignition switch back in the car.",
+        "Started the car with the new key."
+      ],
+      "result": "The new key starts the CLK55's AMG V8, with no trip to the dealer.",
+      "tip_title": "A tip on 1990s and early 2000s Mercedes",
+      "tip": "On these cars the ignition switch often will not give its password at the car. If a programmer keeps failing there, stop and work on the bench instead: going over the same step again and again with the only working key can knock that key out of sync with the car.",
+      "alt": "Two Mercedes-Benz keys and a LocksMitch tag in front of the CLK55 AMG steering wheel"
+    },
+    {
+      "slug": "2024-toyota-corolla-cross-spare-smart-key-cumming",
+      "make": "Toyota",
+      "make_page": "/toyota-key-replacement/",
+      "service_page": "/spare-key/",
+      "city_page": "/cumming/",
+      "title": "2024 Toyota Corolla Cross Spare Smart Key in Cumming, GA",
+      "title_result": "Made at the Owner's Work",
+      "summary": "A spare smart key for a 2024 Toyota Corolla Cross, made and programmed in under an hour in the parking lot of the owner's work in Cumming.",
+      "result_short": "Spare smart key programmed",
+      "problem": "The owner of a 2024 Toyota Corolla Cross in Cumming wanted a spare smart key but could not leave work.",
+      "did": [
+        "Came to the car in the parking lot of the owner's work in Cumming.",
+        "Read the chip of the original key to match the right smart key.",
+        "Programmed a new push-button smart key to the car."
+      ],
+      "result": "The Corolla Cross now has a spare smart key. It took under an hour, and the owner went right back to her day.",
+      "tip_title": "A tip on the Corolla Cross",
+      "tip": "The Corolla Cross comes either with a push-button start and a smart key, or with a regular key you turn. Tell the locksmith which one your car has when you call, so the right key comes with them.",
+      "alt": "New Toyota smart key and a LocksMitch tag in front of the Corolla Cross steering wheel"
+    },
+    {
+      "slug": "2015-toyota-tacoma-all-keys-lost-kennesaw",
+      "make": "Toyota",
+      "make_page": "/toyota-key-replacement/",
+      "service_page": "/all-keys-lost/",
+      "city_page": "/kennesaw/",
+      "title": "2015 Toyota Tacoma All Keys Lost in Kennesaw, GA",
+      "title_result": "New Flip Key in the Parking Lot",
+      "summary": "Every key to a 2015 Toyota Tacoma was lost. A new flip key was cut and programmed in the parking lot in Kennesaw, in the evening rain. No tow, no dealer.",
+      "result_short": "New flip key cut and programmed",
+      "problem": "Every key to a 2015 Toyota Tacoma in Kennesaw was lost, so there was no key to copy.",
+      "did": [
+        "Came to the truck in a parking lot in Kennesaw late in the evening, in rain and fog.",
+        "Cut a new flip key for the truck on site.",
+        "Programmed the new key to the truck."
+      ],
+      "result": "The Tacoma has a working key again, made from scratch at the truck without a tow or a dealer.",
+      "tip_title": "A tip on 2011 to 2015 Tacoma",
+      "tip": "When no key is left, not every key programmer can add a key to these trucks: some only work when you still have a key. When you call around, ask if the locksmith can do all keys lost on your year.",
+      "alt": "New Toyota flip key and a LocksMitch tag in front of the Tacoma steering wheel at night"
+    },
+    {
+      "slug": "1990-mazda-miata-all-keys-lost-cumming",
+      "make": "Mazda",
+      "make_page": "/mazda-key-replacement/",
+      "service_page": "/all-keys-lost/",
+      "city_page": "/cumming/",
+      "title": "1990 Mazda Miata All Keys Lost in Cumming, GA",
+      "title_result": "Key Made From the Ignition",
+      "summary": "A 1990 Mazda Miata in a storage unit in Cumming had no key. Its doors, trunk and ignition were all on different keys, so the ignition was read on its own and two new keys were cut to it.",
+      "result_short": "Two new keys, the car drives again",
+      "problem": "A 1990 Mazda Miata sat in a storage unit in Cumming with no key. Keys cut before by another locksmith did not turn the ignition.",
+      "did": [
+        "Decoded the driver's door lock and cut a key to it. It opened the door but did not turn the ignition.",
+        "Checked the passenger door and the trunk: each was on yet another key.",
+        "Took the ignition cylinder out, read it on the bench and cut a key to it.",
+        "Put the ignition back, started the car and drove it out of the storage unit."
+      ],
+      "result": "The Miata has two new keys that turn its ignition, and it drove out of storage on its own.",
+      "tip_title": "A tip on old cars",
+      "tip": "On an old car the locks are not always on one key, often because a part was replaced years ago. A key decoded from a door may open the door and still not turn the ignition. Then the ignition has to be read by itself. The 1990 Miata has no chip in the key, so once the cut is right, the key starts the car.",
+      "alt": "Two new keys and a LocksMitch tag in front of the silver 1990 Mazda Miata",
+      "photos": [
+        {
+          "file": "1990-mazda-miata-all-keys-lost-cumming-2.webp",
+          "alt": "The two new Miata keys held in front of the car"
+        }
+      ],
+      "video": {
+        "file": "1990-mazda-miata-all-keys-lost-cumming.mp4",
+        "poster": "1990-mazda-miata-all-keys-lost-cumming-video.webp",
+        "seconds": 29,
+        "published": "2026-12-08",
+        "text": "The car in storage, the decoded door, the other locks on other keys, the ignition taken apart, the new key turning it, and the drive out of storage."
+      }
+    },
+    {
       "slug": "2018-ferrari-488-spider-spare-smart-key-atlanta",
       "make": "Ferrari",
       "make_page": "/ferrari-key-replacement/",
@@ -92,7 +212,14 @@
       "result": "The truck has working keys again and starts, made on the spot without a tow.",
       "tip_title": "A tip on older trucks",
       "tip": "On an older truck the door and the ignition can be on different keys, often after a part was replaced years ago. If your old key fit only one of them, tell the locksmith: it changes how the new key is made.",
-      "alt": "Two new keys and a LocksMitch tag in front of the Chevrolet steering wheel"
+      "alt": "Two new keys and a LocksMitch tag in front of the Chevrolet steering wheel",
+      "video": {
+        "file": "2000-chevrolet-ck-truck-all-keys-lost-waleska.mp4",
+        "poster": "2000-chevrolet-ck-truck-all-keys-lost-waleska-video.webp",
+        "seconds": 13,
+        "published": "2026-12-08",
+        "text": "Decoding the door lock, the ignition taken apart, the new key, and the truck starting and running."
+      }
     },
     {
       "slug": "2023-chrysler-pacifica-hybrid-spare-smart-key-alpharetta",
