@@ -1,6 +1,7 @@
 """One page per car model, built only from our own jobs: /<make>-key-replacement/<model>/.
 
-A model gets a page when tools/jobs.json has at least two real jobs for it. The job list on the page is read from
+A model gets a page when tools/jobs.json has at least two real jobs for it. The list is titled "Recent <model> jobs" (Dima, 2026-12-09: it must not read as if these were the only jobs
+ever done on the model; no "so far", no job count). The job list on the page is read from
 tools/jobs.json (rows) and tools/job_pages.json (photo, result, link), so a new job of that model shows up on the next run.
 The texts below ("showed", "faq") are written by hand from those jobs: nothing about a year or a key type that we did not
 do ourselves. When a new job changes the picture, edit the text here.
@@ -44,7 +45,7 @@ MODELS = [
                  'A second key for the same truck in the same visit is 50% off. Ford 2021 and newer is confirmed per truck before I quote. Nights, Sundays and holidays add $50. Every price includes coming to you.',
         'faq': [
             ('Can you make an F-150 key if I lost every key?', 'Yes. I did it on a 2010 F-150 in Cumming and on a 2020 F-150 in Marietta. The door lock is read at the truck, the keys are cut and programmed there, and the truck is not towed anywhere.'),
-            ('Why do I get two keys when all keys are lost?', 'With no working key left, these Ford trucks need two keys programmed in the same session before the engine starts. That is why both all-keys-lost F-150 jobs ended with two keys.'),
+            ('Why do I get two keys when all keys are lost?', 'With no working key left, these Ford trucks need two keys programmed in the same session before the engine starts. That is why both all-keys-lost jobs above ended with two keys.'),
             ('How do I know which key my F-150 has?', 'Tell me the year and whether the truck starts with a key in the ignition or with a Start button. A photo of the old key works too. I check the right key before I drive out.'),
         ],
     },
@@ -58,7 +59,7 @@ MODELS = [
             ('No key at all.', 'One 2011 Camry had nothing to copy. Two new keys were made from scratch at the car, programmed and tested on start, lock and unlock.'),
             ('A key that snapped in half.', 'On the other 2011 Camry the key broke. I read the door lock to get the cuts, cut a new key on site and programmed it.'),
             ('A flip key instead of the old one.', 'Both cars came with a remote head key. The owners now have flip keys, like on newer Toyotas: the same lock, unlock and start, and the blade folds away.'),
-            ('Only 2011 so far.', 'Both jobs were 2011 cars that start with a key in the ignition. For another year, or a Camry with a Start button, send the year and I check the key before I come.'),
+            ('Both were 2011 cars.', 'Both of these Camrys start with a key in the ignition. For another year, or a Camry with a Start button, send the year and I check the key before I come.'),
         ],
         'price': 'Camry keys follow our Toyota prices: a key with a chip from $140, a flip key with remote from $150, a push-to-start smart key from $200. All keys lost adds $50 to $150. '
                  'A second key for the same car in the same visit is 50% off. Nights, Sundays and holidays add $50. Every price includes coming to you.',
@@ -118,7 +119,7 @@ MODELS = [
             ('Both had only one key.', 'A 2022 and a 2025 Sienna Hybrid in Suwanee each had a single smart key. The owners wanted a second one before anything happened to the first.'),
             ('All the buttons work.', 'On both cars the new key has the same buttons as the original: locks, both sliding doors, liftgate and panic. I tested them and the push-button start before leaving.'),
             ('A genuine Toyota key when you want one.', 'The 2025 got a genuine Toyota (OEM) smart key, so both of its keys are the same.'),
-            ('Only spares so far.', 'Both Siennas still had one working key. If every key is lost, send the year and I check the car first, then quote.'),
+            ('Both were second keys.', 'Both Siennas still had one working key. If every key is lost, send the year and I check the car first, then quote.'),
         ],
         'price': 'Sienna keys follow our Toyota prices: a key with a chip from $140, a key with remote from $150, a push-to-start smart key from $200. All keys lost adds $50 to $150. '
                  'A second key for the same car in the same visit is 50% off. Nights, Sundays and holidays add $50. Every price includes coming to you.',
@@ -138,7 +139,7 @@ MODELS = [
             ('Two Highlanders in one visit.', 'An auto dealer in Cumming needed spare keys for cars on the lot, among them a 2017 and a 2019 Highlander. Both got a new smart key in the same visit.'),
             ('The liftgate button.', 'On the 2019 I set up the liftgate button on the new key so it opens the hatch, then tested the buttons, the keyless entry and the push start.'),
             ('Same shell, different board.', 'Toyota smart keys that look the same outside can have different boards inside. A key with the wrong board may start the car but not open the doors by touch, so I pick the key by the board of your original.'),
-            ('Only spares so far.', 'Both Highlanders still had one working key. A spare made then costs less than replacing a lost only key. If every key is lost, send the year and I check the car first, then quote.'),
+            ('Both were second keys.', 'Both Highlanders still had one working key. A spare made then costs less than replacing a lost only key. If every key is lost, send the year and I check the car first, then quote.'),
         ],
         'price': 'Highlander keys follow our Toyota prices: a key with a chip from $140, a key with remote from $150, a push-to-start smart key from $200. All keys lost adds $50 to $150. '
                  'A second key for the same car in the same visit is 50% off. Nights, Sundays and holidays add $50. Every price includes coming to you.',
@@ -232,18 +233,16 @@ def build(m, tpl, jobs, pages):
                     '<b>%s</b><span>%s · %s, GA · %s</span></a></li>' % (
                         j['slug'], j['slug'], esc(pages[j['slug']]['alt']), esc(j['vehicle']), esc(pages[j['slug']]['result_short']),
                         esc(j['city']), month(j['date'])) for j in with_page)
-    n = len(mine)
-    count = {2: 'Two', 3: 'Three', 4: 'Four', 5: 'Five'}.get(n, str(n))
     article = (
-        '<p>%s %s jobs so far. Each one was done where the %s stood, and everything on this page comes from those jobs.</p>\n'
-        '<h2>%s jobs I have done</h2>\n<ul class="model-jobs">%s</ul>\n%s'
+        '<p>These are recent %s jobs. Each one was done where the %s stood, and everything on this page comes from jobs like these.</p>\n'
+        '<h2>Recent %s jobs</h2>\n<ul class="model-jobs">%s</ul>\n%s'
         '<h2>What these jobs showed</h2>\n<ul>%s</ul>\n'
         '<h2>What %s keys cost</h2>\n<p>%s <a href="/pricing/">Full price list</a>.</p>\n'
         '<h2>Questions about %s keys</h2>\n%s\n'
         '<h2>Need a key for your %s?</h2>\n<p>Call or text <a href="tel:7702703333">(770) 270-3333</a> with the year. '
         'You get the price before I drive out. More: <a href="/%s/">%s keys</a>, <a href="/all-keys-lost/">all keys lost</a>, '
         '<a href="/spare-key/">spare key</a>, <a href="/jobs/">all recent jobs</a>.</p>'
-    ) % (count, esc(name), m['thing'], esc(m['model']), rows,
+    ) % (esc(name), m['thing'], esc(m['model']), rows,
          '<ul class="job-cards">%s</ul>\n' % cards if cards else '',
          ''.join('<li><b>%s</b> %s</li>' % (esc(a), esc(b)) for a, b in m['showed']),
          esc(m['model']), esc(m['price']), esc(m['model']),
