@@ -569,7 +569,9 @@
       "result": "The 2019 Highlander got a working spare smart key in the same visit as the 2017.",
       "tip_title": "A tip on Toyota smart keys",
       "tip": "Toyota smart keys that look the same on the outside can have different boards inside. A key with the wrong board may start the car but not open the doors by touch, so the right key is picked by the board of your original, not by the shell.",
-      "alt": "Toyota smart key and a LocksMitch card in front of the Highlander steering wheel"
+      "alt": "Toyota smart key and a LocksMitch card in front of the Highlander steering wheel",
+      "model_page": "/toyota-key-replacement/highlander/",
+      "model": "Highlander"
     },
     {
       "slug": "2017-toyota-highlander-spare-smart-key-cumming",
@@ -590,7 +592,9 @@
       "tip": "Selling or buying a used car with one key? A spare made while one key still works costs less than replacing a lost only key.",
       "alt": "Toyota smart key held in front of the Highlander steering wheel",
       "title_result": "Programmed on the Lot",
-      "tip_title": "A tip when you buy a used car with one key"
+      "tip_title": "A tip when you buy a used car with one key",
+      "model_page": "/toyota-key-replacement/highlander/",
+      "model": "Highlander"
     },
     {
       "slug": "2019-honda-accord-spare-smart-key-cumming",
@@ -864,7 +868,9 @@
       "tip": "A second key made while one key still works costs less and takes less time than replacing a lost only key on a new Toyota.",
       "alt": "Two genuine Toyota smart keys held in front of the 2025 Sienna Hybrid steering wheel",
       "title_result": "Programmed at the Car",
-      "tip_title": "A tip for new Toyota owners with one key"
+      "tip_title": "A tip for new Toyota owners with one key",
+      "model_page": "/toyota-key-replacement/sienna/",
+      "model": "Sienna"
     },
     {
       "slug": "2022-toyota-sienna-spare-smart-key-suwanee",
@@ -891,7 +897,9 @@
           "file": "2022-toyota-sienna-spare-smart-key-suwanee-2.webp",
           "alt": "New Sienna smart key held in front of the steering wheel"
         }
-      ]
+      ],
+      "model_page": "/toyota-key-replacement/sienna/",
+      "model": "Sienna"
     },
     {
       "slug": "2003-honda-accord-all-keys-lost-marietta",

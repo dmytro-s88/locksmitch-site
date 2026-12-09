@@ -108,6 +108,46 @@ MODELS = [
             ('Will the buttons on the new key work?', 'Yes. On the 2003 Accord the new keys lock, unlock, open the trunk and sound the panic alarm. On the 2019 the buttons and the push-to-start were tested with the new smart key.'),
         ],
     },
+    {
+        'make': 'Toyota', 'make_slug': 'toyota-key-replacement', 'model': 'Sienna', 'slug': 'sienna', 'match': 'Toyota Sienna', 'thing': 'car',
+        'svc': 'spare-key',
+        'l2': 'A second smart key, programmed at the car.',
+        'desc': 'Toyota Sienna smart keys programmed at the car around Cumming and North Atlanta: spare keys with all the buttons, from our own Sienna jobs.',
+        'lede': 'Only one smart key for your Sienna? I come to the car and program a second one there, with all the same buttons. No dealer visit.',
+        'showed': [
+            ('Both had only one key.', 'A 2022 and a 2025 Sienna Hybrid in Suwanee each had a single smart key. The owners wanted a second one before anything happened to the first.'),
+            ('All the buttons work.', 'On both cars the new key has the same buttons as the original: locks, both sliding doors, liftgate and panic. I tested them and the push-button start before leaving.'),
+            ('A genuine Toyota key when you want one.', 'The 2025 got a genuine Toyota (OEM) smart key, so both of its keys are the same.'),
+            ('Only spares so far.', 'Both Siennas still had one working key. If every key is lost, send the year and I check the car first, then quote.'),
+        ],
+        'price': 'Sienna keys follow our Toyota prices: a key with a chip from $140, a key with remote from $150, a push-to-start smart key from $200. All keys lost adds $50 to $150. '
+                 'A second key for the same car in the same visit is 50% off. Nights, Sundays and holidays add $50. Every price includes coming to you.',
+        'faq': [
+            ('Can you add a second smart key to a new Sienna without the dealer?', 'Yes. A 2025 Sienna Hybrid in Suwanee got a second genuine Toyota smart key at the car, and a 2022 Sienna Hybrid got a spare smart key the same way.'),
+            ('Will the sliding door and liftgate buttons work on the new key?', 'Yes. On both Siennas the new key has the same buttons as the original: locks, both sliding doors, liftgate and panic. All of them were tested before I left.'),
+            ('Can I get a genuine Toyota key for my Sienna?', 'Yes. The 2025 Sienna got a genuine Toyota (OEM) smart key. Say so when you call or text, and that is the key I price.'),
+        ],
+    },
+    {
+        'make': 'Toyota', 'make_slug': 'toyota-key-replacement', 'model': 'Highlander', 'slug': 'highlander', 'match': 'Toyota Highlander', 'thing': 'car',
+        'svc': 'spare-key',
+        'l2': 'Spare smart keys, programmed where the car stands.',
+        'desc': 'Toyota Highlander spare smart keys programmed on site around Cumming and North Atlanta, from our own Highlander jobs.',
+        'lede': 'One key for your Highlander, or a used one that came with a single key? I come to the car and program a spare smart key there.',
+        'showed': [
+            ('Two Highlanders in one visit.', 'An auto dealer in Cumming needed spare keys for cars on the lot, among them a 2017 and a 2019 Highlander. Both got a new smart key in the same visit.'),
+            ('The liftgate button.', 'On the 2019 I set up the liftgate button on the new key so it opens the hatch, then tested the buttons, the keyless entry and the push start.'),
+            ('Same shell, different board.', 'Toyota smart keys that look the same outside can have different boards inside. A key with the wrong board may start the car but not open the doors by touch, so I pick the key by the board of your original.'),
+            ('Only spares so far.', 'Both Highlanders still had one working key. A spare made then costs less than replacing a lost only key. If every key is lost, send the year and I check the car first, then quote.'),
+        ],
+        'price': 'Highlander keys follow our Toyota prices: a key with a chip from $140, a key with remote from $150, a push-to-start smart key from $200. All keys lost adds $50 to $150. '
+                 'A second key for the same car in the same visit is 50% off. Nights, Sundays and holidays add $50. Every price includes coming to you.',
+        'faq': [
+            ('Can you make a spare smart key for a Highlander?', 'Yes. A 2017 and a 2019 Highlander in Cumming each got a new smart key, programmed on site and tested on the buttons and the push-to-start.'),
+            ('Why not buy any Highlander key online?', 'Toyota smart keys that look the same can have different boards inside. A key with the wrong board may start the car but not open the doors by touch. The right key is picked by the board of your original, not by the shell.'),
+            ('Can you do more than one car in a visit?', 'Yes. Both Highlanders were done in the same visit, together with a third car. Send the year, make and model of each car and I bring the right keys for all of them.'),
+        ],
+    },
 ]
 
 
@@ -177,16 +217,17 @@ def build(m, tpl, jobs, pages):
     s = sub1(r'<h1>.*?</h1>', '<h1>%s keys<span class="l2">%s</span></h1>' % (esc(name), esc(m['l2'])), s)
     s = sub1(r'<p class="lede">.*?</p>', '<p class="lede">%s</p>' % esc(m['lede']), s)
     s = sub1(r'<p class="byline">.*?</p>', '<p class="byline">By Mitch, owner of LocksMitch · Latest %s job: %s</p>' % (esc(m['model']), month(newest)), s)
-    s = s.replace('/book/?svc=lockout', '/book/?svc=akl', 1)
+    book, radio = {'all-keys-lost': ('akl', 's1'), 'spare-key': ('spare', 's2')}[m['svc']]
+    s = s.replace('/book/?svc=lockout', '/book/?svc=' + book, 1)
     s = s.replace('value="Locked out" checked>', 'value="Locked out">', 1)
-    s = re.sub(r'(id="s1" value="[^"]*")>', r'\1 checked>', s, count=1)
+    s = re.sub(r'(id="%s" value="[^"]*")>' % radio, r'\1 checked>', s, count=1)
     # body
     rows = ''
     for j in mine:
         label = esc(j['vehicle'])
         if j.get('slug') in pages:
             label = '<a href="/jobs/%s/">%s</a>' % (j['slug'], label)
-        rows += '<li><b>%s:</b> %s%s, %s</li>' % (label, esc(j['service'].lower()), ', ' + esc(j['city']) if j['city'] else '', month(j['date']))
+        rows += '<li><b>%s:</b> %s%s, %s</li>' % (label, esc(j['service'][0].lower() + j['service'][1:]), ', ' + esc(j['city']) if j['city'] else '', month(j['date']))
     cards = ''.join('<li><a href="/jobs/%s/"><img src="/assets/jobs/%s.webp" alt="%s" width="960" height="1200" loading="lazy">'
                     '<b>%s</b><span>%s · %s, GA · %s</span></a></li>' % (
                         j['slug'], j['slug'], esc(pages[j['slug']]['alt']), esc(j['vehicle']), esc(pages[j['slug']]['result_short']),
