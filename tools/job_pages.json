@@ -417,7 +417,9 @@
         "text": "The night drive to Downtown Atlanta, the door opened with an air wedge, the alarm quieted and the new smart key programmed.",
         "instagram": "https://www.instagram.com/reel/DgBb8U3hKsV/",
         "sound": true
-      }
+      },
+      "model_page": "/kia-key-replacement/forte/",
+      "model": "Forte"
     },
     {
       "slug": "2007-honda-ridgeline-two-keys-cumming",
@@ -543,7 +545,9 @@
         "text": "An evening visit: the emergency blade cut, the smart key programmed, the door and push-to-start checked.",
         "instagram": "https://www.instagram.com/reel/Df8mhcFhuHH/",
         "sound": true
-      }
+      },
+      "model_page": "/kia-key-replacement/forte/",
+      "model": "Forte"
     },
     {
       "slug": "2019-toyota-highlander-spare-smart-key-cumming",
@@ -607,7 +611,9 @@
       "tip": "A spare is quickest to make while one key still works: the new key is programmed on the spot, with no tow and no dealer visit.",
       "alt": "Honda Accord smart key in hand with the programming tablet on the console",
       "title_result": "Programmed on the Lot",
-      "tip_title": "A tip: make the spare while one key works"
+      "tip_title": "A tip: make the spare while one key works",
+      "model_page": "/honda-key-replacement/accord/",
+      "model": "Accord"
     },
     {
       "slug": "2010-toyota-corolla-all-keys-lost-cumming",
@@ -739,7 +745,9 @@
         "seconds": 20,
         "published": "2026-12-04",
         "text": "The broken key, the code read from the door lock, the new flip key cut on site, then lock, unlock and start."
-      }
+      },
+      "model_page": "/toyota-key-replacement/camry/",
+      "model": "Camry"
     },
     {
       "slug": "2011-toyota-camry-all-keys-lost-cumming",
@@ -760,7 +768,9 @@
       "tip": "Get two keys in the same visit: a second key for the same car made in the same visit is 50% off.",
       "alt": "Two new flip keys for a 2011 Toyota Camry in front of the steering wheel",
       "title_result": "Two New Flip Keys",
-      "tip_title": "A tip: get two keys in one visit"
+      "tip_title": "A tip: get two keys in one visit",
+      "model_page": "/toyota-key-replacement/camry/",
+      "model": "Camry"
     },
     {
       "slug": "2019-ford-f-150-spare-key-cumming",
@@ -781,7 +791,9 @@
       "tip": "A spare made while you still have one working key is the cheapest key you will ever buy for the truck.",
       "alt": "New flip key for a 2019 Ford F-150 held in front of the steering wheel",
       "title_result": "Cut and Programmed in the Driveway",
-      "tip_title": "A tip for truck owners with one key"
+      "tip_title": "A tip for truck owners with one key",
+      "model_page": "/ford-key-replacement/f-150/",
+      "model": "F-150"
     },
     {
       "slug": "2012-ford-explorer-all-keys-lost-flowery-branch",
@@ -902,7 +914,9 @@
       "tip": "On an older Honda you do not need the dealer when every key is lost: a new key can be cut, the chip programmed and the remote paired right where the car is parked.",
       "alt": "Two new Honda remote head keys held in front of the 2003 Accord steering wheel",
       "title_result": "New Remote Head Keys",
-      "tip_title": "A tip for older Honda owners"
+      "tip_title": "A tip for older Honda owners",
+      "model_page": "/honda-key-replacement/accord/",
+      "model": "Accord"
     }
   ]
 }
