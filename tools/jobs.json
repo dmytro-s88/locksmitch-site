@@ -1,6 +1,11 @@
 {
   "note": "Real completed jobs, newest first. Public file: only vehicle, service, city and month. No names, addresses, phones, prices or lead numbers. Optional \"slug\": the job has its own page /jobs/<slug>/ (texts in tools/job_pages.json).",
   "jobs": [
+    {"date": "2026-12", "vehicle": "2016 Ford F-250", "service": "Two spare keys", "city": "Cumming"},
+    {"date": "2026-12", "vehicle": "2015 Ford F-250", "service": "Two spare keys", "city": "Cumming"},
+    {"date": "2026-12", "vehicle": "2019 Kia Sorento", "service": "Key cut and programmed", "city": "Cumming"},
+    {"date": "2026-12", "vehicle": "Ford Transit", "service": "Lockout", "city": "Cumming"},
+    {"date": "2026-12", "vehicle": "2016 Chevrolet Traverse", "service": "Broken key removed and new key", "city": "Canton"},
     {"date": "2026-12", "vehicle": "2014 Ford Escape Titanium", "service": "New smart key", "city": "Marietta", "slug": "2014-ford-escape-titanium-new-smart-key-marietta"},
     {"date": "2026-12", "vehicle": "2018 Ram 1500", "service": "Spare key", "city": "Cumming", "slug": "2018-ram-1500-spare-key-cumming"},
     {"date": "2026-12", "vehicle": "2013 Ram 1500", "service": "Smart key programming", "city": "Cumming"},
