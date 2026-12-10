@@ -50,7 +50,7 @@ for _zone, _slugs in {1: 'cumming sugarhill', 2: 'alpharetta milton johnscreek b
 DATA = json.load(open(os.path.join(ROOT, 'tools', 'reviews.json'), encoding='utf-8'))
 REVIEWS = DATA['reviews']
 COUNT = len(REVIEWS)
-SHOW_COUNT_FROM = 10   # below this the number of reviews is not shown ("2 reviews" works against us): Dima, 2026-11-18
+SHOW_COUNT_FROM = 10**9   # count hidden for now, plain "on Google" (Dima 2026-12-10: «пусть будет без цифры, потом будет больше, добавим»); was 10 (Dima 2026-11-18). Lower it only when Dima asks.
 AVG = sum(r['rating'] for r in REVIEWS) / COUNT
 PROFILE = DATA['profile_url']   # one button, to the profile; the write-a-review link is not used on the site (Dima, 2026-11-18)
 
