@@ -2,6 +2,94 @@
   "note": "One page per real completed job: /jobs/<slug>/. Public file: no customer names, addresses, phones, prices or lead numbers. Only what really happened on the job. The slug must match the 'slug' of the same job in tools/jobs.json. Photo: assets/jobs/<slug>.webp (no faces, no plates, no house numbers). Optional: 'title_result' (short result added to the H1 after a colon), 'tip_title' (heading of the tip block), 'photos' (extra photos from the same job, each a different view: [{file in assets/jobs/, alt}]). Optional 'video': our own short video of the job {file and poster in assets/jobs/, seconds, published (YYYY-MM-DD), text (one sentence: what it shows), instagram (link)}; same rules as photos: no customer faces, plates or house numbers, and no sound track unless every part with speech is muted (then 'sound': true). Optional 'guide': {url, text}, a guide linked in the closing paragraph.",
   "pages": [
     {
+      "slug": "2016-honda-hr-v-all-keys-lost-dunwoody",
+      "make": "Honda",
+      "make_page": "/honda-key-replacement/",
+      "service_page": "/all-keys-lost/",
+      "city_page": "/dunwoody/",
+      "title": "2016 Honda HR-V All Keys Lost in Dunwoody, GA",
+      "title_result": "New Smart Key on a Sunday",
+      "summary": "The only smart key for a 2016 Honda HR-V was lost. A new push-to-start smart key was cut and programmed in a parking garage in Dunwoody on a Sunday, with no tow.",
+      "result_short": "New smart key cut and programmed",
+      "problem": "The owner of a 2016 Honda HR-V lost the only key. The car sat in a parking garage in Dunwoody, and she wanted it done the same day, a Sunday.",
+      "did": [
+        "Came to the car in the parking garage and checked the owner's ID before starting.",
+        "Found the key code for this HR-V by its VIN and cut the emergency blade to it.",
+        "Programmed a new push-to-start smart key to the car.",
+        "Checked that the doors open and the car starts with the new key."
+      ],
+      "result": "The HR-V starts with its new smart key the same day, with no tow and no dealer visit.",
+      "tip_title": "A tip if you lost your only Honda key",
+      "tip": "A Honda smart key has a small metal blade hidden inside for the door. When all keys are lost, a locksmith can cut that blade by the car's key code and program a new smart key on site. Have your ID and the car's papers ready, because a key is only made for the owner.",
+      "alt": "New Honda smart key and a LocksMitch tag in front of the HR-V steering wheel"
+    },
+    {
+      "slug": "2020-ram-1500-spare-smart-key-cumming",
+      "make": "RAM",
+      "make_page": "/jeep-dodge-ram-key-replacement/",
+      "service_page": "/spare-key/",
+      "city_page": "/cumming/",
+      "title": "2020 Ram 1500 Spare Smart Key in Cumming, GA",
+      "title_result": "Programmed on the Dealer Lot",
+      "summary": "A car dealer in Cumming needed a spare smart key for a 2020 Ram 1500 Laramie Longhorn. A new smart key was programmed to the truck right on their lot.",
+      "result_short": "Spare smart key programmed",
+      "problem": "A used car dealer in Cumming had a 2020 Ram 1500 Laramie Longhorn with only one smart key and wanted a second one before selling it.",
+      "did": [
+        "Came to the dealer's lot in Cumming.",
+        "Matched the right smart key for this Ram 1500.",
+        "Programmed the new smart key to the truck.",
+        "Checked the buttons and push to start with the new key."
+      ],
+      "result": "The Ram now has two working smart keys, done on the lot with no trip to the Ram dealer.",
+      "tip_title": "A tip on Ram 1500 smart keys",
+      "tip": "From 2019 the new-body Ram 1500 and the Ram 1500 Classic were sold side by side, and they use different smart keys. When you ask for a key, say which one you have, or send the VIN.",
+      "alt": "New Ram smart key and a LocksMitch tag in front of the Ram 1500 steering wheel"
+    },
+    {
+      "slug": "2023-mazda-cx-5-spare-smart-key-cumming",
+      "make": "Mazda",
+      "make_page": "/mazda-key-replacement/",
+      "service_page": "/spare-key/",
+      "city_page": "/cumming/",
+      "title": "2023 Mazda CX-5 Spare Smart Key in Cumming, GA",
+      "title_result": "Programmed on the Dealer Lot",
+      "summary": "A spare smart key for a 2023 Mazda CX-5, programmed on a car dealer's lot in Cumming. Touch to unlock and push to start both work on the new key.",
+      "result_short": "Spare smart key programmed",
+      "problem": "A used car dealer in Cumming had a 2023 Mazda CX-5 with only one smart key and needed a second one.",
+      "did": [
+        "Came to the dealer's lot in Cumming, on the same visit as a Ram 1500.",
+        "Matched a smart key with the same FCC ID as the original CX-5 key.",
+        "Programmed the new smart key to the car.",
+        "Checked touch to unlock and push to start with the new key."
+      ],
+      "result": "The CX-5 now has two working smart keys, done on the lot with no trip to the Mazda dealer.",
+      "tip_title": "A tip on Mazda CX-5 smart keys",
+      "tip": "On the CX-5 a smart key with the wrong data can turn on a key warning light on the dash even when the car starts. A key with the same FCC ID as the original, WAZSKE13D03 on a 2020 to 2023 US CX-5, avoids that.",
+      "alt": "New Mazda smart key and a LocksMitch tag in front of the CX-5 steering wheel"
+    },
+    {
+      "slug": "2019-kia-sorento-key-cut-and-programmed-cumming",
+      "make": "Kia",
+      "make_page": "/kia-key-replacement/",
+      "service_page": "/key-programming/",
+      "city_page": "/cumming/",
+      "title": "2019 Kia Sorento Flip Key Cut and Programmed in Cumming, GA",
+      "title_result": "New Flip Key at Home",
+      "summary": "A new flip key for a 2019 Kia Sorento, cut and programmed at the owner's home in Cumming, with no trip to the dealer.",
+      "result_short": "New flip key cut and programmed",
+      "problem": "The owner of a 2019 Kia Sorento in Cumming needed a new flip key for the car.",
+      "did": [
+        "Came to the car at the owner's home in Cumming.",
+        "Cut the blade of a new flip key to the car.",
+        "Programmed the new key to the car.",
+        "Checked the lock buttons and that the car starts with the new key."
+      ],
+      "result": "The Sorento has a new working flip key, made at home with no tow and no dealer visit.",
+      "tip_title": "A tip before you buy a Kia key online",
+      "tip": "Kia keys have to match the exact part number for your car, not just the look or the FCC ID. Check the part number by the VIN before you buy one.",
+      "alt": "New Kia flip key and a LocksMitch tag in front of the Sorento steering wheel"
+    },
+    {
       "slug": "2014-ford-escape-titanium-new-smart-key-marietta",
       "make": "Ford",
       "make_page": "/ford-key-replacement/",
