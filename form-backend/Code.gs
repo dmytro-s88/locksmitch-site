@@ -8,6 +8,8 @@ function doPost(e) {
   if (p.action === 'ig_publish') return out(igPublish_(p)); // posting to @locksmitch.ga, key-protected (Instagram.gs)
   if (p.action === 'fb_publish') return out(fbPublish_(p)); // posting to the Facebook Page, same key (Facebook.gs)
   if (p.action === 'ig_recent') return out(igRecent_(p));   // last posts of @locksmitch.ga, read-only, same key (Instagram.gs)
+  if (p.action === 'comments_list') return out(commentsList_(p));   // new comments under FB Page + IG posts, read-only (Comments.gs)
+  if (p.action === 'comment_reply') return out(commentReply_(p));   // reply to one comment after Dima's yes (Comments.gs)
   if (p.company) return out({ ok: true }); // honeypot field, bots fill it
 
   var name = clean(p.name, 80);

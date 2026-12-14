@@ -83,9 +83,9 @@ function instagramLoginPage_() {
   var url = 'https://www.instagram.com/oauth/authorize?enable_fb_login=0' +
             '&client_id=' + IG_APP_ID +
             '&redirect_uri=' + encodeURIComponent(IG_REDIRECT) +
-            '&response_type=code&scope=instagram_business_basic,instagram_business_content_publish' +
+            '&response_type=code&scope=instagram_business_basic,instagram_business_content_publish,instagram_business_manage_comments' +
             '&state=' + state;
-  return page_('Connect Instagram', '<p>This connects @locksmitch.ga to the website gallery and lets LocksMitch publish posts you approve.</p>' +
+  return page_('Connect Instagram', '<p>This connects @locksmitch.ga to the website gallery and lets LocksMitch publish posts and comment replies you approve.</p>' +
                '<p><a class="b" href="' + url + '" target="_top">Continue to Instagram</a></p>');
 }
 

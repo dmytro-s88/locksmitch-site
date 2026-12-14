@@ -3,7 +3,7 @@
 // Connecting: open <web app URL>?fb=login, continue to Facebook, pick the Page.
 // A Page token made from a long-lived user token has no expiry date; if Facebook revokes it, connect again.
 var FB_APP_ID = '1146126358370915';
-var FB_LOGIN_CONFIG = '1393127369559513'; // "Page posting" in Facebook Login for Business: pages_show_list, pages_read_engagement, pages_manage_posts
+var FB_LOGIN_CONFIG = '1393127369559513'; // "Page posting" in Facebook Login for Business: pages_show_list, pages_read_engagement, pages_manage_posts, + 2026-12-14 pages_read_user_content, pages_manage_engagement (comments)
 var FB_API = 'https://graph.facebook.com/v21.0/';
 var FB_PAGE = '985784967959301'; // facebook.com/LocksMitch.ga
 
@@ -13,7 +13,7 @@ function facebookLoginPage_() {
   var url = 'https://www.facebook.com/v21.0/dialog/oauth?client_id=' + FB_APP_ID +
             '&redirect_uri=' + encodeURIComponent(IG_REDIRECT) +
             '&response_type=code&config_id=' + FB_LOGIN_CONFIG + '&state=' + state;
-  return page_('Connect Facebook', '<p>This lets LocksMitch publish posts you approve on your Facebook Page.</p>' +
+  return page_('Connect Facebook', '<p>This lets LocksMitch publish posts and comment replies you approve on your Facebook Page.</p>' +
                '<p><a class="b" href="' + url + '" target="_top">Continue to Facebook</a></p>');
 }
 
