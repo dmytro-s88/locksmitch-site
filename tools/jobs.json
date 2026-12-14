@@ -1,6 +1,12 @@
 {
   "note": "Real completed jobs, newest first. Public file: only vehicle, service, city and month. No names, addresses, phones, prices or lead numbers. Optional \"slug\": the job has its own page /jobs/<slug>/ (texts in tools/job_pages.json).",
   "jobs": [
+    {"date": "2026-12", "vehicle": "2016 Honda HR-V", "service": "All keys lost", "city": "Dunwoody"},
+    {"date": "2026-12", "vehicle": "2018 Dodge Durango", "service": "Lockout", "city": "Cumming"},
+    {"date": "2026-12", "vehicle": "2011 Nissan Murano", "service": "Two smart keys programmed", "city": "Cumming"},
+    {"date": "2026-12", "vehicle": "2020 Ram 1500", "service": "Spare smart key", "city": "Cumming"},
+    {"date": "2026-12", "vehicle": "2023 Mazda CX-5", "service": "Spare smart key", "city": "Cumming"},
+    {"date": "2026-12", "vehicle": "2007 Chevrolet Silverado", "service": "All keys lost", "city": "Marietta"},
     {"date": "2026-12", "vehicle": "2016 Ford F-250", "service": "Two spare keys", "city": "Cumming"},
     {"date": "2026-12", "vehicle": "2015 Ford F-250", "service": "Two spare keys", "city": "Cumming"},
     {"date": "2026-12", "vehicle": "2019 Kia Sorento", "service": "Key cut and programmed", "city": "Cumming"},
