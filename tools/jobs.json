@@ -1,6 +1,8 @@
 {
   "note": "Real completed jobs, newest first. Public file: only vehicle, service, city and month. No names, addresses, phones, prices or lead numbers. Optional \"slug\": the job has its own page /jobs/<slug>/ (texts in tools/job_pages.json).",
   "jobs": [
+    {"date": "2026-12", "vehicle": "2004 Chevrolet Tahoe", "service": "All keys lost", "city": "Kennesaw"},
+    {"date": "2026-12", "vehicle": "2026 Hyundai Tucson", "service": "Stolen key erased", "city": "Atlanta"},
     {"date": "2026-12", "vehicle": "2016 Honda HR-V", "service": "All keys lost", "city": "Dunwoody", "slug": "2016-honda-hr-v-all-keys-lost-dunwoody"},
     {"date": "2026-12", "vehicle": "2018 Dodge Durango", "service": "Lockout", "city": "Cumming"},
     {"date": "2026-12", "vehicle": "2011 Nissan Murano", "service": "Two smart keys programmed", "city": "Cumming"},
