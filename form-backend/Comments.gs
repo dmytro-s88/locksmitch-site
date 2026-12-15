@@ -41,20 +41,22 @@ function cmFacebook_(since) {
 function cmInstagram_(since) {
   var token = PropertiesService.getScriptProperties().getProperty('IG_TOKEN');
   if (!token) throw new Error('no_token');
-  var j = igCall_('get', 'me/media', { fields: 'id,caption,permalink,timestamp,comments.limit(50){id,text,username,timestamp,replies{username,text,timestamp}}', limit: 25 }, token);
+  var j = igCall_('get', 'me/media', { fields: 'id,caption,permalink,timestamp,comments.limit(50){id,text,username,from,timestamp,replies{username,from,text,timestamp}}', limit: 25 }, token);
   var out = [];
   (j.data || []).forEach(function (m) {
     ((m.comments && m.comments.data) || []).forEach(function (c) {
-      var t = Date.parse(c.timestamp) / 1000;
-      if (t < since || String(c.username).toLowerCase() === CM_IG_SELF) return;
+      var t = Date.parse(c.timestamp) / 1000, who = cmIgUser_(c);
+      if (t < since || who.toLowerCase() === CM_IG_SELF) return;
       var replies = (c.replies && c.replies.data) || [];
       out.push({ platform: 'ig', id: c.id, post_id: m.id, post: String(m.caption || '').split('\n')[0].slice(0, 100), link: m.permalink || '',
-        author: '@' + c.username, text: String(c.text || '').slice(0, 800), time: c.timestamp,
-        replied: replies.some(function (r) { return String(r.username).toLowerCase() === CM_IG_SELF; }) });
+        author: who ? '@' + who : 'Instagram user', text: String(c.text || '').slice(0, 800), time: c.timestamp,
+        replied: replies.some(function (r) { return cmIgUser_(r).toLowerCase() === CM_IG_SELF; }) });
     });
   });
   return out;
 }
+
+function cmIgUser_(c) { return String(c.username || (c.from && c.from.username) || ''); }
 
 // POST action=comment_reply&key=...&platform=fb|ig&comment_id=...&message=...  → {ok, id}
 function commentReply_(p) {
