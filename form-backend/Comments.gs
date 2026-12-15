@@ -50,7 +50,7 @@ function cmInstagram_(since) {
       var replies = (c.replies && c.replies.data) || [];
       out.push({ platform: 'ig', id: c.id, post_id: m.id, post: String(m.caption || '').split('\n')[0].slice(0, 100), link: m.permalink || '',
         author: who ? '@' + who : 'Instagram user', text: String(c.text || '').slice(0, 800), time: c.timestamp,
-        replied: replies.some(function (r) { return cmIgUser_(r).toLowerCase() === CM_IG_SELF; }) });
+        replied: replies.some(function (r) { var u = cmIgUser_(r).toLowerCase(); return !u || u === CM_IG_SELF; }) });   // IG не отдаёт автора у наших ответов (проверено 15.12)
     });
   });
   return out;
