@@ -21,9 +21,10 @@
    "vehicle": "Ford Transit",
    "city": "Cumming",
    "title": "A van locked by the neighborhood pool",
+   "how": "Lishi pick through the door lock",
    "text": [
     "This request came by text. The van was parked by a neighborhood pool in Cumming.",
-    "I came out the same day and opened it."
+    "I came out the same day and picked the door lock open with a Lishi tool."
    ]
   },
   {
@@ -69,9 +70,10 @@
    "vehicle": "2004 Honda CR-V",
    "city": "Sugar Hill",
    "title": "Locked out in the driveway before sunrise",
+   "how": "long reach tool through the door gap",
    "text": [
     "The call came before 7 in the morning: locked out of the CR-V in the driveway. The choice was to wait for the morning or to have me come at once. The answer was \"I need him now\".",
-    "I drove out, and the car was open within the hour."
+    "I drove out and opened the door with a long reach tool. The car was open within the hour."
    ]
   },
   {
@@ -93,9 +95,10 @@
    "vehicle": "2017 Ram pickup",
    "city": "Cumming",
    "title": "A work truck with one set of keys, 4 am",
+   "how": "Lishi pick through the door lock",
    "text": [
     "The call came at about 4 in the morning. The driver got this work truck two days before, with only one set of keys. Now that set was locked inside the truck in the driveway, just before it was time to drive off.",
-    "I opened the truck that same morning.",
+    "I picked the door lock open with a Lishi tool that same morning.",
     "A car or truck with one set of keys has no backup. A spare key, made before the next time, is that backup."
    ]
   },
@@ -118,9 +121,10 @@
    "vehicle": "2016 Chevrolet Colorado",
    "city": "Cumming",
    "title": "Keys locked in the truck at midday",
+   "how": "Lishi pick through the door lock",
    "text": [
     "A midday call: the keys were locked inside the truck at a shopping center in Cumming.",
-    "I drove out, and the truck was open within the hour."
+    "I drove out and picked the door lock with a Lishi tool. The truck was open within the hour."
    ]
   }
  ]

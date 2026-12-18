@@ -148,8 +148,7 @@ def lockout_page(tpl):
                  'Recent car lockout jobs', 'Real calls around Cumming and North Atlanta.',
                  'Every story here is a real call: the car, where it stood, how the door was opened and how it ended. No customer names.',
                  'By Mitch, owner of LocksMitch · Updated %s %d, %s' % (MONTHS[int(m) - 1], int(d), y), 'car-lockout')
-    parts = ['<p>These are lockout jobs from the last weeks, newest first. I write only what happened. '
-             'Where a story does not say how the door was opened, I did not write it down that day.</p>']
+    parts = ['<p>These are lockout jobs from the last weeks, newest first. I write only what happened.</p>']
     for st in stories:
         meta = '<b>%s</b> · %s, GA · %s' % (esc(st['vehicle']), esc(st['city']), month(st['date']))
         if st.get('how'):
