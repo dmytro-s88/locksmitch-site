@@ -12,6 +12,9 @@ Run from the site root (rerun is safe):
     python3 -I tools/job_pages.py
 then tools/jobs_build.py (links the job lists to these pages) and tools/sitemap_lastmod.py.
 
+Also builds /jobs/car-lockouts/: short true stories of lockout jobs on one page (data: tools/lockout_stories.json, no photos needed).
+A job in tools/jobs.json points to its story with "story": "<id>" (tools/jobs_build.py links the job lists to that anchor).
+
 Template: guides/keys-locked-in-car/index.html (header, estimate form, "How a visit works", footer). Only the head, the hero
 text and the article/aside are replaced, so shared parts stay in sync with the guides.
 The repo is public: no customer names, addresses, phones, prices or lead numbers in the data.
@@ -38,6 +41,9 @@ STYLE = ('<style>.job-photo{margin:0 0 26px;border-radius:16px;overflow:hidden;m
          '.job-cards a{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:14px;overflow:hidden;height:100%}'
          '.job-cards img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}.job-cards b{display:block;padding:12px 14px 4px}'
          '.job-cards span{display:block;padding:0 14px 14px;color:var(--muted);font-size:15px;line-height:1.45}</style>')
+STORY_STYLE = ('.story{margin:0 0 30px;padding:0 0 26px;border-bottom:1px solid var(--line);scroll-margin-top:100px}.story h2{margin:0 0 6px}'
+               '.story-meta{margin:0 0 12px;color:var(--muted);font-size:15px;line-height:1.5}.story-meta b{color:var(--text,inherit)}'
+               '.story p:last-child{margin-bottom:0}')
 
 
 def sub1(pat, repl, s, flags=0):
@@ -107,6 +113,72 @@ def write(rel, s):
     if s != old:
         open(path, 'w', encoding='utf-8').write(s)
     return s != old
+
+
+def lockout_page(tpl):
+    """/jobs/car-lockouts/: one page of short true lockout stories (tools/lockout_stories.json)."""
+    data = json.load(open(os.path.join(ROOT, 'tools', 'lockout_stories.json'), encoding='utf-8'))
+    stories = data['stories']
+    by_story = {j['story']: j for j in json.load(open(os.path.join(ROOT, 'tools', 'jobs.json'), encoding='utf-8'))['jobs'] if j.get('story')}
+    for st in stories:
+        j = by_story.get(st['id'])
+        if not j:
+            raise SystemExit('lockout story %s: no job with "story": "%s" in tools/jobs.json' % (st['id'], st['id']))
+        if (j['vehicle'], j['city'], j['date']) != (st['vehicle'], st['city'], st['date']):
+            raise SystemExit('lockout story %s: vehicle, city or date differ from tools/jobs.json' % st['id'])
+        if st.get('page') and not os.path.exists(os.path.join(ROOT, 'jobs', st['page'], 'index.html')):
+            raise SystemExit('lockout story %s: no job page %s' % (st['id'], st['page']))
+    for sid in set(by_story) - {st['id'] for st in stories}:
+        raise SystemExit('tools/jobs.json has "story": "%s" but tools/lockout_stories.json has no such story' % sid)
+    url = SITE + '/jobs/car-lockouts/'
+    title = 'Recent Car Lockout Jobs Around Cumming, GA: Real Calls'
+    desc = 'Real car lockout calls around Cumming and North Atlanta: the car, where it was and how the door was opened. Told by the locksmith who did them.'
+    lds = [ld({'@context': 'https://schema.org', '@type': 'Article', 'headline': 'Recent car lockout jobs: real calls around Cumming and North Atlanta',
+               'description': desc, 'datePublished': data['published'], 'dateModified': data['updated'],
+               'author': {'@type': 'Person', 'name': 'Mitch', 'url': SITE + '/'}, 'publisher': {'@id': SITE + '/#locksmith'},
+               'about': {'@type': 'Service', 'name': 'Car lockout', 'provider': {'@id': SITE + '/#locksmith'}}, 'mainEntityOfPage': url}),
+           ld({'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+               {'@type': 'ListItem', 'position': 1, 'name': 'LocksMitch', 'item': SITE + '/'},
+               {'@type': 'ListItem', 'position': 2, 'name': 'Recent jobs', 'item': SITE + '/jobs/'},
+               {'@type': 'ListItem', 'position': 3, 'name': 'Car lockout jobs', 'item': url}]})]
+    s = set_head(tpl, title + ' | LocksMitch', with_phone(desc), url, None, 'Recent car lockout jobs', 'article', lds)
+    s = s.replace('</style>\n</head>', STORY_STYLE + '</style>\n</head>', 1)
+    y, m, d = data['updated'].split('-')
+    s = set_hero(s, '<a href="/">LocksMitch</a> › <a href="/jobs/">Recent jobs</a> › Car lockouts',
+                 'Recent car lockout jobs', 'Real calls around Cumming and North Atlanta.',
+                 'Every story here is a real call: the car, where it stood, how the door was opened and how it ended. No customer names.',
+                 'By Mitch, owner of LocksMitch · Updated %s %d, %s' % (MONTHS[int(m) - 1], int(d), y), 'car-lockout')
+    parts = ['<p>These are lockout jobs from the last weeks, newest first. I write only what happened. '
+             'Where a story does not say how the door was opened, I did not write it down that day.</p>']
+    for st in stories:
+        meta = '<b>%s</b> · %s, GA · %s' % (esc(st['vehicle']), esc(st['city']), month(st['date']))
+        if st.get('how'):
+            meta += ' · Opened with: %s' % esc(st['how'])
+        text = ''.join('<p>%s</p>' % esc(t) for t in st['text'])
+        if st.get('page'):
+            text += '<p><a href="/jobs/%s/">The full story of this job, with video&nbsp;→</a></p>' % st['page']
+        parts.append('<section class="story" id="%s"><h2>%s</h2><p class="story-meta">%s</p>%s</section>' % (st['id'], esc(st['title']), meta, text))
+    parts.append(
+        '<h2>How I open a locked car</h2>\n'
+        '<p>In these jobs I used two ways, and both are made for cars.</p>\n'
+        '<ul><li><b>Through the door lock.</b> A Lishi pick turns the lock the same way the key does. Nothing on the door is bent or pulled.</li>'
+        '<li><b>Through the door gap.</b> An air wedge makes a small gap at the top of the door, and a long reach tool presses the unlock button '
+        'or pulls the handle inside.</li></ul>\n<p>Which way is better depends on the car and its locks.</p>\n'
+        '<h2>Locked out right now?</h2>\n'
+        '<p>Call <a href="tel:7702703333">(770) 270-3333</a>. A call is faster than a text for a lockout. Tell me the car and where it is. '
+        'You get the price before I drive out.</p>\n'
+        '<ul><li>A child or a pet is locked inside: if they are in danger, call 911 first. Then call me. I open the car for free.</li>'
+        '<li>It is night and the car can wait: tell me. A visit after 7 am has no night fee.</li>'
+        '<li>You are in a parking lot: send a map pin by text. It is faster than an address.</li></ul>\n'
+        '<p>More: <a href="/car-lockout/">car lockout service</a>, <a href="/guides/keys-locked-in-car/">what to do when the keys are locked in the car</a>, '
+        '<a href="/pricing/">prices</a>.</p>')
+    aside = ('<aside class="nearby guide-side"><h3>On this page</h3><ul style="grid-template-columns:1fr">%s</ul>'
+             '<h3 style="margin-top:20px">Services</h3><ul style="grid-template-columns:1fr"><li><a href="/car-lockout/">Car lockout</a></li>'
+             '<li><a href="/all-keys-lost/">All keys lost</a></li><li><a href="/spare-key/">Spare key</a></li>'
+             '<li><a href="/pricing/">Prices</a></li><li><a href="/jobs/">All recent jobs</a></li></ul></aside>') % ''.join(
+        '<li><a href="#%s">%s, %s</a></li>' % (st['id'], esc(st['vehicle']), esc(st['city'])) for st in stories)
+    s = set_body(s, '\n'.join(parts), aside)
+    return write('jobs/car-lockouts/index.html', s)
 
 
 def main():
@@ -217,6 +289,8 @@ def main():
                         esc(jobs[p['slug']]['city']), month(jobs[p['slug']]['date'])) for p in pages)
     article = ('<p>These are jobs from the last weeks, newest first. Each page tells what the problem was, what I did at the car and how it ended.</p>\n'
                '<ul class="job-cards">%s</ul>\n'
+               '<h2>Locked out of the car?</h2>\n<p>Lockout jobs have their own page: <a href="/jobs/car-lockouts/">recent car lockout jobs</a>, '
+               'short true stories of how each car was opened.</p>\n'
                '<h2>Have a car like one of these?</h2>\n<p>Call or text <a href="tel:7702703333">(770) 270-3333</a> with the year, make and model, '
                'or see <a href="/pricing/">prices</a>.</p>') % cards
     aside = ('<aside class="nearby guide-side"><h3>Services</h3><ul style="grid-template-columns:1fr"><li><a href="/all-keys-lost/">All keys lost</a></li>'
@@ -225,6 +299,8 @@ def main():
     s = set_body(s, article, aside)
     if write('jobs/index.html', s):
         changed.append('(hub)')
+    if lockout_page(tpl):
+        changed.append('(car-lockouts)')
     print('job pages: %d; changed: %s' % (len(pages), ', '.join(changed) or 'none'))
 
 

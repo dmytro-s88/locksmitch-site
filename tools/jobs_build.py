@@ -65,6 +65,8 @@ def name(job):
     """Vehicle name, linked to the job's own page /jobs/<slug>/ when it has one (tools/job_pages.py)."""
     if job.get('slug'):
         return '<a href="/jobs/%s/">%s</a>' % (job['slug'], esc(job['vehicle']))
+    if job.get('story'):   # a short story on /jobs/car-lockouts/ (tools/lockout_stories.json)
+        return '<a href="/jobs/car-lockouts/#%s">%s</a>' % (job['story'], esc(job['vehicle']))
     return esc(job['vehicle'])
 
 
@@ -126,8 +128,10 @@ def fix_llms():
     old = open(path, encoding='utf-8').read()
     s = re.sub(r'## Recent jobs\n.*?(?=## )', '', old, flags=re.S)
     section = ('## Recent jobs\nReal jobs completed by LocksMitch, newest first (vehicle, service, city, month):\n' +
-               ''.join('- ' + line(j) + (' (https://locksmitch.com/jobs/%s/)' % j['slug'] if j.get('slug') else '') + '\n' for j in JOBS[:LLMS_MAX]) +
-               ('All recent jobs with photos: https://locksmitch.com/jobs/\n' if any(j.get('slug') for j in JOBS) else '') + '\n')
+               ''.join('- ' + line(j) + (' (https://locksmitch.com/jobs/%s/)' % j['slug'] if j.get('slug') else
+                                         ' (https://locksmitch.com/jobs/car-lockouts/#%s)' % j['story'] if j.get('story') else '') + '\n' for j in JOBS[:LLMS_MAX]) +
+               ('All recent jobs with photos: https://locksmitch.com/jobs/\n' if any(j.get('slug') for j in JOBS) else '') +
+               ('Car lockout jobs, short true stories of how each car was opened: https://locksmitch.com/jobs/car-lockouts/\n' if any(j.get('story') for j in JOBS) else '') + '\n')
     anchor = '## Service area\n'
     if anchor not in s:
         raise SystemExit('llms.txt: no "Service area" section')

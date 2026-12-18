@@ -1,0 +1,127 @@
+{
+ "note": "Real car lockout jobs for /jobs/car-lockouts/ (built by tools/job_pages.py). Public file: no customer names, addresses, phones, prices or lead numbers. Only what really happened: facts come from the lead, the call and Mitch's own published reel captions. 'how' is written only when the way the door was opened is known. 'id' is the anchor on the page; the same job in tools/jobs.json points to it with \"story\": \"<id>\". Newest first. 'page' links a story to its own job page /jobs/<slug>/.",
+ "published": "2026-12-17",
+ "updated": "2026-12-17",
+ "stories": [
+  {
+   "id": "durango-gas-station",
+   "date": "2026-12",
+   "vehicle": "2018 Dodge Durango",
+   "city": "Cumming",
+   "title": "Locked out at a gas station after dark",
+   "how": "Lishi pick through the door lock",
+   "text": [
+    "Saturday evening, already dark. The owner was locked out of the Durango at a gas station in Cumming.",
+    "I put a little lubricant into the door lock and picked it with a Lishi tool. A few minutes later the door was open, with no damage to the car."
+   ]
+  },
+  {
+   "id": "transit-van-pool",
+   "date": "2026-12",
+   "vehicle": "Ford Transit",
+   "city": "Cumming",
+   "title": "A van locked by the neighborhood pool",
+   "text": [
+    "This request came by text. The van was parked by a neighborhood pool in Cumming.",
+    "I came out the same day and opened it."
+   ]
+  },
+  {
+   "id": "wrangler-lishi",
+   "date": "2026-12",
+   "vehicle": "Jeep Wrangler",
+   "city": "Cumming",
+   "title": "An older Jeep, picked open at noon",
+   "how": "Lishi pick through the door lock",
+   "text": [
+    "A midday call in Cumming: the owner was locked out of an older Wrangler and showed me the locked door.",
+    "A little lubricant into the lock, a Lishi pick, and the door was open."
+   ]
+  },
+  {
+   "id": "police-car-doraville",
+   "date": "2026-11",
+   "vehicle": "Ford Explorer",
+   "city": "Doraville",
+   "title": "A police car with the lights still flashing",
+   "how": "air wedge and long reach tool",
+   "text": [
+    "A late night call from Doraville: the key was inside the car. The car was a police car, and its emergency lights were flashing the whole time.",
+    "I opened the door with an air wedge and a long reach tool."
+   ]
+  },
+  {
+   "id": "suburban-engine-running",
+   "date": "2026-11",
+   "vehicle": "2018 Chevrolet Suburban",
+   "city": "Cumming",
+   "title": "Engine running, the only key inside",
+   "how": "Lishi pick through the door lock",
+   "page": "2018-chevrolet-suburban-lockout-spare-smart-key-cumming",
+   "text": [
+    "The owner started the Suburban, left the only smart key inside, and the doors locked with the engine running.",
+    "I picked the driver door open with a Lishi tool and decoded the lock at the same time. Then I cut and programmed a second smart key at the car, so the next lockout has a way out."
+   ]
+  },
+  {
+   "id": "crv-driveway-morning",
+   "date": "2026-11",
+   "vehicle": "2004 Honda CR-V",
+   "city": "Sugar Hill",
+   "title": "Locked out in the driveway before sunrise",
+   "text": [
+    "The call came before 7 in the morning: locked out of the CR-V in the driveway. The choice was to wait for the morning or to have me come at once. The answer was \"I need him now\".",
+    "I drove out, and the car was open within the hour."
+   ]
+  },
+  {
+   "id": "dog-locked-the-car",
+   "date": "2026-11",
+   "vehicle": "2015 Chrysler 200",
+   "city": "Suwanee",
+   "title": "The dog locked the car, with herself inside",
+   "how": "air wedge and long reach tool",
+   "text": [
+    "A night call at a gas station in Suwanee. The dog was in the car, hit the lock, and left her owner standing outside.",
+    "I opened the door with an air wedge and a long reach tool. The dog was safe and not worried at all.",
+    "No charge for this one. When a pet or a child is locked in a car, I open it for free."
+   ]
+  },
+  {
+   "id": "ram-work-truck-night",
+   "date": "2026-11",
+   "vehicle": "2017 Ram pickup",
+   "city": "Cumming",
+   "title": "A work truck with one set of keys, 4 am",
+   "text": [
+    "The call came at about 4 in the morning. The driver got this work truck two days before, with only one set of keys. Now that set was locked inside the truck in the driveway, just before it was time to drive off.",
+    "I opened the truck that same morning.",
+    "A car or truck with one set of keys has no backup. A spare key, made before the next time, is that backup."
+   ]
+  },
+  {
+   "id": "pacifica-fob-battery",
+   "date": "2026-11",
+   "vehicle": "2018 Chrysler Pacifica",
+   "city": "Dunwoody",
+   "title": "A weak key fob battery locked the minivan",
+   "how": "Lishi pick through the door lock",
+   "text": [
+    "The minivan was parked at a shopping center in Dunwoody, locked, with the smart key inside. The battery in the key fob was weak. A smart key with a dying battery can stop being detected by the car, and then the doors can lock with the key still inside.",
+    "I picked the door lock with a Lishi tool, with no damage, and put fresh batteries in the owner's key fobs at no charge.",
+    "If the range of your key fob is getting shorter, or the dash says \"key not detected\", change the battery now."
+   ]
+  },
+  {
+   "id": "colorado-keys-inside",
+   "date": "2026-11",
+   "vehicle": "2016 Chevrolet Colorado",
+   "city": "Cumming",
+   "title": "Keys locked in the truck at midday",
+   "text": [
+    "A midday call: the keys were locked inside the truck at a shopping center in Cumming.",
+    "I drove out, and the truck was open within the hour."
+   ]
+  }
+ ]
+}
