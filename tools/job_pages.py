@@ -43,7 +43,9 @@ STYLE = ('<style>.job-photo{margin:0 0 26px;border-radius:16px;overflow:hidden;m
          '.job-cards span{display:block;padding:0 14px 14px;color:var(--muted);font-size:15px;line-height:1.45}</style>')
 STORY_STYLE = ('.story{margin:0 0 30px;padding:0 0 26px;border-bottom:1px solid var(--line);scroll-margin-top:100px}.story h2{margin:0 0 6px}'
                '.story-meta{margin:0 0 12px;color:var(--muted);font-size:15px;line-height:1.5}.story-meta b{color:var(--text,inherit)}'
-               '.story p:last-child{margin-bottom:0}')
+               '.story p:last-child{margin-bottom:0}'
+               '.story-photo{margin:0 0 14px;border-radius:14px;overflow:hidden;max-width:520px;background:var(--surface)}'
+               '.story-photo img{display:block;width:100%;height:auto}')
 
 
 def sub1(pat, repl, s, flags=0):
@@ -128,13 +130,16 @@ def lockout_page(tpl):
             raise SystemExit('lockout story %s: vehicle, city or date differ from tools/jobs.json' % st['id'])
         if st.get('page') and not os.path.exists(os.path.join(ROOT, 'jobs', st['page'], 'index.html')):
             raise SystemExit('lockout story %s: no job page %s' % (st['id'], st['page']))
+        if st.get('photo') and not os.path.exists(os.path.join(ROOT, 'assets', 'jobs', st['photo'])):
+            raise SystemExit('lockout story %s: no file assets/jobs/%s' % (st['id'], st['photo']))
     for sid in set(by_story) - {st['id'] for st in stories}:
         raise SystemExit('tools/jobs.json has "story": "%s" but tools/lockout_stories.json has no such story' % sid)
     url = SITE + '/jobs/car-lockouts/'
     title = 'Recent Car Lockout Jobs Around Cumming, GA: Real Calls'
     desc = 'Real car lockout calls around Cumming and North Atlanta: the car, where it was and how the door was opened. Told by the locksmith who did them.'
     lds = [ld({'@context': 'https://schema.org', '@type': 'Article', 'headline': 'Recent car lockout jobs: real calls around Cumming and North Atlanta',
-               'description': desc, 'datePublished': data['published'], 'dateModified': data['updated'],
+               'description': desc, 'image': [SITE + '/assets/jobs/' + st['photo'] for st in stories if st.get('photo')],
+               'datePublished': data['published'], 'dateModified': data['updated'],
                'author': {'@type': 'Person', 'name': 'Mitch', 'url': SITE + '/'}, 'publisher': {'@id': SITE + '/#locksmith'},
                'about': {'@type': 'Service', 'name': 'Car lockout', 'provider': {'@id': SITE + '/#locksmith'}}, 'mainEntityOfPage': url}),
            ld({'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
@@ -154,6 +159,10 @@ def lockout_page(tpl):
         if st.get('how'):
             meta += ' · Opened with: %s' % esc(st['how'])
         text = ''.join('<p>%s</p>' % esc(t) for t in st['text'])
+        if st.get('photo'):
+            pw, ph = st.get('photo_size', [880, 660])
+            text = ('<figure class="story-photo"><img src="/assets/jobs/%s" alt="%s" width="%d" height="%d" loading="lazy"></figure>' % (
+                st['photo'], esc(st['alt']), pw, ph)) + text
         if st.get('page'):
             text += '<p><a href="/jobs/%s/">The full story of this job, with video&nbsp;→</a></p>' % st['page']
         parts.append('<section class="story" id="%s"><h2>%s</h2><p class="story-meta">%s</p>%s</section>' % (st['id'], esc(st['title']), meta, text))

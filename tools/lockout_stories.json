@@ -1,10 +1,12 @@
 {
- "note": "Real car lockout jobs for /jobs/car-lockouts/ (built by tools/job_pages.py). Public file: no customer names, addresses, phones, prices or lead numbers. Only what really happened: facts come from the lead, the call and Mitch's own published reel captions. 'how' is written only when the way the door was opened is known. 'id' is the anchor on the page; the same job in tools/jobs.json points to it with \"story\": \"<id>\". Newest first. 'page' links a story to its own job page /jobs/<slug>/.",
+ "note": "Real car lockout jobs for /jobs/car-lockouts/ (built by tools/job_pages.py). Public file: no customer names, addresses, phones, prices or lead numbers. Only what really happened: facts come from the lead, the call and Mitch's own published reel captions. 'how' is written only when the way the door was opened is known. 'id' is the anchor on the page; the same job in tools/jobs.json points to it with \"story\": \"<id>\". Newest first. 'page' links a story to its own job page /jobs/<slug>/. 'photo': a still in assets/jobs/ (880x660 unless 'photo_size' says other), with 'alt'; stills come from Mitch's own published reels, cropped so that no caption, face or plate is in the frame.",
  "published": "2026-12-17",
  "updated": "2026-12-17",
  "stories": [
   {
    "id": "durango-gas-station",
+   "photo": "lockout-durango-gas-station.webp",
+   "alt": "Lishi tool in hand at the door handle of the white Dodge Durango, at night",
    "date": "2026-12",
    "vehicle": "2018 Dodge Durango",
    "city": "Cumming",
@@ -29,18 +31,22 @@
   },
   {
    "id": "wrangler-lishi",
+   "photo": "lockout-wrangler-lishi.webp",
+   "alt": "Hands at the door handle and lock of the green Jeep Wrangler",
    "date": "2026-12",
    "vehicle": "Jeep Wrangler",
    "city": "Cumming",
    "title": "An older Jeep, picked open at noon",
    "how": "Lishi pick through the door lock",
    "text": [
-    "A midday call in Cumming: the owner was locked out of an older Wrangler and showed me the locked door.",
-    "A little lubricant into the lock, a Lishi pick, and the door was open."
+    "A midday call in Cumming: an older Wrangler with the keys on the seat and the doors locked. The owner showed me the locked door.",
+    "A little lubricant into the lock, a Lishi pick, and the door was open in about a minute. No wedge, no broken glass."
    ]
   },
   {
    "id": "police-car-doraville",
+   "photo": "lockout-police-car-doraville.webp",
+   "alt": "Blue emergency lights on the roof of the police car and the reach tool at the door",
    "date": "2026-11",
    "vehicle": "Ford Explorer",
    "city": "Doraville",
@@ -53,6 +59,9 @@
   },
   {
    "id": "suburban-engine-running",
+   "photo": "2018-chevrolet-suburban-lockout-spare-smart-key-cumming.webp",
+   "photo_size": [960, 1200],
+   "alt": "New Chevrolet 6-button smart key held in front of the 2018 Suburban steering wheel",
    "date": "2026-11",
    "vehicle": "2018 Chevrolet Suburban",
    "city": "Cumming",
@@ -78,6 +87,8 @@
   },
   {
    "id": "dog-locked-the-car",
+   "photo": "lockout-dog-locked-the-car.webp",
+   "alt": "The dog behind the window of the locked Chrysler 200, with the air wedge and the reach tool in the door",
    "date": "2026-11",
    "vehicle": "2015 Chrysler 200",
    "city": "Suwanee",
@@ -104,6 +115,8 @@
   },
   {
    "id": "pacifica-fob-battery",
+   "photo": "lockout-pacifica-fob-battery.webp",
+   "alt": "Lishi tool in the door lock of the gray Chrysler Pacifica",
    "date": "2026-11",
    "vehicle": "2018 Chrysler Pacifica",
    "city": "Dunwoody",
@@ -117,6 +130,8 @@
   },
   {
    "id": "colorado-keys-inside",
+   "photo": "lockout-colorado-keys-inside.webp",
+   "alt": "Lishi tool in the door lock of the red Chevrolet Colorado",
    "date": "2026-11",
    "vehicle": "2016 Chevrolet Colorado",
    "city": "Cumming",
@@ -124,7 +139,7 @@
    "how": "Lishi pick through the door lock",
    "text": [
     "A midday call: the keys were locked inside the truck at a shopping center in Cumming.",
-    "I drove out and picked the door lock with a Lishi tool. The truck was open within the hour."
+    "I drove out and picked the door lock with a Lishi tool, then handed the owner the key. The truck was open within the hour."
    ]
   }
  ]
