@@ -45,7 +45,14 @@ STORY_STYLE = ('.story{margin:0 0 30px;padding:0 0 26px;border-bottom:1px solid 
                '.story-meta{margin:0 0 12px;color:var(--muted);font-size:15px;line-height:1.5}.story-meta b{color:var(--text,inherit)}'
                '.story p:last-child{margin-bottom:0}'
                '.story-photo{margin:0 0 14px;border-radius:14px;overflow:hidden;max-width:520px;background:var(--surface)}'
-               '.story-photo img{display:block;width:100%;height:auto}')
+               '.story-photo img,.story-photo video{display:block;width:100%;height:auto}')
+# Short silent clips on the lockout stories page: they play in a loop only while on screen. Without JS, with "reduce motion" or data saver
+# the clip keeps its controls and plays on tap.
+STORY_SCRIPT = ('<script>(function(){var v=[].slice.call(document.querySelectorAll(".story-photo video"));if(!v.length||!("IntersectionObserver" in window))return;'
+                'if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)return;var c=navigator.connection;if(c&&c.saveData)return;'
+                'var io=new IntersectionObserver(function(es){es.forEach(function(e){var x=e.target;if(e.isIntersecting){var p=x.play();'
+                'if(p&&p.then)p.then(function(){x.removeAttribute("controls")},function(){})}else x.pause()})},{threshold:0.6});'
+                'v.forEach(function(x){x.muted=true;io.observe(x)})})();</script>\n')
 
 
 def sub1(pat, repl, s, flags=0):
@@ -132,6 +139,8 @@ def lockout_page(tpl):
             raise SystemExit('lockout story %s: no job page %s' % (st['id'], st['page']))
         if st.get('photo') and not os.path.exists(os.path.join(ROOT, 'assets', 'jobs', st['photo'])):
             raise SystemExit('lockout story %s: no file assets/jobs/%s' % (st['id'], st['photo']))
+        if st.get('video') and not (st.get('photo') and os.path.exists(os.path.join(ROOT, 'assets', 'jobs', st['video']))):
+            raise SystemExit('lockout story %s: video needs the file assets/jobs/%s and a cover in "photo"' % (st['id'], st['video']))
     for sid in set(by_story) - {st['id'] for st in stories}:
         raise SystemExit('tools/jobs.json has "story": "%s" but tools/lockout_stories.json has no such story' % sid)
     url = SITE + '/jobs/car-lockouts/'
@@ -161,8 +170,12 @@ def lockout_page(tpl):
         text = ''.join('<p>%s</p>' % esc(t) for t in st['text'])
         if st.get('photo'):
             pw, ph = st.get('photo_size', [880, 660])
-            text = ('<figure class="story-photo"><img src="/assets/jobs/%s" alt="%s" width="%d" height="%d" loading="lazy"></figure>' % (
-                st['photo'], esc(st['alt']), pw, ph)) + text
+            if st.get('video'):
+                media = ('<video muted loop playsinline controls preload="none" poster="/assets/jobs/%s" width="%d" height="%d" aria-label="%s">'
+                         '<source src="/assets/jobs/%s" type="video/mp4"></video>' % (st['photo'], pw, ph, esc('Video, no sound: ' + st['alt']), st['video']))
+            else:
+                media = '<img src="/assets/jobs/%s" alt="%s" width="%d" height="%d" loading="lazy">' % (st['photo'], esc(st['alt']), pw, ph)
+            text = '<figure class="story-photo">%s</figure>' % media + text
         if st.get('page'):
             text += '<p><a href="/jobs/%s/">The full story of this job, with video&nbsp;→</a></p>' % st['page']
         parts.append('<section class="story" id="%s"><h2>%s</h2><p class="story-meta">%s</p>%s</section>' % (st['id'], esc(st['title']), meta, text))
@@ -186,6 +199,8 @@ def lockout_page(tpl):
              '<li><a href="/pricing/">Prices</a></li><li><a href="/jobs/">All recent jobs</a></li></ul></aside>') % ''.join(
         '<li><a href="#%s">%s, %s</a></li>' % (st['id'], esc(st['vehicle']), esc(st['city'])) for st in stories)
     s = set_body(s, '\n'.join(parts), aside)
+    if any(st.get('video') for st in stories):
+        s = s.replace('\n</body>', '\n' + STORY_SCRIPT + '</body>', 1)
     return write('jobs/car-lockouts/index.html', s)
 
 

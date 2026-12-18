@@ -1,12 +1,14 @@
 {
- "note": "Real car lockout jobs for /jobs/car-lockouts/ (built by tools/job_pages.py). Public file: no customer names, addresses, phones, prices or lead numbers. Only what really happened: facts come from the lead, the call and Mitch's own published reel captions. 'how' is written only when the way the door was opened is known. 'id' is the anchor on the page; the same job in tools/jobs.json points to it with \"story\": \"<id>\". Newest first. 'page' links a story to its own job page /jobs/<slug>/. 'photo': a still in assets/jobs/ (880x660 unless 'photo_size' says other), with 'alt'; stills come from Mitch's own published reels, cropped so that no caption, face or plate is in the frame.",
+ "note": "Real car lockout jobs for /jobs/car-lockouts/ (built by tools/job_pages.py). Public file: no customer names, addresses, phones, prices or lead numbers. Only what really happened: facts come from the lead, the call and Mitch's own published reel captions. 'how' is written only when the way the door was opened is known. 'id' is the anchor on the page; the same job in tools/jobs.json points to it with \"story\": \"<id>\". Newest first. 'page' links a story to its own job page /jobs/<slug>/. 'photo': a still in assets/jobs/ (880x660 unless 'photo_size' says other), with 'alt'; stills come from Mitch's own published reels, cropped so that no caption, face or plate is in the frame. 'video': a short clip assets/jobs/<file>.mp4 (720x540, H.264, NO sound track, no metadata) cut from the same reels by the same rule; then 'photo' is its cover frame and 'alt' says what the clip shows. Clips play in a loop only while on screen.",
  "published": "2026-12-17",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "stories": [
   {
    "id": "durango-gas-station",
    "photo": "lockout-durango-gas-station.webp",
-   "alt": "Lishi tool in hand at the door handle of the white Dodge Durango, at night",
+   "video": "lockout-durango-gas-station.mp4",
+   "photo_size": [720, 540],
+   "alt": "Lishi tool at the door lock of the white Dodge Durango at night, then the door opens",
    "date": "2026-12",
    "vehicle": "2018 Dodge Durango",
    "city": "Cumming",
@@ -32,7 +34,9 @@
   {
    "id": "wrangler-lishi",
    "photo": "lockout-wrangler-lishi.webp",
-   "alt": "Hands at the door handle and lock of the green Jeep Wrangler",
+   "video": "lockout-wrangler-lishi.mp4",
+   "photo_size": [720, 540],
+   "alt": "A little lubricant into the lock of the green Jeep Wrangler, the Lishi pick in the lock, then the door handle",
    "date": "2026-12",
    "vehicle": "Jeep Wrangler",
    "city": "Cumming",
@@ -46,7 +50,9 @@
   {
    "id": "police-car-doraville",
    "photo": "lockout-police-car-doraville.webp",
-   "alt": "Blue emergency lights on the roof of the police car and the reach tool at the door",
+   "video": "lockout-police-car-doraville.mp4",
+   "photo_size": [720, 540],
+   "alt": "Air wedge at the top of the police car door under the blue emergency lights, then the reach tool and the open door",
    "date": "2026-11",
    "vehicle": "Ford Explorer",
    "city": "Doraville",
@@ -88,7 +94,9 @@
   {
    "id": "dog-locked-the-car",
    "photo": "lockout-dog-locked-the-car.webp",
-   "alt": "The dog behind the window of the locked Chrysler 200, with the air wedge and the reach tool in the door",
+   "video": "lockout-dog-locked-the-car.mp4",
+   "photo_size": [720, 540],
+   "alt": "Air wedge and reach tool in the door of the Chrysler 200, then the open door and the dog on the front seat",
    "date": "2026-11",
    "vehicle": "2015 Chrysler 200",
    "city": "Suwanee",
@@ -116,7 +124,9 @@
   {
    "id": "pacifica-fob-battery",
    "photo": "lockout-pacifica-fob-battery.webp",
-   "alt": "Lishi tool in the door lock of the gray Chrysler Pacifica",
+   "video": "lockout-pacifica-fob-battery.mp4",
+   "photo_size": [720, 540],
+   "alt": "Lishi tool in the door lock of the gray Chrysler Pacifica, then the door opens",
    "date": "2026-11",
    "vehicle": "2018 Chrysler Pacifica",
    "city": "Dunwoody",
@@ -131,7 +141,9 @@
   {
    "id": "colorado-keys-inside",
    "photo": "lockout-colorado-keys-inside.webp",
-   "alt": "Lishi tool in the door lock of the red Chevrolet Colorado",
+   "video": "lockout-colorado-keys-inside.mp4",
+   "photo_size": [720, 540],
+   "alt": "Lishi tool in the door lock of the red Chevrolet Colorado, then the open door and the key on the floor",
    "date": "2026-11",
    "vehicle": "2016 Chevrolet Colorado",
    "city": "Cumming",
