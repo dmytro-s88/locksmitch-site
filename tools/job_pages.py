@@ -161,7 +161,7 @@ def lockout_page(tpl):
         '<h2>How I open a locked car</h2>\n'
         '<p>In these jobs I used two ways, and both are made for cars.</p>\n'
         '<ul><li><b>Through the door lock.</b> A Lishi pick turns the lock the same way the key does. Nothing on the door is bent or pulled.</li>'
-        '<li><b>Through the door gap.</b> An air wedge makes a small gap at the top of the door, and a long reach tool presses the unlock button '
+        '<li><b>Through the door gap.</b> Two air wedges make a small gap at the top of the door, and a long reach tool presses the unlock button '
         'or pulls the handle inside.</li></ul>\n<p>Which way is better depends on the car and its locks.</p>\n'
         '<h2>Locked out right now?</h2>\n'
         '<p>Call <a href="tel:7702703333">(770) 270-3333</a>. A call is faster than a text for a lockout. Tell me the car and where it is. '
