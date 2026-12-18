@@ -45,10 +45,14 @@ STORY_STYLE = ('.story{margin:0 0 30px;padding:0 0 26px;border-bottom:1px solid 
                '.story-meta{margin:0 0 12px;color:var(--muted);font-size:15px;line-height:1.5}.story-meta b{color:var(--text,inherit)}'
                '.story p:last-child{margin-bottom:0}'
                '.story-photo{margin:0 0 14px;border-radius:14px;overflow:hidden;max-width:520px;background:var(--surface)}'
-               '.story-photo img,.story-photo video{display:block;width:100%;height:auto}')
-# Short silent clips on the lockout stories page: they play in a loop only while on screen. Without JS, with "reduce motion" or data saver
+               '.story-photo img,.story-photo video{display:block;width:100%;height:auto}'
+               '.story-reel{max-width:300px;background:none;border-radius:0;overflow:visible}'
+               '.story-reel video{aspect-ratio:9/16;border-radius:16px;background:#000}'
+               '.story-reel figcaption{margin-top:8px;font-size:14px;line-height:1.45;color:var(--muted)}')
+# A story video is one of two kinds. With "seconds": the whole reel (720x1280), it plays on tap, like the video on a job page.
+# Without "seconds": a short silent clip that plays in a loop only while on screen. Without JS, with "reduce motion" or data saver
 # the clip keeps its controls and plays on tap.
-STORY_SCRIPT = ('<script>(function(){var v=[].slice.call(document.querySelectorAll(".story-photo video"));if(!v.length||!("IntersectionObserver" in window))return;'
+STORY_SCRIPT = ('<script>(function(){var v=[].slice.call(document.querySelectorAll(".story-photo video[loop]"));if(!v.length||!("IntersectionObserver" in window))return;'
                 'if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)return;var c=navigator.connection;if(c&&c.saveData)return;'
                 'var io=new IntersectionObserver(function(es){es.forEach(function(e){var x=e.target;if(e.isIntersecting){var p=x.play();'
                 'if(p&&p.then)p.then(function(){x.removeAttribute("controls")},function(){})}else x.pause()})},{threshold:0.6});'
@@ -170,14 +174,20 @@ def lockout_page(tpl):
         text = ''.join('<p>%s</p>' % esc(t) for t in st['text'])
         if st.get('photo'):
             pw, ph = st.get('photo_size', [880, 660])
-            if st.get('video'):
+            cls = 'story-photo'
+            if st.get('video') and st.get('seconds'):
+                cls += ' story-reel'
+                media = ('<video controls playsinline preload="none" poster="/assets/jobs/%s" width="%d" height="%d" aria-label="%s">'
+                         '<source src="/assets/jobs/%s" type="video/mp4"></video><figcaption>%d seconds, no sound.</figcaption>' % (
+                             st['photo'], pw, ph, esc('Video, no sound: ' + st['alt']), st['video'], st['seconds']))
+            elif st.get('video'):
                 media = ('<video muted loop playsinline controls preload="none" poster="/assets/jobs/%s" width="%d" height="%d" aria-label="%s">'
                          '<source src="/assets/jobs/%s" type="video/mp4"></video>' % (st['photo'], pw, ph, esc('Video, no sound: ' + st['alt']), st['video']))
             else:
                 media = '<img src="/assets/jobs/%s" alt="%s" width="%d" height="%d" loading="lazy">' % (st['photo'], esc(st['alt']), pw, ph)
-            text = '<figure class="story-photo">%s</figure>' % media + text
+            text = '<figure class="%s">%s</figure>' % (cls, media) + text
         if st.get('page'):
-            text += '<p><a href="/jobs/%s/">The full story of this job, with video&nbsp;→</a></p>' % st['page']
+            text += '<p><a href="/jobs/%s/">The full story of this job&nbsp;→</a></p>' % st['page']
         parts.append('<section class="story" id="%s"><h2>%s</h2><p class="story-meta">%s</p>%s</section>' % (st['id'], esc(st['title']), meta, text))
     parts.append(
         '<h2>How I open a locked car</h2>\n'
@@ -199,7 +209,7 @@ def lockout_page(tpl):
              '<li><a href="/pricing/">Prices</a></li><li><a href="/jobs/">All recent jobs</a></li></ul></aside>') % ''.join(
         '<li><a href="#%s">%s, %s</a></li>' % (st['id'], esc(st['vehicle']), esc(st['city'])) for st in stories)
     s = set_body(s, '\n'.join(parts), aside)
-    if any(st.get('video') for st in stories):
+    if any(st.get('video') and not st.get('seconds') for st in stories):
         s = s.replace('\n</body>', '\n' + STORY_SCRIPT + '</body>', 1)
     return write('jobs/car-lockouts/index.html', s)
 

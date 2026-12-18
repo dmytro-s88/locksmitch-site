@@ -1,5 +1,5 @@
 {
- "note": "Real car lockout jobs for /jobs/car-lockouts/ (built by tools/job_pages.py). Public file: no customer names, addresses, phones, prices or lead numbers. Only what really happened: facts come from the lead, the call and Mitch's own published reel captions. 'how' is written only when the way the door was opened is known. 'id' is the anchor on the page; the same job in tools/jobs.json points to it with \"story\": \"<id>\". Newest first. 'page' links a story to its own job page /jobs/<slug>/. 'photo': a still in assets/jobs/ (880x660 unless 'photo_size' says other), with 'alt'; stills come from Mitch's own published reels, cropped so that no caption, face or plate is in the frame. 'video': a short clip assets/jobs/<file>.mp4 (720x540, H.264, NO sound track, no metadata) cut from the same reels by the same rule; then 'photo' is its cover frame and 'alt' says what the clip shows. Clips play in a loop only while on screen.",
+ "note": "Real car lockout jobs for /jobs/car-lockouts/ (built by tools/job_pages.py). Public file: no customer names, addresses, phones, prices or lead numbers. Only what really happened: facts come from the lead, the call and Mitch's own published reel captions. 'how' is written only when the way the door was opened is known. 'id' is the anchor on the page; the same job in tools/jobs.json points to it with \"story\": \"<id>\". Newest first. 'page' links a story to its own job page /jobs/<slug>/. 'photo': a still in assets/jobs/ (880x660 unless 'photo_size' says other), with 'alt'; stills come from Mitch's own published reels, cropped so that no caption, face or plate is in the frame. 'video': assets/jobs/<file>.mp4, H.264, NO sound track, no metadata; then 'photo' is its cover frame and 'alt' says what the video shows. With 'seconds' it is the whole reel (720x1280, Mitch's own captions in the frame, customer faces already covered in the reel; the dog reel is cut where the owner's face shows in the window) and it plays on tap. Without 'seconds' it is a short clip that plays in a loop while on screen.",
  "published": "2026-12-17",
  "updated": "2026-12-18",
  "stories": [
@@ -7,8 +7,11 @@
    "id": "durango-gas-station",
    "photo": "lockout-durango-gas-station.webp",
    "video": "lockout-durango-gas-station.mp4",
-   "photo_size": [720, 540],
-   "alt": "Lishi tool at the door lock of the white Dodge Durango at night, then the door opens",
+   "photo_size": [
+    720,
+    1280
+   ],
+   "alt": "the white Dodge Durango at a gas station at night, lubricant into the door lock, the Lishi tool in the lock, the door opens",
    "date": "2026-12",
    "vehicle": "2018 Dodge Durango",
    "city": "Cumming",
@@ -17,7 +20,8 @@
    "text": [
     "Saturday evening, already dark. The owner was locked out of the Durango at a gas station in Cumming.",
     "I put a little lubricant into the door lock and picked it with a Lishi tool. A few minutes later the door was open, with no damage to the car."
-   ]
+   ],
+   "seconds": 18
   },
   {
    "id": "transit-van-pool",
@@ -35,8 +39,11 @@
    "id": "wrangler-lishi",
    "photo": "lockout-wrangler-lishi.webp",
    "video": "lockout-wrangler-lishi.mp4",
-   "photo_size": [720, 540],
-   "alt": "A little lubricant into the lock of the green Jeep Wrangler, the Lishi pick in the lock, then the door handle",
+   "photo_size": [
+    720,
+    1280
+   ],
+   "alt": "the green Jeep Wrangler, the Lishi pick from the case, lubricant into the lock, picking, the door opens",
    "date": "2026-12",
    "vehicle": "Jeep Wrangler",
    "city": "Cumming",
@@ -45,14 +52,18 @@
    "text": [
     "A midday call in Cumming: an older Wrangler with the keys on the seat and the doors locked. The owner showed me the locked door.",
     "A little lubricant into the lock, a Lishi pick, and the door was open in about a minute. No wedge, no broken glass."
-   ]
+   ],
+   "seconds": 13
   },
   {
    "id": "police-car-doraville",
    "photo": "lockout-police-car-doraville.webp",
    "video": "lockout-police-car-doraville.mp4",
-   "photo_size": [720, 540],
-   "alt": "Air wedge at the top of the police car door under the blue emergency lights, then the reach tool and the open door",
+   "photo_size": [
+    720,
+    1280
+   ],
+   "alt": "the police car with its blue lights on, the air wedge at the top of the door, the reach tool, the door opens",
    "date": "2026-11",
    "vehicle": "Ford Explorer",
    "city": "Doraville",
@@ -61,13 +72,17 @@
    "text": [
     "A late night call from Doraville: the key was inside the car. The car was a police car, and its emergency lights were flashing the whole time.",
     "I opened the door with two air wedges and a long reach tool."
-   ]
+   ],
+   "seconds": 10
   },
   {
    "id": "suburban-engine-running",
-   "photo": "2018-chevrolet-suburban-lockout-spare-smart-key-cumming.webp",
-   "photo_size": [960, 1200],
-   "alt": "New Chevrolet 6-button smart key held in front of the 2018 Suburban steering wheel",
+   "photo": "2018-chevrolet-suburban-lockout-spare-smart-key-cumming-video.webp",
+   "photo_size": [
+    720,
+    1280
+   ],
+   "alt": "the locked Suburban, the door picked with a Lishi tool, the new key blade cut and the smart key programmed at the car",
    "date": "2026-11",
    "vehicle": "2018 Chevrolet Suburban",
    "city": "Cumming",
@@ -77,7 +92,9 @@
    "text": [
     "The owner started the Suburban, left the only smart key inside, and the doors locked with the engine running.",
     "I picked the driver door open with a Lishi tool and decoded the lock at the same time. Then I cut and programmed a second smart key at the car, so the next lockout has a way out."
-   ]
+   ],
+   "video": "2018-chevrolet-suburban-lockout-spare-smart-key-cumming.mp4",
+   "seconds": 15
   },
   {
    "id": "crv-driveway-morning",
@@ -95,8 +112,11 @@
    "id": "dog-locked-the-car",
    "photo": "lockout-dog-locked-the-car.webp",
    "video": "lockout-dog-locked-the-car.mp4",
-   "photo_size": [720, 540],
-   "alt": "Air wedge and reach tool in the door of the Chrysler 200, then the open door and the dog on the front seat",
+   "photo_size": [
+    720,
+    1280
+   ],
+   "alt": "the dog behind the window of the Chrysler 200, the air wedge, the long reach tool, the open door and the dog on the seat",
    "date": "2026-11",
    "vehicle": "2015 Chrysler 200",
    "city": "Suwanee",
@@ -106,7 +126,8 @@
     "A night call at a gas station in Suwanee. The dog was in the car, hit the lock, and left her owner standing outside.",
     "I opened the door with two air wedges and a long reach tool. The dog was safe and not worried at all.",
     "No charge for this one. When a pet or a child is locked in a car, I open it for free."
-   ]
+   ],
+   "seconds": 19
   },
   {
    "id": "ram-work-truck-night",
@@ -125,8 +146,11 @@
    "id": "pacifica-fob-battery",
    "photo": "lockout-pacifica-fob-battery.webp",
    "video": "lockout-pacifica-fob-battery.mp4",
-   "photo_size": [720, 540],
-   "alt": "Lishi tool in the door lock of the gray Chrysler Pacifica, then the door opens",
+   "photo_size": [
+    720,
+    1280
+   ],
+   "alt": "the Lishi tool in the door lock of the gray Chrysler Pacifica, the open door, a new battery in the key fob",
    "date": "2026-11",
    "vehicle": "2018 Chrysler Pacifica",
    "city": "Dunwoody",
@@ -136,14 +160,18 @@
     "The minivan was parked at a shopping center in Dunwoody, locked, with the smart key inside. The battery in the key fob was weak. A smart key with a dying battery can stop being detected by the car, and then the doors can lock with the key still inside.",
     "I picked the door lock with a Lishi tool, with no damage, and put fresh batteries in the owner's key fobs at no charge.",
     "If the range of your key fob is getting shorter, or the dash says \"key not detected\", change the battery now."
-   ]
+   ],
+   "seconds": 16
   },
   {
    "id": "colorado-keys-inside",
    "photo": "lockout-colorado-keys-inside.webp",
    "video": "lockout-colorado-keys-inside.mp4",
-   "photo_size": [720, 540],
-   "alt": "Lishi tool in the door lock of the red Chevrolet Colorado, then the open door and the key on the floor",
+   "photo_size": [
+    720,
+    1280
+   ],
+   "alt": "the Lishi tool in the door lock of the red Chevrolet Colorado, the open door, the key handed to the owner",
    "date": "2026-11",
    "vehicle": "2016 Chevrolet Colorado",
    "city": "Cumming",
@@ -152,7 +180,8 @@
    "text": [
     "A midday call: the keys were locked inside the truck at a shopping center in Cumming.",
     "I drove out and picked the door lock with a Lishi tool, then handed the owner the key. The truck was open within the hour."
-   ]
+   ],
+   "seconds": 12
   }
  ]
 }
