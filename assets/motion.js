@@ -12,7 +12,7 @@
   });
   var io = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-  }, { rootMargin: '0px 0px -6% 0px', threshold: 0.05 });
+  }, { rootMargin: '0px 0px -6% 0px', threshold: 0 });
   Array.prototype.forEach.call(els, function (el) { io.observe(el); });
   var hero = document.querySelector('.hero');
   if (hero && window.matchMedia('(min-width: 921px)').matches && !document.querySelector('.float-call')) {
