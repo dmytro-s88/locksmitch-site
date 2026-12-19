@@ -61,9 +61,10 @@
         "Checked before the visit that the part number on his key matched the Land Cruiser.",
         "Came to the car at the owner's home in Cumming.",
         "Got the security access the car needs to add a key when no working key is left.",
-        "Programmed his smart key to the Land Cruiser and checked push to start, the doors and the buttons."
+        "Programmed his smart key to the Land Cruiser and checked push to start, the doors and the buttons.",
+        "Cut the emergency blade inside the smart key to the door lock, so the metal key opens the door too."
       ],
-      "result": "The Land Cruiser starts with the key the owner bought, and he did not need a tow to the dealer.",
+      "result": "The Land Cruiser starts with the key the owner bought, the emergency blade opens the door, and he did not need a tow to the dealer.",
       "tip_title": "Buying a key online before you call",
       "tip": "Before you order a smart key online, check that the FCC ID and part number on it match your car's original key. A key that matches can usually be programmed. If it does not match, it will not work, so text me the year and model first and I can check it.",
       "alt": "Toyota smart key and a LocksMitch tag in front of the 2024 Land Cruiser",
