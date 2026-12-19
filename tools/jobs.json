@@ -1,6 +1,8 @@
 {
   "note": "Real completed jobs, newest first. Public file: only vehicle, service, city and month. No names, addresses, phones, prices or lead numbers. Optional \"slug\": the job has its own page /jobs/<slug>/ (texts in tools/job_pages.json). Optional \"story\": the job has a short story on /jobs/car-lockouts/#<story> (tools/lockout_stories.json).",
   "jobs": [
+    {"date": "2026-12", "vehicle": "2016 GMC Terrain", "service": "All keys lost", "city": "Canton", "slug": "2016-gmc-terrain-all-keys-lost-canton"},
+    {"date": "2026-12", "vehicle": "2017 GMC Acadia", "service": "Smart keys reprogrammed", "city": "Cumming", "slug": "2017-gmc-acadia-smart-keys-reprogrammed-cumming"},
     {"date": "2026-12", "vehicle": "2004 Chevrolet Tahoe", "service": "All keys lost", "city": "Kennesaw"},
     {"date": "2026-12", "vehicle": "2026 Hyundai Tucson", "service": "Stolen key erased", "city": "Atlanta"},
     {"date": "2026-12", "vehicle": "2016 Honda HR-V", "service": "All keys lost", "city": "Dunwoody", "slug": "2016-honda-hr-v-all-keys-lost-dunwoody"},

@@ -2,6 +2,51 @@
   "note": "One page per real completed job: /jobs/<slug>/. Public file: no customer names, addresses, phones, prices or lead numbers. Only what really happened on the job. The slug must match the 'slug' of the same job in tools/jobs.json. Photo: assets/jobs/<slug>.webp (no faces, no plates, no house numbers). Optional: 'title_result' (short result added to the H1 after a colon), 'tip_title' (heading of the tip block), 'photos' (extra photos from the same job, each a different view: [{file in assets/jobs/, alt}]). Optional 'video': our own short video of the job {file and poster in assets/jobs/, seconds, published (YYYY-MM-DD), text (one sentence: what it shows), instagram (link)}; same rules as photos: no customer faces, plates or house numbers, and no sound track unless every part with speech is muted (then 'sound': true). Optional 'guide': {url, text}, a guide linked in the closing paragraph.",
   "pages": [
     {
+      "slug": "2016-gmc-terrain-all-keys-lost-canton",
+      "make": "GMC",
+      "make_page": "/chevrolet-gmc-key-replacement/",
+      "service_page": "/all-keys-lost/",
+      "city_page": "/canton/",
+      "title": "2016 GMC Terrain All Keys Lost in Canton, GA",
+      "title_result": "Rain-Damaged Key Replaced",
+      "summary": "The only key to a 2016 GMC Terrain stopped starting the car after rain got in through its worn buttons. A new flip key was cut and programmed in a parking lot in Canton.",
+      "result_short": "New flip key cut and programmed",
+      "problem": "The owner had one key for this 2016 GMC Terrain. Its buttons had worn through and left holes in the rubber, and the key got wet in the rain. The water damaged the chip inside, so the key no longer started the car and the Terrain went into alarm. With no working key left, the job became the same as all keys lost.",
+      "did": [
+        "Came to the car in a shopping center parking lot in Canton.",
+        "Checked the old key: the blade still fit, but the car did not read its chip.",
+        "Cut the blade of a new flip key for this Terrain.",
+        "Programmed the new key to the car with no working key present.",
+        "Checked that the Terrain starts and the remote buttons lock and unlock the doors."
+      ],
+      "result": "The Terrain starts again with a new flip key, done in the parking lot the same evening, with no tow and no dealer visit.",
+      "tip_title": "A tip if your key buttons are worn through",
+      "tip": "When the rubber buttons on a key wear through, water can get inside. It can stop more than the remote: if it reaches the chip, the car will not start. Replace a worn key or its shell before that happens, while the old key still works and the job is a simple spare key.",
+      "alt": "GMC flip keys and a LocksMitch tag in front of the Terrain steering wheel"
+    },
+    {
+      "slug": "2017-gmc-acadia-smart-keys-reprogrammed-cumming",
+      "make": "GMC",
+      "make_page": "/chevrolet-gmc-key-replacement/",
+      "service_page": "/key-programming/",
+      "city_page": "/cumming/",
+      "title": "2017 GMC Acadia Smart Keys Reprogrammed in Cumming, GA",
+      "title_result": "Her Own Keys Work Again",
+      "summary": "The car no longer recognized the owner's own smart keys for a 2017 GMC Acadia. Her keys were programmed back to the car at her home in Cumming, with no new keys to buy.",
+      "result_short": "Owner's smart keys programmed back to the car",
+      "problem": "The owner of a 2017 GMC Acadia had her smart keys, but the car no longer recognized them. Most likely they had been erased from the car during an earlier key job.",
+      "did": [
+        "Came to the car at the owner's home in Cumming.",
+        "Checked that her smart keys were working and could be used again.",
+        "Programmed her own smart keys back to the Acadia.",
+        "Checked push to start and the buttons with each key."
+      ],
+      "result": "The Acadia starts again with the keys the owner already had, so she did not have to buy new ones.",
+      "tip_title": "A tip before you buy a new smart key",
+      "tip": "If your car suddenly stops recognizing a key that looks fine, the key may only be erased from the car, not broken. A key that was erased can often be programmed back, which costs less than a new one.",
+      "alt": "GMC smart key and a LocksMitch tag in front of the Acadia steering wheel"
+    },
+    {
       "slug": "2016-honda-hr-v-all-keys-lost-dunwoody",
       "make": "Honda",
       "make_page": "/honda-key-replacement/",
