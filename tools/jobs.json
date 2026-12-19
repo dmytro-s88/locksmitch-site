@@ -3,6 +3,7 @@
   "jobs": [
     {"date": "2026-12", "vehicle": "2016 GMC Terrain", "service": "All keys lost", "city": "Canton", "slug": "2016-gmc-terrain-all-keys-lost-canton"},
     {"date": "2026-12", "vehicle": "2017 GMC Acadia", "service": "Smart keys reprogrammed", "city": "Cumming", "slug": "2017-gmc-acadia-smart-keys-reprogrammed-cumming"},
+    {"date": "2026-12", "vehicle": "2024 Toyota Land Cruiser", "service": "All keys lost", "city": "Cumming", "slug": "2024-toyota-land-cruiser-all-keys-lost-cumming"},
     {"date": "2026-12", "vehicle": "2004 Chevrolet Tahoe", "service": "All keys lost", "city": "Kennesaw"},
     {"date": "2026-12", "vehicle": "2026 Hyundai Tucson", "service": "Stolen key erased", "city": "Atlanta"},
     {"date": "2026-12", "vehicle": "2016 Honda HR-V", "service": "All keys lost", "city": "Dunwoody", "slug": "2016-honda-hr-v-all-keys-lost-dunwoody"},
