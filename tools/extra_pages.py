@@ -178,19 +178,19 @@ PAGES.append(dict(
     h1='Key fob replacement in Cumming, GA', l2='New remote or flip key, programmed at your car.',
     lede='Remote stopped working, buttons dead, or the fob is lost? I bring a new remote and program it to your car anywhere in North Atlanta. '
          'Often it is just the battery, and I check that first.',
-    desc='Key fob and remote replacement in Cumming and North Atlanta: new remote programmed from $129, remote you bought from $89, flip key from $150.',
+    desc='Key fob and remote replacement in Cumming and North Atlanta: new remote programmed from $120, remote you bought from $89, flip key from $150.',
     article=(
-        '<h2>Quick answer</h2>\n<p>A new replacement remote, supplied and programmed, starts <strong>from $129</strong>. If you bought the remote yourself, '
+        '<h2>Quick answer</h2>\n<p>A new replacement remote, supplied and programmed, starts <strong>from $120</strong>. If you bought the remote yourself, '
         'programming the buttons starts <strong>from $89</strong>. A flip key or remote head key with a cut blade starts <strong>from $150</strong>. '
         'If the fob only stopped working, start with the battery: see <a href="/guides/key-fob-not-working/">key fob not working</a>.</p>\n'
-        '<h2>Fob, remote or smart key?</h2>\n<ul><li><strong>Separate remote</strong>: buttons only, the car starts with a metal key. Replacement remote from $129.</li>'
+        '<h2>Fob, remote or smart key?</h2>\n<ul><li><strong>Separate remote</strong>: buttons only, the car starts with a metal key. Replacement remote from $120.</li>'
         '<li><strong>Flip key or remote head key</strong>: remote and key in one piece. Cut and programmed from $150.</li>'
         '<li><strong>Push-to-start smart key</strong>: the car starts with the key in your pocket. See <a href="/push-to-start-smart-key/">push-to-start smart key</a>.</li></ul>\n'
         '<h2>How the job goes</h2>\n<ol><li>I check the old fob: battery, buttons and whether the car still sees the chip.</li>'
         '<li>I match the new remote to your car by part number and button layout, so every button works.</li>'
         '<li>I program it at the car and test lock, unlock, trunk and panic, plus sliding doors or remote start if your car has them.</li></ol>\n'
         '<h2>Prices</h2>\n' + prices([('Key fob not working: new battery and a check', 'from $75'), ('Remote you bought, buttons only', 'from $89'),
-                                     ('Replacement remote, supplied and programmed', 'from $129'), ('Flip key or remote head key', 'from $150'),
+                                     ('Replacement remote, supplied and programmed', 'from $120'), ('Flip key or remote head key', 'from $150'),
                                      ('Second key for the same car, same visit', '50% off')]) +
         '<p>The battery check is free when I am already there for another job. See all <a href="/pricing/">prices</a>.</p>\n'
         '<h2>Remote jobs I have done</h2>\n' +
@@ -198,7 +198,7 @@ PAGES.append(dict(
                     '2012-ford-explorer-all-keys-lost-flowery-branch', '2011-toyota-camry-all-keys-lost-cumming',
                     '2019-ford-ranger-all-keys-lost-johns-creek']) +
         '<h2>When to call</h2>\n<p>' + HOURS + '</p>\n'),
-    faq=[('How much does it cost to replace a key fob?', 'A replacement remote, supplied and programmed, starts from $129. Programming a remote you bought starts from $89. A flip key with a cut blade starts from $150.'),
+    faq=[('How much does it cost to replace a key fob?', 'A replacement remote, supplied and programmed, starts from $120. Programming a remote you bought starts from $89. A flip key with a cut blade starts from $150.'),
          ('My key fob stopped working. Do I need a new one?', 'Not always. A dead battery is the most common cause. If the battery is fine and the car still does not respond, the remote may need to be synced again or replaced.'),
          ('The new key starts the car but the buttons do not work. Why?', 'The chip and the remote are programmed separately on many cars. Usually the remote step was not done, and it does not need a new key.'),
          ('Can you program a remote I bought on Amazon or eBay?', 'Often yes, from $89, if it is the right part for your car. Send me the part number before you order. It is tested before you pay, but a part you bought is not under my warranty.'),
