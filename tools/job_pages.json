@@ -2,6 +2,29 @@
   "note": "One page per real completed job: /jobs/<slug>/. Public file: no customer names, addresses, phones, prices or lead numbers. Only what really happened on the job. The slug must match the 'slug' of the same job in tools/jobs.json. Photo: assets/jobs/<slug>.webp (no faces, no plates, no house numbers). Optional: 'title_result' (short result added to the H1 after a colon), 'tip_title' (heading of the tip block), 'photos' (extra photos from the same job, each a different view: [{file in assets/jobs/, alt}]). Optional 'video': our own short video of the job {file and poster in assets/jobs/, seconds, published (YYYY-MM-DD), text (one sentence: what it shows), instagram (link)}; same rules as photos: no customer faces, plates or house numbers, and no sound track unless every part with speech is muted (then 'sound': true). Optional 'guide': {url, text}, a guide linked in the closing paragraph.",
   "pages": [
     {
+      "slug": "2024-hyundai-tucson-plug-in-hybrid-smart-keys-programmed-johns-creek",
+      "make": "Hyundai",
+      "make_page": "/hyundai-key-replacement/",
+      "service_page": "/key-programming/",
+      "city_page": "/johnscreek/",
+      "title": "2024 Hyundai Tucson Plug-in Hybrid Smart Keys Programmed in Johns Creek, GA",
+      "title_result": "Two New Keys at Home",
+      "summary": "The owner of a 2024 Hyundai Tucson Plug-in Hybrid had two new genuine Hyundai smart keys. Both were programmed to the car at his home in Johns Creek, with no trip to the dealer.",
+      "result_short": "Two genuine Hyundai smart keys programmed on site",
+      "problem": "The owner had bought two new, never-used genuine Hyundai smart keys for his 2024 Tucson Plug-in Hybrid and wanted both of them programmed and cut. Other places he called were not sure they could do a car this new.",
+      "did": [
+        "Checked the part number on his keys against the car by its VIN before the visit.",
+        "Came to the car at the owner's home in Johns Creek on a Saturday morning.",
+        "Programmed both smart keys to the Tucson.",
+        "Cut the emergency blades in both keys.",
+        "Checked push to start, the doors and the buttons with each key."
+      ],
+      "result": "The Tucson now works with both new keys, and the owner did not have to book a dealer visit.",
+      "tip_title": "A newer car is not a reason to go to the dealer",
+      "tip": "Many 2023 and 2024 cars can still get new keys programmed on site. If you already have a key, check that its part number matches your car by the VIN before the visit. Then text me the year and model, and I can tell you if it can be done.",
+      "alt": "Two Hyundai smart keys and a LocksMitch tag in front of the 2024 Tucson steering wheel"
+    },
+    {
       "slug": "2016-gmc-terrain-all-keys-lost-canton",
       "make": "GMC",
       "make_page": "/chevrolet-gmc-key-replacement/",
