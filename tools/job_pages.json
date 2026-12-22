@@ -2,6 +2,102 @@
   "note": "One page per real completed job: /jobs/<slug>/. Public file: no customer names, addresses, phones, prices or lead numbers. Only what really happened on the job. The slug must match the 'slug' of the same job in tools/jobs.json. Photo: assets/jobs/<slug>.webp (no faces, no plates, no house numbers). Optional: 'title_result' (short result added to the H1 after a colon), 'tip_title' (heading of the tip block), 'photos' (extra photos from the same job, each a different view: [{file in assets/jobs/, alt}]). Optional 'video': our own short video of the job {file and poster in assets/jobs/, seconds, published (YYYY-MM-DD), text (one sentence: what it shows), instagram (link)}; same rules as photos: no customer faces, plates or house numbers, and no sound track unless every part with speech is muted (then 'sound': true). Optional 'guide': {url, text}, a guide linked in the closing paragraph.",
   "pages": [
     {
+      "slug": "2013-nissan-maxima-all-keys-lost-gainesville",
+      "make": "Nissan",
+      "make_page": "/nissan-key-replacement/",
+      "service_page": "/all-keys-lost/",
+      "city_page": "/gainesville/",
+      "title": "2013 Nissan Maxima All Keys Lost in Gainesville, GA",
+      "title_result": "New Smart Key at the Car",
+      "summary": "There was no key left for a 2013 Nissan Maxima with push to start. A new smart key was programmed at the car in Gainesville, with no tow and no dealer visit.",
+      "result_short": "New smart key programmed at the car",
+      "problem": "The owner of this 2013 Maxima had no working key. The car has push to start, so it needed a new smart key programmed to it, and with no key the car could not be driven anywhere.",
+      "did": [
+        "Came to the car at the owner's apartment building in Gainesville.",
+        "Programmed a new smart key to the Maxima with no working key present.",
+        "Checked that push to start works and the buttons lock and unlock the doors."
+      ],
+      "result": "The Maxima starts again with a new smart key, made where the car was parked, with no tow to the dealer.",
+      "tip_title": "No key for a push-to-start car?",
+      "tip": "You do not need to tow it to the dealer. A new smart key can be programmed right where the car is. Text me the year, model and where the car is parked, and I tell you the price before I come.",
+      "alt": "Nissan smart key and a LocksMitch tag in front of the 2013 Maxima steering wheel"
+    },
+    {
+      "slug": "2017-ford-f-150-raptor-spare-smart-key-cumming",
+      "make": "Ford",
+      "make_page": "/ford-key-replacement/",
+      "service_page": "/spare-key/",
+      "city_page": "/cumming/",
+      "title": "2017 Ford F-150 Raptor Spare Smart Key in Cumming, GA",
+      "title_result": "New Key at Home",
+      "summary": "The key ring loop on the smart key of a 2017 F-150 Raptor broke off. A new spare smart key was programmed at the owner's home in Cumming.",
+      "result_short": "New spare smart key programmed at home",
+      "problem": "The smart key for this 2017 F-150 Raptor still worked, but the small metal loop that holds the key ring had broken off. The owner wanted a new smart key for the truck.",
+      "did": [
+        "Came to the truck at the owner's home in Cumming on a Monday afternoon.",
+        "Programmed a new smart key to the Raptor.",
+        "Checked push to start and the lock and unlock buttons with the new key."
+      ],
+      "result": "The Raptor has a new working smart key, made in the owner's driveway with no dealer visit.",
+      "tip_title": "A broken key ring loop is a good time for a spare",
+      "tip": "While the old key still works, a new key is a simple spare key job. If the old key stops working first, it becomes all keys lost, which takes longer and costs more.",
+      "alt": "Ford smart key and a LocksMitch tag held in front of the 2017 F-150 Raptor",
+      "photos": [
+        {
+          "file": "2017-ford-f-150-raptor-spare-smart-key-cumming-2.webp",
+          "alt": "The new Ford smart key in front of the Raptor steering wheel, dash on"
+        }
+      ],
+      "model_page": "/ford-key-replacement/f-150/",
+      "model": "F-150"
+    },
+    {
+      "slug": "2015-toyota-prius-c-all-keys-lost-cumming",
+      "make": "Toyota",
+      "make_page": "/toyota-key-replacement/",
+      "service_page": "/all-keys-lost/",
+      "city_page": "/cumming/",
+      "title": "2015 Toyota Prius C All Keys Lost in Cumming, GA",
+      "title_result": "New Key with Buttons, Same Day",
+      "summary": "There was no key left for a 2015 Toyota Prius C. A new key with lock and unlock buttons was cut and set up at the car in Cumming the same day.",
+      "result_short": "New key with remote cut and set up the same day",
+      "problem": "The owner of this 2015 Prius C had no key at all. This car uses a regular key that turns in the ignition, and the owner wanted the new one to have lock and unlock buttons too.",
+      "did": [
+        "Checked the right key for this car by its VIN.",
+        "Came to the car in Cumming the same day the owner called.",
+        "Cut a new key with lock and unlock buttons.",
+        "Programmed the buttons to the car.",
+        "Checked that the key starts the car and the buttons lock and unlock the doors."
+      ],
+      "result": "The Prius C starts again, and the owner has a key with lock and unlock buttons, made the same day without a tow.",
+      "tip_title": "Lost the only key to a car with a regular key?",
+      "tip": "If your car takes a key that turns in the ignition, a new one can be cut and set up at the car. Tell me the year and model, and if you want lock and unlock buttons on the new key.",
+      "alt": "Toyota key with lock and unlock buttons and a LocksMitch tag in front of the Prius C steering wheel"
+    },
+    {
+      "slug": "2011-mazda-3-two-spare-flip-keys-cumming",
+      "make": "Mazda",
+      "make_page": "/mazda-key-replacement/",
+      "service_page": "/spare-key/",
+      "city_page": "/cumming/",
+      "title": "2011 Mazda 3 Two Spare Flip Keys in Cumming, GA",
+      "title_result": "Two Keys in One Visit",
+      "summary": "The owner of a 2011 Mazda 3 hatchback wanted two spare flip keys with buttons. Both were cut and programmed at the owner's home in Cumming.",
+      "result_short": "Two flip keys cut and programmed",
+      "problem": "The owner of this 2011 Mazda3 s hatchback wanted two more keys for the car: flip keys with three buttons, the same type as the original.",
+      "did": [
+        "Ordered the right flip keys for this Mazda before the visit.",
+        "Came to the car at the owner's home in Cumming.",
+        "Cut both keys.",
+        "Programmed both keys and their buttons to the car.",
+        "Checked that each key starts the car and the buttons lock and unlock the doors."
+      ],
+      "result": "The Mazda 3 now has two new working flip keys, both made in one visit.",
+      "tip_title": "Want two spares? Ask for both at once",
+      "tip": "A second key for the same car in the same visit costs half the price of the first one. It is cheaper than two separate visits, and you have a backup for the backup.",
+      "alt": "Two Mazda flip keys held in front of the 2011 Mazda 3 steering wheel"
+    },
+    {
       "slug": "2024-hyundai-tucson-plug-in-hybrid-smart-keys-programmed-johns-creek",
       "make": "Hyundai",
       "make_page": "/hyundai-key-replacement/",
