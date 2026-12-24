@@ -2,6 +2,27 @@
   "note": "One page per real completed job: /jobs/<slug>/. Public file: no customer names, addresses, phones, prices or lead numbers. Only what really happened on the job. The slug must match the 'slug' of the same job in tools/jobs.json. Photo: assets/jobs/<slug>.webp (no faces, no plates, no house numbers). Optional: 'title_result' (short result added to the H1 after a colon), 'tip_title' (heading of the tip block), 'photos' (extra photos from the same job, each a different view: [{file in assets/jobs/, alt}]). Optional 'video': our own short video of the job {file and poster in assets/jobs/, seconds, published (YYYY-MM-DD), text (one sentence: what it shows), instagram (link)}; same rules as photos: no customer faces, plates or house numbers, and no sound track unless every part with speech is muted (then 'sound': true). Optional 'guide': {url, text}, a guide linked in the closing paragraph.",
   "pages": [
     {
+      "slug": "2015-kia-optima-two-spare-smart-keys-auburn",
+      "make": "Kia",
+      "make_page": "/kia-key-replacement/",
+      "service_page": "/spare-key/",
+      "city_page": "/",
+      "title": "2015 Kia Optima Two Spare Smart Keys in Auburn, GA",
+      "title_result": "Two New Keys in the Garage",
+      "summary": "The only smart key for a 2015 Kia Optima was worn out and the second key was lost. Two new smart keys were programmed in the owner's garage in Auburn.",
+      "result_short": "Two new smart keys programmed at home",
+      "problem": "This 2015 Optima has push to start. Its only key was worn out: some days the car would not start or unlock with it. The second key had been lost, so if the old key quit, the car would be stuck.",
+      "did": [
+        "Came to the car in the owner's garage in Auburn.",
+        "Programmed two new smart keys to the Optima while the old key still worked.",
+        "Checked push to start and the lock and unlock buttons with both new keys."
+      ],
+      "result": "The Optima has two new working smart keys, made in the owner's garage with no dealer visit.",
+      "tip_title": "Key works only some of the time?",
+      "tip": "Get a spare before it quits. While one key still works, a new key is a simple spare key job. If the last key stops working first, it becomes all keys lost, which takes longer and costs more.",
+      "alt": "New smart key and a LocksMitch tag in front of the 2015 Kia Optima steering wheel"
+    },
+    {
       "slug": "2013-nissan-maxima-all-keys-lost-gainesville",
       "make": "Nissan",
       "make_page": "/nissan-key-replacement/",

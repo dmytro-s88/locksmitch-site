@@ -1,6 +1,8 @@
 {
   "note": "Real completed jobs, newest first. Public file: only vehicle, service, city and month. No names, addresses, phones, prices or lead numbers. Optional \"slug\": the job has its own page /jobs/<slug>/ (texts in tools/job_pages.json). Optional \"story\": the job has a short story on /jobs/car-lockouts/#<story> (tools/lockout_stories.json).",
   "jobs": [
+    {"date": "2026-12", "vehicle": "2015 Kia Optima", "service": "Two spare smart keys", "city": "Auburn", "slug": "2015-kia-optima-two-spare-smart-keys-auburn"},
+    {"date": "2026-12", "vehicle": "2023 Dodge Challenger", "service": "All keys lost", "city": "Dawsonville"},
     {"date": "2026-12", "vehicle": "2011 Mazda 3", "service": "Two spare flip keys", "city": "Cumming", "slug": "2011-mazda-3-two-spare-flip-keys-cumming"},
     {"date": "2026-12", "vehicle": "2013 Kia Forte", "service": "Key fob programming", "city": "Cumming"},
     {"date": "2026-12", "vehicle": "2015 Toyota Prius C", "service": "All keys lost", "city": "Cumming", "slug": "2015-toyota-prius-c-all-keys-lost-cumming"},
