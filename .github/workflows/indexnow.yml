@@ -37,7 +37,7 @@ jobs:
             grep -E '(^|/)index\.html$' changed.txt | sed -E 's#index\.html$##' | sed 's#^#https://locksmitch.com/#' > urls.txt || true
             # styles, scripts, images or the sitemap changed but no page did: ping the home page
             if [ ! -s urls.txt ] && grep -qE '^(assets/|sitemap\.xml)' changed.txt; then echo "https://locksmitch.com/" > urls.txt; fi
-            grep -v '/sms/' urls.txt > u2.txt || true; mv u2.txt urls.txt
+            grep -vE '/(sms|taxes)/' urls.txt > u2.txt || true; mv u2.txt urls.txt
           fi
           echo "count=$(wc -l < urls.txt | tr -d ' ')" >> "$GITHUB_OUTPUT"
           cat urls.txt
