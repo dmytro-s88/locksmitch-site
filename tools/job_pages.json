@@ -2,6 +2,27 @@
   "note": "One page per real completed job: /jobs/<slug>/. Public file: no customer names, addresses, phones, prices or lead numbers. Only what really happened on the job. The slug must match the 'slug' of the same job in tools/jobs.json. Photo: assets/jobs/<slug>.webp (no faces, no plates, no house numbers). Optional: 'title_result' (short result added to the H1 after a colon), 'tip_title' (heading of the tip block), 'photos' (extra photos from the same job, each a different view: [{file in assets/jobs/, alt}]). Optional 'video': our own short video of the job {file and poster in assets/jobs/, seconds, published (YYYY-MM-DD), text (one sentence: what it shows), instagram (link)}; same rules as photos: no customer faces, plates or house numbers, and no sound track unless every part with speech is muted (then 'sound': true). Optional 'guide': {url, text}, a guide linked in the closing paragraph.",
   "pages": [
     {
+      "slug": "2016-infiniti-q50-all-keys-lost-gainesville",
+      "title": "2016 Infiniti Q50 All Keys Lost in Gainesville, GA",
+      "title_result": "New Smart Key at the Car",
+      "make": "Nissan and Infiniti",
+      "make_page": "/nissan-key-replacement/",
+      "service_page": "/all-keys-lost/",
+      "city_page": "/gainesville/",
+      "summary": "There was no key left for a 2016 Infiniti Q50 with push to start. A new smart key was programmed at the car in Gainesville the same day, with no tow and no dealer visit.",
+      "problem": "The owner of this 2016 Q50 had no key at all. The car has push to start, so with no key it could not be started or driven anywhere.",
+      "did": [
+        "Came to the car in Gainesville the same day the owner reached out.",
+        "Programmed a new Infiniti smart key to the Q50 with no working key present.",
+        "Checked that push to start works and the buttons lock and unlock the doors."
+      ],
+      "result": "The Q50 starts again with a new smart key, made where the car was parked, with no tow to the dealer.",
+      "result_short": "New smart key programmed at the car",
+      "tip_title": "Lost every key to your Infiniti?",
+      "tip": "You do not need to tow it to the dealer. A new smart key can be programmed right where the car is. Text me the year, model and where the car is parked, and I tell you the price before I come.",
+      "alt": "Infiniti smart key and a LocksMitch tag in front of the 2016 Q50 steering wheel"
+    },
+    {
       "slug": "2015-kia-optima-two-spare-smart-keys-auburn",
       "make": "Kia",
       "make_page": "/kia-key-replacement/",
