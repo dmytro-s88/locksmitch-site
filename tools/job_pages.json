@@ -2,6 +2,27 @@
   "note": "One page per real completed job: /jobs/<slug>/. Public file: no customer names, addresses, phones, prices or lead numbers. Only what really happened on the job. The slug must match the 'slug' of the same job in tools/jobs.json. Photo: assets/jobs/<slug>.webp (no faces, no plates, no house numbers). Optional: 'title_result' (short result added to the H1 after a colon), 'tip_title' (heading of the tip block), 'photos' (extra photos from the same job, each a different view: [{file in assets/jobs/, alt}]). Optional 'video': our own short video of the job {file and poster in assets/jobs/, seconds, published (YYYY-MM-DD), text (one sentence: what it shows), instagram (link)}; same rules as photos: no customer faces, plates or house numbers, and no sound track unless every part with speech is muted (then 'sound': true). Optional 'guide': {url, text}, a guide linked in the closing paragraph.",
   "pages": [
     {
+      "slug": "2014-infiniti-q50-oem-smart-key-programmed-canton",
+      "title": "2014 Infiniti Q50 OEM Smart Key Programmed in Canton, GA",
+      "title_result": "Owner's Own Key Programmed",
+      "make": "Nissan and Infiniti",
+      "make_page": "/nissan-key-replacement/",
+      "service_page": "/key-programming/",
+      "city_page": "/canton/",
+      "summary": "The backup smart key for a 2014 Infiniti Q50 died. The owner bought a new genuine Infiniti key online, and it was programmed to the car in Canton.",
+      "problem": "This 2014 Q50 has push to start. One key still worked, but the backup key died. The owner bought a new OEM Infiniti smart key online and booked a visit to have it programmed.",
+      "did": [
+        "Came to the car in Canton at the time the owner booked online.",
+        "Programmed the owner's new OEM smart key to the Q50.",
+        "Checked that both keys start the car and the buttons lock and unlock the doors."
+      ],
+      "result": "The Q50 has two working smart keys again, and the owner did not need to go to the dealer.",
+      "result_short": "Owner's new OEM key programmed at the car",
+      "tip_title": "Bought a key online?",
+      "tip": "I can program a key you bought yourself. Text me the year and model and the FCC ID printed on the box, and I tell you if it fits your car and the price before I come.",
+      "alt": "New OEM Infiniti smart key, the old key and a LocksMitch tag in front of the 2014 Q50 steering wheel"
+    },
+    {
       "slug": "2016-infiniti-q50-all-keys-lost-gainesville",
       "title": "2016 Infiniti Q50 All Keys Lost in Gainesville, GA",
       "title_result": "New Smart Key at the Car",

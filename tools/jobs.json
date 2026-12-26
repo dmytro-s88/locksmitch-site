@@ -1,6 +1,10 @@
 {
   "note": "Real completed jobs, newest first. Public file: only vehicle, service, city and month. No names, addresses, phones, prices or lead numbers. Optional \"slug\": the job has its own page /jobs/<slug>/ (texts in tools/job_pages.json). Optional \"story\": the job has a short story on /jobs/car-lockouts/#<story> (tools/lockout_stories.json).",
   "jobs": [
+    {"date": "2026-12", "vehicle": "2014 Infiniti Q50", "service": "OEM smart key programmed", "city": "Canton", "slug": "2014-infiniti-q50-oem-smart-key-programmed-canton"},
+    {"date": "2026-12", "vehicle": "2014 Ford Escape", "service": "Key programming", "city": "Oakwood"},
+    {"date": "2026-12", "vehicle": "2019 Nissan Kicks", "service": "Spare smart key", "city": "Gainesville"},
+    {"date": "2026-12", "vehicle": "2017 Toyota Camry", "service": "Spare key", "city": "Gainesville"},
     {"date": "2026-12", "vehicle": "2016 Infiniti Q50", "service": "All keys lost", "city": "Gainesville", "slug": "2016-infiniti-q50-all-keys-lost-gainesville"},
     {"date": "2026-12", "vehicle": "2015 Kia Optima", "service": "Two spare smart keys", "city": "Auburn", "slug": "2015-kia-optima-two-spare-smart-keys-auburn"},
     {"date": "2026-12", "vehicle": "2023 Dodge Challenger", "service": "All keys lost", "city": "Dawsonville"},
