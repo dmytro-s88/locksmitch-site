@@ -1,7 +1,11 @@
 {
   "note": "Real completed jobs, newest first. Public file: only vehicle, service, city and month. No names, addresses, phones, prices or lead numbers. Optional \"slug\": the job has its own page /jobs/<slug>/ (texts in tools/job_pages.json). Optional \"story\": the job has a short story on /jobs/car-lockouts/#<story> (tools/lockout_stories.json).",
   "jobs": [
-    {"date": "2026-12", "vehicle": "2007 BMW 328i", "service": "All keys lost", "city": "Gainesville"},
+    {"date": "2026-12", "vehicle": "2015 Nissan Altima", "service": "Spare smart key", "city": "Lilburn", "slug": "2015-nissan-altima-spare-smart-key-lilburn"},
+    {"date": "2026-12", "vehicle": "2016 Honda CR-V", "service": "Key fob programming", "city": "Cumming"},
+    {"date": "2026-12", "vehicle": "2015 Toyota Highlander Limited", "service": "All keys lost", "city": "Flowery Branch", "slug": "2015-toyota-highlander-all-keys-lost-flowery-branch"},
+    {"date": "2026-12", "vehicle": "2015 Cadillac SRX", "service": "Spare smart key", "city": "Atlanta", "slug": "2015-cadillac-srx-spare-smart-key-atlanta"},
+    {"date": "2026-12", "vehicle": "2007 BMW 328i", "service": "All keys lost", "city": "Gainesville", "slug": "2007-bmw-328i-all-keys-lost-gainesville"},
     {"date": "2026-12", "vehicle": "2023 Toyota Tundra TRD Pro", "service": "All keys lost", "city": "Marietta", "slug": "2023-toyota-tundra-trd-pro-all-keys-lost-marietta"},
     {"date": "2026-12", "vehicle": "2017 Hyundai Sonata", "service": "Car lockout", "city": "Dawsonville"},
     {"date": "2026-12", "vehicle": "2013 Nissan Altima", "service": "Key fob programming", "city": "Auburn"},

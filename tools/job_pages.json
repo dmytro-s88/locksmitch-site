@@ -2,6 +2,92 @@
   "note": "One page per real completed job: /jobs/<slug>/. Public file: no customer names, addresses, phones, prices or lead numbers. Only what really happened on the job. The slug must match the 'slug' of the same job in tools/jobs.json. Photo: assets/jobs/<slug>.webp (no faces, no plates, no house numbers). Optional: 'title_result' (short result added to the H1 after a colon), 'tip_title' (heading of the tip block), 'photos' (extra photos from the same job, each a different view: [{file in assets/jobs/, alt}]). Optional 'video': our own short video of the job {file and poster in assets/jobs/, seconds, published (YYYY-MM-DD), text (one sentence: what it shows), instagram (link)}; same rules as photos: no customer faces, plates or house numbers, and no sound track unless every part with speech is muted (then 'sound': true). Optional 'guide': {url, text}, a guide linked in the closing paragraph.",
   "pages": [
     {
+      "slug": "2015-nissan-altima-spare-smart-key-lilburn",
+      "make": "Nissan",
+      "make_page": "/nissan-key-replacement/",
+      "service_page": "/spare-key/",
+      "city_page": "/gwinnett-county/",
+      "title": "2015 Nissan Altima Spare Smart Key in Lilburn, GA",
+      "title_result": "A Backup Key at Home",
+      "summary": "A new 5-button smart key was programmed to a 2015 Nissan Altima in Lilburn. Now the owner has two working keys.",
+      "result_short": "New 5-button smart key programmed, two working keys",
+      "problem": "The owner of this 2015 Altima had one working smart key and no backup. The key has five buttons, with remote start and trunk. The owner wrote on Facebook, asked the price and booked a time at home.",
+      "did": [
+        "Came to the car in Lilburn at the time the owner picked.",
+        "Programmed a new 5-button smart key to the Altima.",
+        "Checked that both keys start the car and the buttons lock and unlock the doors."
+      ],
+      "result": "The Altima has two working smart keys, and the owner has a backup if one key is lost.",
+      "tip_title": "Only one key to your car?",
+      "tip": "A spare costs a lot less than a new key when the last one is gone. Text me the year and model, and I tell you the price before I come.",
+      "alt": "New 5-button smart key and a LocksMitch tag in front of the 2015 Nissan Altima"
+    },
+    {
+      "slug": "2015-toyota-highlander-all-keys-lost-flowery-branch",
+      "make": "Toyota",
+      "make_page": "/toyota-key-replacement/",
+      "service_page": "/all-keys-lost/",
+      "city_page": "/flowerybranch/",
+      "title": "2015 Toyota Highlander Limited All Keys Lost in Flowery Branch, GA",
+      "title_result": "New Smart Key, No Tow",
+      "summary": "The only smart key for a 2015 Toyota Highlander Limited was lost. A new smart key was programmed at the owner's home in Flowery Branch, and the emergency blade was cut.",
+      "result_short": "New smart key programmed, emergency blade cut",
+      "problem": "The owner of this 2015 Highlander Limited lost the only smart key. It may have gone out with the Christmas trash. The car has push to start, so without a key it could not move.",
+      "did": [
+        "Came to the car at the owner's home in the Chestnut Mountain area of Flowery Branch.",
+        "Programmed a new smart key to the Highlander.",
+        "Cut the emergency blade inside the new key to fit the door lock.",
+        "Checked push to start and the lock and unlock buttons."
+      ],
+      "result": "The Highlander starts again with the new smart key, and the owner did not need a tow to the dealer.",
+      "tip_title": "Lost the only key to a Toyota?",
+      "tip": "A Toyota with push to start can get a new key at the car, even when no key is left. Text me the year and model, and I tell you the price before I come. A second key in the same visit is 50% off.",
+      "alt": "New Toyota smart key and a LocksMitch tag in front of the 2015 Highlander steering wheel"
+    },
+    {
+      "slug": "2015-cadillac-srx-spare-smart-key-atlanta",
+      "make": "Cadillac",
+      "make_page": "/chevrolet-gmc-key-replacement/",
+      "service_page": "/spare-key/",
+      "city_page": "/",
+      "title": "2015 Cadillac SRX Spare Smart Key in Atlanta, GA",
+      "title_result": "Programmed in the Parking Lot",
+      "summary": "A new spare smart key was programmed to a 2015 Cadillac SRX at an office in Buckhead. Now the owner has two working keys.",
+      "result_short": "Spare smart key programmed at the car",
+      "problem": "This 2015 SRX had only one smart key. The owner's son saw my car on the road, called, and asked for a spare for his mom's Cadillac before anything happened to the only key.",
+      "did": [
+        "Came to the office building in Buckhead where the car was parked.",
+        "Programmed a new smart key to the SRX in the parking lot.",
+        "Checked that both keys start the car and the buttons lock and unlock the doors."
+      ],
+      "result": "The SRX has two working smart keys. The owner did not have to leave work or go to the dealer.",
+      "tip_title": "Get a spare before the last key is lost",
+      "tip": "A spare for a car with push to start costs much less than a new key when no key is left. I can come to your home or your office. Text me the year and model, and I tell you the price before I come.",
+      "alt": "New Cadillac smart key and a LocksMitch tag in front of the 2015 SRX steering wheel"
+    },
+    {
+      "slug": "2007-bmw-328i-all-keys-lost-gainesville",
+      "make": "BMW",
+      "make_page": "/bmw-key-replacement/",
+      "service_page": "/all-keys-lost/",
+      "city_page": "/gainesville/",
+      "title": "2007 BMW 328i All Keys Lost in Gainesville, GA",
+      "title_result": "New Key Made at the Car",
+      "summary": "The owner of a 2007 BMW 328i (E90) lost the only key. A new key was made from the lock and programmed to the car in Gainesville.",
+      "result_short": "New key made from the lock and programmed",
+      "problem": "The only key to this 2007 BMW 328i was lost. On this E90 the key has a chip that the car's CAS3 module must accept, so a plain cut key does not start it.",
+      "did": [
+        "Came to the car at the owner's home in Gainesville.",
+        "Decoded the lock to get the cuts for the key.",
+        "Cut the blade of the new key.",
+        "Programmed the new key to the car's CAS3 module and checked that the car starts."
+      ],
+      "result": "The 328i starts again with the new key, and the owner did not need a tow to the dealer.",
+      "tip_title": "Lost the key to an older BMW?",
+      "tip": "Many older BMW models, like the E90 3 Series, can get a new key at the car even when no key is left. Text me the year and model, and I tell you the price before I come.",
+      "alt": "New BMW key and a LocksMitch tag in front of the 2007 BMW 328i steering wheel"
+    },
+    {
       "slug": "2023-toyota-tundra-trd-pro-all-keys-lost-marietta",
       "make": "Toyota",
       "make_page": "/toyota-key-replacement/",
