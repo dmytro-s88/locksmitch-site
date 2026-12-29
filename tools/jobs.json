@@ -1,6 +1,11 @@
 {
   "note": "Real completed jobs, newest first. Public file: only vehicle, service, city and month. No names, addresses, phones, prices or lead numbers. Optional \"slug\": the job has its own page /jobs/<slug>/ (texts in tools/job_pages.json). Optional \"story\": the job has a short story on /jobs/car-lockouts/#<story> (tools/lockout_stories.json).",
   "jobs": [
+    {"date": "2026-12", "vehicle": "2007 BMW 328i", "service": "All keys lost", "city": "Gainesville"},
+    {"date": "2026-12", "vehicle": "2023 Toyota Tundra TRD Pro", "service": "All keys lost", "city": "Marietta", "slug": "2023-toyota-tundra-trd-pro-all-keys-lost-marietta"},
+    {"date": "2026-12", "vehicle": "2017 Hyundai Sonata", "service": "Car lockout", "city": "Dawsonville"},
+    {"date": "2026-12", "vehicle": "2013 Nissan Altima", "service": "Key fob programming", "city": "Auburn"},
+    {"date": "2026-12", "vehicle": "2021 Acura RDX", "service": "Spare smart key programmed", "city": "Dacula", "slug": "2021-acura-rdx-smart-key-programmed-dacula"},
     {"date": "2026-12", "vehicle": "2014 Infiniti Q50", "service": "OEM smart key programmed", "city": "Canton", "slug": "2014-infiniti-q50-oem-smart-key-programmed-canton"},
     {"date": "2026-12", "vehicle": "2014 Ford Escape", "service": "Key programming", "city": "Oakwood"},
     {"date": "2026-12", "vehicle": "2019 Nissan Kicks", "service": "Spare smart key", "city": "Gainesville"},

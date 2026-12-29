@@ -2,6 +2,49 @@
   "note": "One page per real completed job: /jobs/<slug>/. Public file: no customer names, addresses, phones, prices or lead numbers. Only what really happened on the job. The slug must match the 'slug' of the same job in tools/jobs.json. Photo: assets/jobs/<slug>.webp (no faces, no plates, no house numbers). Optional: 'title_result' (short result added to the H1 after a colon), 'tip_title' (heading of the tip block), 'photos' (extra photos from the same job, each a different view: [{file in assets/jobs/, alt}]). Optional 'video': our own short video of the job {file and poster in assets/jobs/, seconds, published (YYYY-MM-DD), text (one sentence: what it shows), instagram (link)}; same rules as photos: no customer faces, plates or house numbers, and no sound track unless every part with speech is muted (then 'sound': true). Optional 'guide': {url, text}, a guide linked in the closing paragraph.",
   "pages": [
     {
+      "slug": "2023-toyota-tundra-trd-pro-all-keys-lost-marietta",
+      "make": "Toyota",
+      "make_page": "/toyota-key-replacement/",
+      "service_page": "/all-keys-lost/",
+      "city_page": "/marietta/",
+      "title": "2023 Toyota Tundra TRD Pro All Keys Lost in Marietta, GA",
+      "title_result": "Two New Smart Keys, No Tow",
+      "summary": "There was no working key for a 2023 Toyota Tundra TRD Pro. Two new smart keys were programmed to the truck at the owner's home in Marietta, and both keys start it.",
+      "result_short": "Two new smart keys programmed, no working key",
+      "problem": "The owner of this 2023 Tundra TRD Pro had no working key. The truck has push to start and smart entry. The owner booked a visit online and asked for a second key in the same visit.",
+      "did": [
+        "Came to the truck at the owner's home in Marietta at the time booked online.",
+        "Took the trim panel off under the dash to reach the truck's smart key system.",
+        "Programmed two new smart keys to the Tundra.",
+        "Put the panels back and checked both keys: the door unlocks with a touch on the handle, and the truck starts with push to start."
+      ],
+      "result": "The Tundra starts again with two smart keys, and the owner did not need a tow to the dealer.",
+      "tip_title": "Lost every key to a newer Toyota?",
+      "tip": "A newer Toyota with push to start can get new keys at the car, even when no key is left. Text me the year and model, and I tell you the price before I come. A second key in the same visit is 50% off.",
+      "alt": "Two new smart keys and a LocksMitch tag in front of the 2023 Toyota Tundra TRD Pro grille"
+    },
+    {
+      "slug": "2021-acura-rdx-smart-key-programmed-dacula",
+      "make": "Honda and Acura",
+      "make_page": "/honda-key-replacement/",
+      "service_page": "/key-programming/",
+      "city_page": "/",
+      "title": "2021 Acura RDX Spare Smart Key Programmed in Dacula, GA",
+      "title_result": "Two Working Keys Again",
+      "summary": "A spare smart key was programmed to a 2021 Acura RDX in Dacula. Now the owner has two working keys.",
+      "result_short": "Spare smart key programmed at the car",
+      "problem": "The owner of this 2021 RDX had one working smart key and wanted a backup. He already had the new key and booked a visit to have it programmed.",
+      "did": [
+        "Came to the car in Dacula at the time the owner booked.",
+        "Programmed the new smart key to the RDX.",
+        "Checked that both keys start the car and the buttons lock and unlock the doors."
+      ],
+      "result": "The RDX has two working smart keys, and the owner did not need to go to the dealer.",
+      "tip_title": "Bought a key online?",
+      "tip": "I can program a key you bought yourself. Text me the year and model, and I tell you if the key fits your car and the price before I come.",
+      "alt": "Two Acura smart keys and a LocksMitch tag in front of the 2021 RDX steering wheel"
+    },
+    {
       "slug": "2014-infiniti-q50-oem-smart-key-programmed-canton",
       "title": "2014 Infiniti Q50 OEM Smart Key Programmed in Canton, GA",
       "title_result": "Owner's Own Key Programmed",
