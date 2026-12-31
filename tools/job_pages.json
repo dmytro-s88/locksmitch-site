@@ -2,6 +2,51 @@
   "note": "One page per real completed job: /jobs/<slug>/. Public file: no customer names, addresses, phones, prices or lead numbers. Only what really happened on the job. The slug must match the 'slug' of the same job in tools/jobs.json. Photo: assets/jobs/<slug>.webp (no faces, no plates, no house numbers). Optional: 'title_result' (short result added to the H1 after a colon), 'tip_title' (heading of the tip block), 'photos' (extra photos from the same job, each a different view: [{file in assets/jobs/, alt}]). Optional 'video': our own short video of the job {file and poster in assets/jobs/, seconds, published (YYYY-MM-DD), text (one sentence: what it shows), instagram (link)}; same rules as photos: no customer faces, plates or house numbers, and no sound track unless every part with speech is muted (then 'sound': true). Optional 'guide': {url, text}, a guide linked in the closing paragraph.",
   "pages": [
     {
+      "slug": "2024-toyota-corolla-all-keys-lost-cumming",
+      "make": "Toyota",
+      "make_page": "/toyota-key-replacement/",
+      "service_page": "/all-keys-lost/",
+      "city_page": "/cumming/",
+      "title": "2024 Toyota Corolla All Keys Lost in Cumming, GA",
+      "title_result": "Two New Flip Keys at Home",
+      "summary": "There was no key left for a 2024 Toyota Corolla. Two new flip keys were cut and programmed at the owner's home in Cumming.",
+      "result_short": "Two new flip keys cut and programmed",
+      "problem": "The owner of this 2024 Corolla had no working key. He texted his address and the car, and asked for a second key in the same visit.",
+      "did": [
+        "Came to the car at the owner's home in Cumming the same afternoon.",
+        "Reset the car's immobilizer, which a newer Toyota needs when no key is left.",
+        "Cut and programmed two new flip keys to the Corolla.",
+        "Checked the start and the lock and unlock buttons with each key."
+      ],
+      "result": "The Corolla starts again with two new keys, and the owner did not need a tow to the dealer.",
+      "tip_title": "Lost every key to a newer Toyota?",
+      "tip": "A 2024 Toyota can still get new keys at the car when no key is left. Text me the year and model, and I tell you the price before I come. A second key in the same visit is 50% off.",
+      "alt": "Two new Toyota flip keys and a LocksMitch tag in front of the 2024 Corolla steering wheel"
+    },
+    {
+      "slug": "2016-ford-f-150-all-keys-lost-murrayville",
+      "make": "Ford",
+      "make_page": "/ford-key-replacement/",
+      "service_page": "/all-keys-lost/",
+      "city_page": "/gainesville/",
+      "title": "2016 Ford F-150 All Keys Lost in Murrayville, GA",
+      "title_result": "Two New Smart Keys, No Tow",
+      "summary": "There was no key left for a 2016 Ford F-150 with push to start. Two new smart keys were programmed to the work truck in the owner's driveway in Murrayville.",
+      "result_short": "Two new smart keys programmed, no key left",
+      "problem": "The owner of this 2016 F-150, a work truck with push to start, had no key left for it. He texted the year and model in the morning and asked if the new key would be programmed and ready to go. He also asked for a spare key in the same visit.",
+      "did": [
+        "Drove out to Murrayville the same morning. The truck was parked in the driveway behind a dump trailer.",
+        "Programmed two new smart keys to the F-150.",
+        "Checked push to start and the lock and unlock buttons with each key."
+      ],
+      "result": "The F-150 went from no keys to two working smart keys, and the work truck did not need a tow to the dealer.",
+      "tip_title": "Need a work truck back on the road?",
+      "tip": "A Ford F-150 with push to start can get new keys at the truck, even when no key is left. Text me the year and model, and I tell you the price before I drive out. A second key in the same visit is 50% off.",
+      "alt": "Two new Ford smart keys and a LocksMitch tag in front of the 2016 F-150 steering wheel",
+      "model_page": "/ford-key-replacement/f-150/",
+      "model": "F-150"
+    },
+    {
       "slug": "2015-nissan-altima-spare-smart-key-lilburn",
       "make": "Nissan",
       "make_page": "/nissan-key-replacement/",
