@@ -2,6 +2,33 @@
   "note": "One page per real completed job: /jobs/<slug>/. Public file: no customer names, addresses, phones, prices or lead numbers. Only what really happened on the job. The slug must match the 'slug' of the same job in tools/jobs.json. Photo: assets/jobs/<slug>.webp (no faces, no plates, no house numbers). Optional: 'title_result' (short result added to the H1 after a colon), 'tip_title' (heading of the tip block), 'photos' (extra photos from the same job, each a different view: [{file in assets/jobs/, alt}]). Optional 'video': our own short video of the job {file and poster in assets/jobs/, seconds, published (YYYY-MM-DD), text (one sentence: what it shows), instagram (link)}; same rules as photos: no customer faces, plates or house numbers, and no sound track unless every part with speech is muted (then 'sound': true). Optional 'guide': {url, text}, a guide linked in the closing paragraph.",
   "pages": [
     {
+      "slug": "2015-cadillac-srx-two-spare-smart-keys-marietta",
+      "make": "Cadillac",
+      "make_page": "/chevrolet-gmc-key-replacement/",
+      "service_page": "/spare-key/",
+      "city_page": "/marietta/",
+      "title": "2015 Cadillac SRX Two Spare Smart Keys in Marietta, GA",
+      "title_result": "Two New Keys in the Driveway",
+      "summary": "The owner of a 2015 Cadillac SRX wanted two spare smart keys. Both were programmed to the car in the owner's driveway in Marietta.",
+      "result_short": "Two spare smart keys programmed on site",
+      "problem": "The owner of this 2015 SRX wanted two more smart keys for the car, so the family would have spares. The SRX has push to start and keyless entry.",
+      "did": [
+        "Came to the car in the owner's driveway in the East Cobb area of Marietta.",
+        "Programmed two new smart keys to the SRX.",
+        "Checked push to start and the buttons with each key."
+      ],
+      "result": "The SRX now has two new working smart keys, made in the driveway with no dealer visit.",
+      "tip_title": "Want spare keys for a Cadillac?",
+      "tip": "A spare is the quick, cheaper job while you still have a working key. Text me the year and model, and I tell you the price before I come. A second key in the same visit is 50% off.",
+      "alt": "Two new Cadillac smart keys and a LocksMitch tag in front of the 2015 SRX grille",
+      "photos": [
+        {
+          "file": "2015-cadillac-srx-two-spare-smart-keys-marietta-2.webp",
+          "alt": "The two new smart keys held at the back of the 2015 Cadillac SRX"
+        }
+      ]
+    },
+    {
       "slug": "2024-toyota-corolla-all-keys-lost-cumming",
       "make": "Toyota",
       "make_page": "/toyota-key-replacement/",

@@ -3,7 +3,7 @@
   "jobs": [
     {"date": "2026-12", "vehicle": "2024 Toyota Corolla", "service": "All keys lost", "city": "Cumming", "slug": "2024-toyota-corolla-all-keys-lost-cumming"},
     {"date": "2026-12", "vehicle": "2016 Hyundai Santa Fe Sport", "service": "Spare key", "city": "Buford"},
-    {"date": "2026-12", "vehicle": "2015 Cadillac SRX", "service": "Two spare smart keys", "city": "Marietta"},
+    {"date": "2026-12", "vehicle": "2015 Cadillac SRX", "service": "Two spare smart keys", "city": "Marietta", "slug": "2015-cadillac-srx-two-spare-smart-keys-marietta"},
     {"date": "2026-12", "vehicle": "2016 Ford F-150", "service": "All keys lost", "city": "Murrayville", "slug": "2016-ford-f-150-all-keys-lost-murrayville"},
     {"date": "2026-12", "vehicle": "2015 Nissan Altima", "service": "Spare smart key", "city": "Lilburn", "slug": "2015-nissan-altima-spare-smart-key-lilburn"},
     {"date": "2026-12", "vehicle": "2016 Honda CR-V", "service": "Key fob programming", "city": "Cumming"},
