@@ -21,13 +21,22 @@ GUIDES = {
     'only-one-car-key': 'Only one car key?',
     'car-key-broke': 'Car key broke?',
     'bmw-key-systems': 'Which BMW key system?',
+    'key-fob-battery-replacement': 'Change a key fob battery',
+    'start-car-with-dead-key-fob': 'Dead key fob: unlock and start',
+    'key-stuck-in-ignition': 'Key stuck in the ignition?',
+    'key-wont-turn-in-ignition': 'Key won\u2019t turn?',
+    'transponder-key': 'What is a transponder key?',
+    'car-key-replacement-cost': 'Car key replacement cost',
+    'does-insurance-cover-lost-car-keys': 'Does insurance cover lost keys?',
+    'car-keys-stolen': 'Car keys stolen?',
+    'locksmith-scams': 'How to spot a locksmith scam',
 }
 SERVICES = {
-    'car-key-replacement': ['lost-all-car-keys', 'where-to-copy-car-key', 'only-one-car-key', 'how-long-to-make-car-key', 'dealer-vs-locksmith-car-key', 'bought-car-key-online'],
-    'all-keys-lost': ['lost-all-car-keys', 'locksmith-make-key-without-original', 'how-long-to-make-car-key', 'car-key-broke', 'dealer-vs-locksmith-car-key', 'bought-car-key-online'],
+    'car-key-replacement': ['lost-all-car-keys', 'car-key-replacement-cost', 'where-to-copy-car-key', 'only-one-car-key', 'how-long-to-make-car-key', 'dealer-vs-locksmith-car-key', 'bought-car-key-online'],
+    'all-keys-lost': ['lost-all-car-keys', 'locksmith-make-key-without-original', 'does-insurance-cover-lost-car-keys', 'car-keys-stolen', 'how-long-to-make-car-key', 'car-key-broke', 'dealer-vs-locksmith-car-key'],
     'spare-key': ['only-one-car-key', 'where-to-copy-car-key', 'bought-car-key-online', 'dealer-vs-locksmith-car-key', 'key-fob-not-working'],
-    'car-lockout': ['keys-locked-in-car', 'smart-key-not-detected', 'key-fob-not-working'],
-    'key-programming': ['key-fob-programming-cost', 'program-key-fob-yourself', 'bought-car-key-online', 'smart-key-not-detected', 'key-fob-not-working'],
+    'car-lockout': ['keys-locked-in-car', 'start-car-with-dead-key-fob', 'smart-key-not-detected', 'key-fob-not-working', 'locksmith-scams'],
+    'key-programming': ['key-fob-programming-cost', 'program-key-fob-yourself', 'bought-car-key-online', 'transponder-key', 'key-fob-battery-replacement', 'key-fob-not-working'],
 }
 MAKE_GUIDES = ['lost-all-car-keys', 'dealer-vs-locksmith-car-key', 'key-fob-not-working']
 MAKE_OVERRIDES = {'bmw-key-replacement': ['bmw-key-systems', 'lost-all-car-keys', 'dealer-vs-locksmith-car-key', 'key-fob-not-working']}
