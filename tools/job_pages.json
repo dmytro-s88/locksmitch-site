@@ -2,6 +2,28 @@
   "note": "One page per real completed job: /jobs/<slug>/. Public file: no customer names, addresses, phones, prices or lead numbers. Only what really happened on the job. The slug must match the 'slug' of the same job in tools/jobs.json. Photo: assets/jobs/<slug>.webp (no faces, no plates, no house numbers). Optional: 'title_result' (short result added to the H1 after a colon), 'tip_title' (heading of the tip block), 'photos' (extra photos from the same job, each a different view: [{file in assets/jobs/, alt}]). Optional 'video': our own short video of the job {file and poster in assets/jobs/, seconds, published (YYYY-MM-DD), text (one sentence: what it shows), instagram (link)}; same rules as photos: no customer faces, plates or house numbers, and no sound track unless every part with speech is muted (then 'sound': true). Optional 'guide': {url, text}, a guide linked in the closing paragraph.",
   "pages": [
     {
+      "slug": "2024-chevrolet-silverado-two-key-fobs-programmed-gainesville",
+      "make": "Chevrolet",
+      "make_page": "/chevrolet-gmc-key-replacement/",
+      "service_page": "/key-programming/",
+      "city_page": "/gainesville/",
+      "title": "2024 Chevrolet Silverado Two Key Fobs Programmed in Gainesville, GA",
+      "title_result": "Two New Keys for the Truck",
+      "summary": "The owner of a 2024 Chevrolet Silverado had the original key and two new key fobs that did nothing yet. Both new keys were programmed to the truck at the owner's home in Gainesville.",
+      "result_short": "Two new key fobs programmed to the truck",
+      "problem": "The owner of this 2024 Silverado had the original key and bought two new key fobs with remote start. New keys do nothing until they are programmed to the truck, and on a 2024 Silverado that needs GM online programming.",
+      "did": [
+        "Came to the truck at the owner's home in Gainesville on New Year's Day.",
+        "Checked that both new key fobs were new and never used, because a used GM key often cannot be programmed again.",
+        "Programmed both new key fobs to the Silverado.",
+        "Checked push to start, the lock and unlock buttons and remote start with each key."
+      ],
+      "result": "The Silverado now works with three keys: the original and the two new ones.",
+      "tip_title": "Bought key fobs for a new GM truck?",
+      "tip": "Before you buy, text me the year and model. A key for a newer Chevrolet or GMC must be new and never programmed to another truck, or it may not program at all.",
+      "alt": "Two new key fobs and a LocksMitch tag held in front of the 2024 Chevrolet Silverado"
+    },
+    {
       "slug": "2018-bmw-330i-all-keys-lost-atlanta",
       "make": "BMW",
       "make_page": "/bmw-key-replacement/",
