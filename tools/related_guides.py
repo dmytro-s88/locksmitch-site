@@ -30,6 +30,8 @@ GUIDES = {
     'does-insurance-cover-lost-car-keys': 'Does insurance cover lost keys?',
     'car-keys-stolen': 'Car keys stolen?',
     'locksmith-scams': 'How to spot a locksmith scam',
+    'key-fob-got-wet': 'Key fob got wet?',
+    'lost-car-keys-lake-lanier': 'Lost keys at Lake Lanier?',
 }
 SERVICES = {
     'car-key-replacement': ['lost-all-car-keys', 'car-key-replacement-cost', 'where-to-copy-car-key', 'only-one-car-key', 'how-long-to-make-car-key', 'dealer-vs-locksmith-car-key', 'bought-car-key-online'],
