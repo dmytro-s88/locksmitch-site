@@ -883,6 +883,6 @@ html.lowfx .top .wrap, html.lowfx .callbar { -webkit-backdrop-filter: none; back
 .trust-line + .book-note { margin-top: 18px; }
 @media (max-width: 520px) { .trust-line { font-size: 13px; } .trust-line .tl-g { font-size: 16px; } .trust-line .tl-star { font-size: 18px; } .trust-line .tl-prices { gap: 2px 7px; } }
 
-/* Guides index: room under the last row, focus ring follows the card shape (2027-01-01) */
-.local.guide-index { padding-bottom: clamp(56px, 7vw, 88px); }
+/* Guides index and guide-style pages: room before "How a visit works", focus ring follows the card shape (2027-01-01) */
+.local.guide-index, .local.guide:has(+ .steps-sec) { padding-bottom: clamp(56px, 7vw, 88px); }
 .guide-card:focus-visible { outline-offset: 4px; border-radius: 14px; }
