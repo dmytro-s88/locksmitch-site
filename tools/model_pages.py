@@ -149,6 +149,26 @@ MODELS = [
             ('Can you do more than one car in a visit?', 'Yes. Both Highlanders were done in the same visit, together with a third car. Send the year, make and model of each car and I bring the right keys for all of them.'),
         ],
     },
+    {
+        'make': 'Toyota', 'make_slug': 'toyota-key-replacement', 'model': 'Corolla', 'slug': 'corolla', 'match': 'Toyota Corolla', 'thing': 'car',
+        'svc': 'all-keys-lost',
+        'l2': 'Lost keys, spare keys and lockouts, done at the car.',
+        'desc': 'Toyota Corolla and Corolla Cross keys made at the car around Cumming and North Atlanta: all keys lost, spare smart keys and lockouts, from our own Corolla jobs.',
+        'lede': 'No key for your Corolla, down to the last one, or locked out? I come to the car, make the key and program it there. No tow, no dealer.',
+        'showed': [
+            ('No key left, old Corolla or new.', 'A 2010 Corolla and a 2024 Corolla in Cumming both had no working key. The 2010 got a new flip key and the 2024 got two, made from scratch at the car with no original to copy.'),
+            ('A newer Corolla takes one more step.', 'On the 2024 Corolla the car\'s immobilizer had to be reset first, which a newer Toyota needs when no key is left. Then two new flip keys were cut and programmed, and each was checked on the start and the buttons.'),
+            ('The Corolla Cross can be either kind.', 'It comes with a push-button start and a smart key, or with a key you turn. The 2024 Corolla Cross in Cumming had a Start button: I read the chip of the original key to match the right smart key and programmed a spare in the parking lot of the owner\'s work, in under an hour.'),
+            ('Locked out and a key in one visit.', 'A 2016 Corolla in a store parking lot in Alpharetta was opened and had a key programmed in the same visit.'),
+        ],
+        'price': 'Corolla keys follow our Toyota prices: a key with a chip from $140, a flip key with remote from $150, a push-to-start smart key from $200. All keys lost adds $50 to $150. '
+                 'A second key for the same car in the same visit is 50% off. A lockout is $75 in Cumming and Forsyth County, $100 up to 25 miles, $125 up to 40 miles. Nights, Sundays and holidays add $50. Every price includes coming to you.',
+        'faq': [
+            ('Can you make a Corolla key if I lost every key?', 'Yes. I did it on a 2010 Corolla and on a 2024 Corolla, both in Cumming. The keys are made from the car itself where it is parked, and the car is not towed anywhere.'),
+            ('Is a new Corolla harder than an old one?', 'It takes one more step. On the 2024 Corolla the immobilizer had to be reset before the new keys could be programmed. It was still done at the owner\'s home the same afternoon.'),
+            ('Does the Corolla Cross use a smart key?', 'Some do and some use a key you turn. Tell me which one your car has when you call or text, so the right key comes with me. The 2024 Corolla Cross I did in Cumming had a Start button and got a spare smart key.'),
+        ],
+    },
 ]
 
 
