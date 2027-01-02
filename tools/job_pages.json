@@ -2,6 +2,96 @@
   "note": "One page per real completed job: /jobs/<slug>/. Public file: no customer names, addresses, phones, prices or lead numbers. Only what really happened on the job. The slug must match the 'slug' of the same job in tools/jobs.json. Photo: assets/jobs/<slug>.webp (no faces, no plates, no house numbers). Optional: 'title_result' (short result added to the H1 after a colon), 'tip_title' (heading of the tip block), 'photos' (extra photos from the same job, each a different view: [{file in assets/jobs/, alt}]). Optional 'video': our own short video of the job {file and poster in assets/jobs/, seconds, published (YYYY-MM-DD), text (one sentence: what it shows), instagram (link)}; same rules as photos: no customer faces, plates or house numbers, and no sound track unless every part with speech is muted (then 'sound': true). Optional 'guide': {url, text}, a guide linked in the closing paragraph.",
   "pages": [
     {
+      "slug": "2022-toyota-rav4-spare-smart-key-mableton",
+      "make": "Toyota",
+      "make_page": "/toyota-key-replacement/",
+      "service_page": "/spare-key/",
+      "city_page": "/",
+      "title": "2022 Toyota RAV4 Spare Smart Key in Mableton, GA",
+      "title_result": "A Spare Before the Last Key Is Lost",
+      "summary": "The owner of a 2022 Toyota RAV4 had only one smart key. A spare smart key was programmed to the car at her home in Mableton in the evening.",
+      "result_short": "Spare smart key programmed at home",
+      "problem": "The owner of this 2022 RAV4 had only one smart key and wanted a spare before anything happened to it. The RAV4 has push to start.",
+      "did": [
+        "Came to the owner's home in Mableton at 6 PM on New Year's Eve.",
+        "Made a new smart key for this RAV4 and programmed it to the car.",
+        "Checked push to start and the lock and unlock buttons with both keys."
+      ],
+      "result": "The RAV4 now has two working smart keys, made at home with no dealer visit.",
+      "tip_title": "Only one key for your Toyota?",
+      "tip": "A spare is the quick, cheaper job while one key still works. When the last smart key is lost, the job costs much more. Text me the year and model, and I tell you the price before I come. A second key in the same visit is 50% off.",
+      "alt": "New smart key held in front of the 2022 Toyota RAV4 in the evening"
+    },
+    {
+      "slug": "2020-honda-accord-all-keys-lost-atlanta",
+      "make": "Honda",
+      "make_page": "/honda-key-replacement/",
+      "service_page": "/all-keys-lost/",
+      "city_page": "/",
+      "model_page": "/honda-key-replacement/accord/",
+      "model": "Accord",
+      "title": "2020 Honda Accord All Keys Lost in Atlanta, GA",
+      "title_result": "A New Smart Key on New Year's Eve",
+      "summary": "No key was left for a 2020 Honda Accord in Buckhead. A new smart key was programmed to the car where it was parked, with no tow and no dealer.",
+      "result_short": "New smart key programmed, no tow",
+      "problem": "The owner of this 2020 Accord had no key left. The car has push to start, so without a smart key it could not be started or driven.",
+      "did": [
+        "Came to the car in Buckhead on New Year's Eve.",
+        "Connected to the Accord and programmed a new smart key to the car.",
+        "Checked push to start, the doors and the buttons with the new key."
+      ],
+      "result": "The Accord starts and drives again. It was done where the car was parked, without a tow to the dealer.",
+      "tip_title": "Lost the only key to your Honda?",
+      "tip": "You do not need a tow. A newer Honda with push to start can get a new smart key at the car, even when no key is left. Text me the year and model, and I tell you the price before I come.",
+      "alt": "New Honda smart key held at the 2020 Accord steering wheel with the dashboard on"
+    },
+    {
+      "slug": "2016-buick-encore-all-keys-lost-atlanta",
+      "make": "Buick",
+      "make_page": "/chevrolet-gmc-key-replacement/",
+      "service_page": "/all-keys-lost/",
+      "city_page": "/",
+      "title": "2016 Buick Encore All Keys Lost in Atlanta, GA",
+      "title_result": "Key Cut and Programmed at the Car",
+      "summary": "No key at all for a 2016 Buick Encore in Buckhead. The lock was decoded, a new flip key was cut at the car and programmed.",
+      "result_short": "New flip key cut and programmed at the car",
+      "problem": "The owner of this 2016 Encore had lost every key. The doors were locked, and there was no key to copy.",
+      "did": [
+        "Came to the car in Buckhead.",
+        "Opened the door with a Lishi tool, with no damage to the lock.",
+        "Read the cuts from the door lock.",
+        "Cut a new flip key on my key machine at the car.",
+        "Programmed the key to the Encore and paired the remote.",
+        "Checked the engine start and the lock and unlock buttons."
+      ],
+      "result": "The Encore starts and locks with a new flip key. All of it was done at the car, with no tow and no dealer.",
+      "tip_title": "Lost every key to your Buick?",
+      "tip": "When no key is left, a new key can still be made from the lock itself. I cut it and program it where the car is parked. Text me the year and model, and I tell you the price before I come.",
+      "alt": "New Buick flip key and a LocksMitch tag held in front of the 2016 Encore steering wheel"
+    },
+    {
+      "slug": "2017-gmc-acadia-smart-key-programmed-alpharetta",
+      "make": "GMC",
+      "make_page": "/chevrolet-gmc-key-replacement/",
+      "service_page": "/key-programming/",
+      "city_page": "/alpharetta/",
+      "title": "2017 GMC Acadia Smart Key Programmed in Alpharetta, GA",
+      "title_result": "Her New Key Works Now",
+      "summary": "The owner of a 2017 GMC Acadia already had a new smart key, but it was not programmed to the SUV. It was programmed at her home in Alpharetta.",
+      "result_short": "Owner's new smart key programmed to the car",
+      "problem": "The owner of this 2017 Acadia bought a new smart key, but a new key does nothing until it is programmed to the car. The Acadia has push to start.",
+      "did": [
+        "Came to the owner's home in Alpharetta.",
+        "Checked that her new smart key fits this Acadia.",
+        "Programmed the new key to the car.",
+        "Checked push to start and the buttons with each key."
+      ],
+      "result": "The Acadia now works with the new key as well as the key the owner already had.",
+      "tip_title": "Bought a key that does nothing?",
+      "tip": "A new smart key must be programmed to the car before it starts the engine. Before you buy one, text me the year and model: I can tell you if that key will work with your car.",
+      "alt": "Two GMC smart keys and a LocksMitch tag in front of the 2017 Acadia grille"
+    },
+    {
       "slug": "2015-cadillac-srx-two-spare-smart-keys-marietta",
       "make": "Cadillac",
       "make_page": "/chevrolet-gmc-key-replacement/",
