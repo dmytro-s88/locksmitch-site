@@ -2,6 +2,54 @@
   "note": "One page per real completed job: /jobs/<slug>/. Public file: no customer names, addresses, phones, prices or lead numbers. Only what really happened on the job. The slug must match the 'slug' of the same job in tools/jobs.json. Photo: assets/jobs/<slug>.webp (no faces, no plates, no house numbers). Optional: 'title_result' (short result added to the H1 after a colon), 'tip_title' (heading of the tip block), 'photos' (extra photos from the same job, each a different view: [{file in assets/jobs/, alt}]). Optional 'video': our own short video of the job {file and poster in assets/jobs/, seconds, published (YYYY-MM-DD), text (one sentence: what it shows), instagram (link)}; same rules as photos: no customer faces, plates or house numbers, and no sound track unless every part with speech is muted (then 'sound': true). Optional 'guide': {url, text}, a guide linked in the closing paragraph.",
   "pages": [
     {
+      "slug": "2018-bmw-330i-all-keys-lost-atlanta",
+      "make": "BMW",
+      "make_page": "/bmw-key-replacement/",
+      "service_page": "/all-keys-lost/",
+      "city_page": "/",
+      "title": "2018 BMW 330i All Keys Lost in Atlanta, GA",
+      "title_result": "A New Key in the Parking Garage",
+      "summary": "No key was left for a 2018 BMW 330i in Buckhead. A new smart key was programmed to the car in a parking garage, with no tow and no dealer.",
+      "result_short": "New smart key programmed on site, no tow",
+      "problem": "The owner of this 2018 BMW 330i had no key left. The car has push to start, so without a key it could not be started or moved out of the parking garage.",
+      "did": [
+        "Came to the car in a parking garage in Buckhead on New Year's Day.",
+        "Programmed a new smart key to the BMW on site.",
+        "Checked push to start and the lock and unlock buttons with the new key."
+      ],
+      "result": "The BMW starts and drives again. It was done in the garage, without a tow to the dealer.",
+      "tip_title": "Lost the only key to your BMW?",
+      "tip": "Many BMW models can get a new key where they are parked, even when no key is left. Text me the year and model, and I tell you the price before I come.",
+      "alt": "New BMW smart key and a LocksMitch tag held in front of the 2018 330i in a parking garage",
+      "photos": [
+        {
+          "file": "2018-bmw-330i-all-keys-lost-atlanta-2.webp",
+          "alt": "The new smart key held at the 2018 BMW 330i steering wheel with the dashboard on"
+        }
+      ]
+    },
+    {
+      "slug": "2025-hyundai-elantra-all-keys-lost-duluth",
+      "make": "Hyundai",
+      "make_page": "/hyundai-key-replacement/",
+      "service_page": "/all-keys-lost/",
+      "city_page": "/duluth/",
+      "title": "2025 Hyundai Elantra All Keys Lost in Duluth, GA",
+      "title_result": "New Smart Key in the Parking Lot",
+      "summary": "No key at all for a 2025 Hyundai Elantra in Duluth. A new smart key was programmed to the car in a parking lot.",
+      "result_short": "New smart key programmed in the parking lot",
+      "problem": "The owner of this 2025 Elantra had no key left. This Elantra has push to start, so it needs a smart key to start.",
+      "did": [
+        "Came to the car in a parking lot in Duluth on New Year's Day.",
+        "Made a new smart key for this Elantra and programmed it to the car.",
+        "Checked push to start and the buttons with the new key."
+      ],
+      "result": "The Elantra starts again with a new smart key. No tow and no dealer visit.",
+      "tip_title": "Lost the only key to your Hyundai?",
+      "tip": "A new Hyundai with push to start can get a new key at the car, even when no key is left. Text me the year and model, and I tell you the price before I come.",
+      "alt": "New smart key and a LocksMitch tag held in front of the white 2025 Hyundai Elantra at night"
+    },
+    {
       "slug": "2022-toyota-rav4-spare-smart-key-atlanta",
       "make": "Toyota",
       "make_page": "/toyota-key-replacement/",
