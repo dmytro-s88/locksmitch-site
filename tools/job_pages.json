@@ -2,18 +2,18 @@
   "note": "One page per real completed job: /jobs/<slug>/. Public file: no customer names, addresses, phones, prices or lead numbers. Only what really happened on the job. The slug must match the 'slug' of the same job in tools/jobs.json. Photo: assets/jobs/<slug>.webp (no faces, no plates, no house numbers). Optional: 'title_result' (short result added to the H1 after a colon), 'tip_title' (heading of the tip block), 'photos' (extra photos from the same job, each a different view: [{file in assets/jobs/, alt}]). Optional 'video': our own short video of the job {file and poster in assets/jobs/, seconds, published (YYYY-MM-DD), text (one sentence: what it shows), instagram (link)}; same rules as photos: no customer faces, plates or house numbers, and no sound track unless every part with speech is muted (then 'sound': true). Optional 'guide': {url, text}, a guide linked in the closing paragraph.",
   "pages": [
     {
-      "slug": "2022-toyota-rav4-spare-smart-key-mableton",
+      "slug": "2022-toyota-rav4-spare-smart-key-atlanta",
       "make": "Toyota",
       "make_page": "/toyota-key-replacement/",
       "service_page": "/spare-key/",
       "city_page": "/",
-      "title": "2022 Toyota RAV4 Spare Smart Key in Mableton, GA",
+      "title": "2022 Toyota RAV4 Spare Smart Key in Atlanta, GA",
       "title_result": "A Spare Before the Last Key Is Lost",
-      "summary": "The owner of a 2022 Toyota RAV4 had only one smart key. A spare smart key was programmed to the car at her home in Mableton in the evening.",
+      "summary": "The owner of a 2022 Toyota RAV4 had only one smart key. A spare smart key was programmed to the car at her home in Atlanta in the evening.",
       "result_short": "Spare smart key programmed at home",
       "problem": "The owner of this 2022 RAV4 had only one smart key and wanted a spare before anything happened to it. The RAV4 has push to start.",
       "did": [
-        "Came to the owner's home in Mableton at 6 PM on New Year's Eve.",
+        "Came to the owner's home in Atlanta at 6 PM on New Year's Eve.",
         "Made a new smart key for this RAV4 and programmed it to the car.",
         "Checked push to start and the lock and unlock buttons with both keys."
       ],
@@ -89,7 +89,7 @@
       "result": "The Acadia now works with the new key as well as the key the owner already had.",
       "tip_title": "Bought a key that does nothing?",
       "tip": "A new smart key must be programmed to the car before it starts the engine. Before you buy one, text me the year and model: I can tell you if that key will work with your car.",
-      "alt": "Two GMC smart keys and a LocksMitch tag in front of the 2017 Acadia grille"
+      "alt": "Two GMC smart keys and a LocksMitch tag held in front of the 2017 Acadia"
     },
     {
       "slug": "2015-cadillac-srx-two-spare-smart-keys-marietta",
