@@ -50,7 +50,7 @@ def block():
     groups = ''.join(f'\n          <section class="make-group"><h4>{g}</h4><ul class="logos">{"".join(tile(*b) for b in items)}</ul></section>'
                      for g, items in BRANDS)
     return ('<div class="brands" id="brands">\n        <h3>Makes we work on</h3>\n        <div class="makes">' + groups +
-            '\n        </div>\n        <p class="makes-more">Don’t see your make? <a href="sms:+17702703333">Text us the year, make and model</a> and we’ll check.</p>\n      </div>')
+            '\n        </div>\n        <p class="makes-more">Don’t see your make? <a href="sms:+17702703333?&amp;body=Year%3A%20%0AMake%3A%20%0AModel%3A%20">Text us the year, make and model</a> and we’ll check.</p>\n      </div>')
 
 
 def sprite(icons_dir, old_dir):

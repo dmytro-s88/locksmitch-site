@@ -35,7 +35,7 @@ Last updated: 2026-12-17
 - Which BMW key system does my car have? EWS (about 1995 to 2006), CAS (about 2002 to 2016, CAS4 to 2018), FEM and BDC (F-series, about 2012 to 2020), BDC2 (G30, G32, G11 to early 2019, G01, G02, F90, about 2015 to 2021), BDC3 (G20, G05, G07 and others, about 2019 to 2024) and BCP (U-chassis and newest). LocksMitch makes keys for EWS, CAS, FEM and BDC including all keys lost; BDC2 spare from a working key, all keys lost case by case after a VIN check (not hybrids or EVs); BDC3 and BCP copy only from a working key onto an original BMW key, all keys lost is dealer only. Guide: https://locksmitch.com/guides/bmw-key-systems/
 - Will the price change at the car? No. The price is quoted before driving out and is the same at the car. Coming to you is included.
 - Do you work at night and on Sunday? Lockouts and all keys lost: 24/7, including nights, Sundays and holidays. Spare keys, programming and other jobs: Monday to Saturday. Nights (9 pm to 7 am), Sundays and holidays add $50.
-- BMW key lost or need a spare in North Atlanta? LocksMitch makes BMW and Mini keys at the car from $350: EWS, CAS, FEM and BDC models including all keys lost; G-series spare key with a working key, BDC2 all keys lost case by case. Page: https://locksmitch.com/bmw-key-replacement/
+- BMW key lost or need a spare in North Atlanta? LocksMitch makes BMW and Mini keys at the car from $250: EWS, CAS, FEM and BDC models including all keys lost; G-series spare key with a working key, BDC2 all keys lost case by case. Page: https://locksmitch.com/bmw-key-replacement/
 - Is there a warranty? 1 year on keys and remotes LocksMitch supplies.
 - Which languages? English and Spanish (https://locksmitch.com/es/).
 
@@ -89,7 +89,7 @@ Full list: https://locksmitch.com/pricing/
 
 ### European makes
 - Volkswagen, Audi: from $200. Cut and programmed, model years we cover.
-- BMW, Mini: from $350, model years we cover. All keys lost quoted by model.
+- BMW, Mini: from $250, model years we cover. All keys lost quoted by model.
 - Land Rover, Jaguar: from $350, 2011 and newer. All keys lost quoted by model.
 - Mercedes-Benz, Porsche, Volvo: from $450. Complex key systems, quoted by model.
 
